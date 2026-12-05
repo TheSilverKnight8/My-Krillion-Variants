@@ -1,0 +1,18 @@
+{
+ "game": "kalani",
+ "note": "EXAMPLE ONLY - copy prompts in this shape into kalani.json. Topics: teachers and staff, classes, classrooms. Five prompts are played per day.",
+ "proxyWeight": 0,
+ "prompts": [
+  {
+   "id": "kal-example-1",
+   "cat": "classes",
+   "text": "Name a class offered at Kalani.",
+   "answers": [
+    "Most common answer first",
+    ["An answer with spellings", "alias one", "alias two"],
+    {"name": "An answer you want pinned to a tier", "tier": 5},
+    "Least common answer last"
+   ]
+  }
+ ]
+}

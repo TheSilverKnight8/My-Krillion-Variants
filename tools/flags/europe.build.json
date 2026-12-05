@@ -1,0 +1,117 @@
+[
+ {
+  "promptId": "eu-eu",
+  "answer": "Cyprus",
+  "reason": "crowd rank 0.08 vs pageviews 0.73"
+ },
+ {
+  "promptId": "eu-eu",
+  "answer": "Malta",
+  "reason": "crowd rank 0.00 vs pageviews 0.62"
+ },
+ {
+  "promptId": "eu-euro",
+  "answer": "Monaco",
+  "reason": "crowd rank 0.08 vs pageviews 0.76"
+ },
+ {
+  "promptId": "eu-eu-noeuro",
+  "answer": "Romania",
+  "reason": "crowd rank 0.80 vs pageviews 0.00"
+ },
+ {
+  "promptId": "eu-eu-nonNATO",
+  "answer": "Austria",
+  "reason": "crowd rank 1.00 vs pageviews 0.33"
+ },
+ {
+  "promptId": "eu-eu-nonNATO",
+  "answer": "Ireland",
+  "reason": "crowd rank 0.67 vs pageviews 0.00"
+ },
+ {
+  "promptId": "eu-eu-nonNATO",
+  "answer": "Cyprus",
+  "reason": "crowd rank 0.33 vs pageviews 1.00"
+ },
+ {
+  "promptId": "eu-eu-nonNATO",
+  "answer": "Malta",
+  "reason": "crowd rank 0.00 vs pageviews 0.67"
+ },
+ {
+  "promptId": "eu-nordic",
+  "answer": "Norway",
+  "reason": "crowd rank 0.25 vs pageviews 1.00"
+ },
+ {
+  "promptId": "eu-island",
+  "answer": "Ireland",
+  "reason": "crowd rank 0.75 vs pageviews 0.00"
+ },
+ {
+  "promptId": "eu-small",
+  "answer": "Luxembourg",
+  "reason": "crowd rank 1.00 vs pageviews 0.38"
+ },
+ {
+  "promptId": "eu-small",
+  "answer": "Monaco",
+  "reason": "crowd rank 0.25 vs pageviews 1.00"
+ },
+ {
+  "promptId": "eu-danube",
+  "answer": "Croatia",
+  "reason": "crowd rank 0.11 vs pageviews 0.78"
+ },
+ {
+  "promptId": "eu-danube-capital",
+  "answer": "Serbia",
+  "reason": "crowd rank 0.33 vs pageviews 1.00"
+ },
+ {
+  "promptId": "eu-cap-B",
+  "answer": "Romania",
+  "reason": "crowd rank 0.83 vs pageviews 0.17"
+ },
+ {
+  "promptId": "eu-nordiccross",
+  "answer": "Norway",
+  "reason": "crowd rank 0.25 vs pageviews 1.00"
+ },
+ {
+  "promptId": "eu-borders-hungary",
+  "answer": "Croatia",
+  "reason": "crowd rank 0.17 vs pageviews 0.83"
+ },
+ {
+  "promptId": "eu-borders-montenegro",
+  "answer": "Serbia",
+  "reason": "crowd rank 1.00 vs pageviews 0.00"
+ },
+ {
+  "promptId": "eu-borders-montenegro",
+  "answer": "Bosnia and Herzegovina",
+  "reason": "crowd rank 0.33 vs pageviews 1.00"
+ },
+ {
+  "promptId": "eu-borders-north-macedonia",
+  "answer": "Greece",
+  "reason": "crowd rank 1.00 vs pageviews 0.33"
+ },
+ {
+  "promptId": "eu-borders-north-macedonia",
+  "answer": "Albania",
+  "reason": "crowd rank 0.00 vs pageviews 1.00"
+ },
+ {
+  "promptId": "eu-borders-serbia",
+  "answer": "Bosnia and Herzegovina",
+  "reason": "crowd rank 0.33 vs pageviews 1.00"
+ },
+ {
+  "promptId": "eu-borders-slovenia",
+  "answer": "Croatia",
+  "reason": "crowd rank 0.00 vs pageviews 0.67"
+ }
+]

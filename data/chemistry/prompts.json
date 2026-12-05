@@ -1,0 +1,6134 @@
+{
+ "game": "chemistry",
+ "vocab": [
+  [
+   "Hydrogen"
+  ],
+  [
+   "Helium"
+  ],
+  [
+   "Lithium"
+  ],
+  [
+   "Beryllium"
+  ],
+  [
+   "Boron"
+  ],
+  [
+   "Carbon"
+  ],
+  [
+   "Nitrogen"
+  ],
+  [
+   "Oxygen"
+  ],
+  [
+   "Fluorine"
+  ],
+  [
+   "Neon"
+  ],
+  [
+   "Sodium"
+  ],
+  [
+   "Magnesium"
+  ],
+  [
+   "Aluminium",
+   "Aluminum"
+  ],
+  [
+   "Silicon"
+  ],
+  [
+   "Phosphorus"
+  ],
+  [
+   "Sulfur",
+   "Sulphur"
+  ],
+  [
+   "Chlorine"
+  ],
+  [
+   "Argon"
+  ],
+  [
+   "Potassium"
+  ],
+  [
+   "Calcium"
+  ],
+  [
+   "Scandium"
+  ],
+  [
+   "Titanium"
+  ],
+  [
+   "Vanadium"
+  ],
+  [
+   "Chromium"
+  ],
+  [
+   "Manganese"
+  ],
+  [
+   "Iron"
+  ],
+  [
+   "Cobalt"
+  ],
+  [
+   "Nickel"
+  ],
+  [
+   "Copper"
+  ],
+  [
+   "Zinc"
+  ],
+  [
+   "Gallium"
+  ],
+  [
+   "Germanium"
+  ],
+  [
+   "Arsenic"
+  ],
+  [
+   "Selenium"
+  ],
+  [
+   "Bromine"
+  ],
+  [
+   "Krypton"
+  ],
+  [
+   "Rubidium"
+  ],
+  [
+   "Strontium"
+  ],
+  [
+   "Yttrium"
+  ],
+  [
+   "Zirconium"
+  ],
+  [
+   "Niobium"
+  ],
+  [
+   "Molybdenum"
+  ],
+  [
+   "Technetium"
+  ],
+  [
+   "Ruthenium"
+  ],
+  [
+   "Rhodium"
+  ],
+  [
+   "Palladium"
+  ],
+  [
+   "Silver"
+  ],
+  [
+   "Cadmium"
+  ],
+  [
+   "Indium"
+  ],
+  [
+   "Tin"
+  ],
+  [
+   "Antimony"
+  ],
+  [
+   "Tellurium"
+  ],
+  [
+   "Iodine"
+  ],
+  [
+   "Xenon"
+  ],
+  [
+   "Caesium",
+   "Cesium"
+  ],
+  [
+   "Barium"
+  ],
+  [
+   "Lanthanum"
+  ],
+  [
+   "Cerium"
+  ],
+  [
+   "Praseodymium"
+  ],
+  [
+   "Neodymium"
+  ],
+  [
+   "Promethium"
+  ],
+  [
+   "Samarium"
+  ],
+  [
+   "Europium"
+  ],
+  [
+   "Gadolinium"
+  ],
+  [
+   "Terbium"
+  ],
+  [
+   "Dysprosium"
+  ],
+  [
+   "Holmium"
+  ],
+  [
+   "Erbium"
+  ],
+  [
+   "Thulium"
+  ],
+  [
+   "Ytterbium"
+  ],
+  [
+   "Lutetium"
+  ],
+  [
+   "Hafnium"
+  ],
+  [
+   "Tantalum"
+  ],
+  [
+   "Tungsten"
+  ],
+  [
+   "Rhenium"
+  ],
+  [
+   "Osmium"
+  ],
+  [
+   "Iridium"
+  ],
+  [
+   "Platinum"
+  ],
+  [
+   "Gold"
+  ],
+  [
+   "Mercury"
+  ],
+  [
+   "Thallium"
+  ],
+  [
+   "Lead"
+  ],
+  [
+   "Bismuth"
+  ],
+  [
+   "Polonium"
+  ],
+  [
+   "Astatine"
+  ],
+  [
+   "Radon"
+  ],
+  [
+   "Francium"
+  ],
+  [
+   "Radium"
+  ],
+  [
+   "Actinium"
+  ],
+  [
+   "Thorium"
+  ],
+  [
+   "Protactinium"
+  ],
+  [
+   "Uranium"
+  ],
+  [
+   "Neptunium"
+  ],
+  [
+   "Plutonium"
+  ],
+  [
+   "Americium"
+  ],
+  [
+   "Curium"
+  ],
+  [
+   "Berkelium"
+  ],
+  [
+   "Californium"
+  ],
+  [
+   "Einsteinium"
+  ],
+  [
+   "Fermium"
+  ],
+  [
+   "Mendelevium"
+  ],
+  [
+   "Nobelium"
+  ],
+  [
+   "Lawrencium"
+  ],
+  [
+   "Rutherfordium"
+  ],
+  [
+   "Dubnium"
+  ],
+  [
+   "Seaborgium"
+  ],
+  [
+   "Bohrium"
+  ],
+  [
+   "Hassium"
+  ],
+  [
+   "Meitnerium"
+  ],
+  [
+   "Darmstadtium"
+  ],
+  [
+   "Roentgenium",
+   "Rontgenium"
+  ],
+  [
+   "Copernicium"
+  ],
+  [
+   "Nihonium"
+  ],
+  [
+   "Flerovium"
+  ],
+  [
+   "Moscovium"
+  ],
+  [
+   "Livermorium"
+  ],
+  [
+   "Tennessine"
+  ],
+  [
+   "Oganesson"
+  ],
+  "Water",
+  "Salt",
+  "Table salt",
+  "Glucose",
+  "Ethanol",
+  "Methane",
+  "Carbon dioxide",
+  "Ammonia",
+  "Benzene",
+  "Ozone",
+  "Hydrogen peroxide",
+  "Caffeine",
+  "Aspirin",
+  "Nicotine",
+  "Morphine",
+  "Penicillin",
+  "DNA",
+  "RNA",
+  "ATP",
+  "Chlorophyll",
+  "Hemoglobin",
+  "Insulin",
+  "Cholesterol",
+  "Urea",
+  "Sodium chloride"
+ ],
+ "prompts": [
+  {
+   "id": "chem-noble",
+   "text": "Name a noble gas.",
+   "answers": [
+    {
+     "name": "Helium",
+     "tier": 0,
+     "aliases": [
+      "He"
+     ]
+    },
+    {
+     "name": "Neon",
+     "tier": 1,
+     "aliases": [
+      "Ne"
+     ]
+    },
+    {
+     "name": "Xenon",
+     "tier": 1,
+     "aliases": [
+      "Xe"
+     ]
+    },
+    {
+     "name": "Argon",
+     "tier": 2,
+     "aliases": [
+      "Ar"
+     ]
+    },
+    {
+     "name": "Oganesson",
+     "tier": 2,
+     "aliases": [
+      "Og"
+     ]
+    },
+    {
+     "name": "Radon",
+     "tier": 2,
+     "aliases": [
+      "Rn"
+     ]
+    },
+    {
+     "name": "Krypton",
+     "tier": 2,
+     "aliases": [
+      "Kr"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-halogen",
+   "text": "Name a halogen.",
+   "answers": [
+    {
+     "name": "Chlorine",
+     "tier": 0,
+     "aliases": [
+      "Cl"
+     ]
+    },
+    {
+     "name": "Iodine",
+     "tier": 1,
+     "aliases": [
+      "I"
+     ]
+    },
+    {
+     "name": "Fluorine",
+     "tier": 1,
+     "aliases": [
+      "F"
+     ]
+    },
+    {
+     "name": "Bromine",
+     "tier": 2,
+     "aliases": [
+      "Br"
+     ]
+    },
+    {
+     "name": "Astatine",
+     "tier": 2,
+     "aliases": [
+      "At"
+     ]
+    },
+    {
+     "name": "Tennessine",
+     "tier": 2,
+     "aliases": [
+      "Ts"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-alkali",
+   "text": "Name an alkali metal.",
+   "answers": [
+    {
+     "name": "Lithium",
+     "tier": 0,
+     "aliases": [
+      "Li"
+     ]
+    },
+    {
+     "name": "Sodium",
+     "tier": 1,
+     "aliases": [
+      "Na"
+     ]
+    },
+    {
+     "name": "Potassium",
+     "tier": 1,
+     "aliases": [
+      "K"
+     ]
+    },
+    {
+     "name": "Caesium",
+     "tier": 2,
+     "aliases": [
+      "Cs",
+      "Cesium"
+     ]
+    },
+    {
+     "name": "Rubidium",
+     "tier": 2,
+     "aliases": [
+      "Rb"
+     ]
+    },
+    {
+     "name": "Francium",
+     "tier": 2,
+     "aliases": [
+      "Fr"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-alkaline",
+   "text": "Name an alkaline earth metal.",
+   "answers": [
+    {
+     "name": "Magnesium",
+     "tier": 0,
+     "aliases": [
+      "Mg"
+     ]
+    },
+    {
+     "name": "Beryllium",
+     "tier": 1,
+     "aliases": [
+      "Be"
+     ]
+    },
+    {
+     "name": "Calcium",
+     "tier": 1,
+     "aliases": [
+      "Ca"
+     ]
+    },
+    {
+     "name": "Radium",
+     "tier": 2,
+     "aliases": [
+      "Ra"
+     ]
+    },
+    {
+     "name": "Strontium",
+     "tier": 2,
+     "aliases": [
+      "Sr"
+     ]
+    },
+    {
+     "name": "Barium",
+     "tier": 2,
+     "aliases": [
+      "Ba"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-lanthanide",
+   "text": "Name a lanthanide.",
+   "answers": [
+    {
+     "name": "Neodymium",
+     "tier": 0,
+     "aliases": [
+      "Nd"
+     ]
+    },
+    {
+     "name": "Lanthanum",
+     "tier": 0,
+     "aliases": [
+      "La"
+     ]
+    },
+    {
+     "name": "Cerium",
+     "tier": 1,
+     "aliases": [
+      "Ce"
+     ]
+    },
+    {
+     "name": "Promethium",
+     "tier": 1,
+     "aliases": [
+      "Pm"
+     ]
+    },
+    {
+     "name": "Gadolinium",
+     "tier": 2,
+     "aliases": [
+      "Gd"
+     ]
+    },
+    {
+     "name": "Samarium",
+     "tier": 2,
+     "aliases": [
+      "Sm"
+     ]
+    },
+    {
+     "name": "Praseodymium",
+     "tier": 2,
+     "aliases": [
+      "Pr"
+     ]
+    },
+    {
+     "name": "Holmium",
+     "tier": 2,
+     "aliases": [
+      "Ho"
+     ]
+    },
+    {
+     "name": "Europium",
+     "tier": 2,
+     "aliases": [
+      "Eu"
+     ]
+    },
+    {
+     "name": "Dysprosium",
+     "tier": 2,
+     "aliases": [
+      "Dy"
+     ]
+    },
+    {
+     "name": "Terbium",
+     "tier": 3,
+     "aliases": [
+      "Tb"
+     ]
+    },
+    {
+     "name": "Lutetium",
+     "tier": 3,
+     "aliases": [
+      "Lu"
+     ]
+    },
+    {
+     "name": "Ytterbium",
+     "tier": 3,
+     "aliases": [
+      "Yb"
+     ]
+    },
+    {
+     "name": "Erbium",
+     "tier": 4,
+     "aliases": [
+      "Er"
+     ]
+    },
+    {
+     "name": "Thulium",
+     "tier": 4,
+     "aliases": [
+      "Tm"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-actinide",
+   "text": "Name an actinide.",
+   "answers": [
+    {
+     "name": "Thorium",
+     "tier": 0,
+     "aliases": [
+      "Th"
+     ]
+    },
+    {
+     "name": "Uranium",
+     "tier": 0,
+     "aliases": [
+      "U"
+     ]
+    },
+    {
+     "name": "Protactinium",
+     "tier": 1,
+     "aliases": [
+      "Pa"
+     ]
+    },
+    {
+     "name": "Plutonium",
+     "tier": 1,
+     "aliases": [
+      "Pu"
+     ]
+    },
+    {
+     "name": "Actinium",
+     "tier": 2,
+     "aliases": [
+      "Ac"
+     ]
+    },
+    {
+     "name": "Neptunium",
+     "tier": 2,
+     "aliases": [
+      "Np"
+     ]
+    },
+    {
+     "name": "Americium",
+     "tier": 2,
+     "aliases": [
+      "Am"
+     ]
+    },
+    {
+     "name": "Californium",
+     "tier": 2,
+     "aliases": [
+      "Cf"
+     ]
+    },
+    {
+     "name": "Curium",
+     "tier": 2,
+     "aliases": [
+      "Cm"
+     ]
+    },
+    {
+     "name": "Einsteinium",
+     "tier": 2,
+     "aliases": [
+      "Es"
+     ]
+    },
+    {
+     "name": "Berkelium",
+     "tier": 3,
+     "aliases": [
+      "Bk"
+     ]
+    },
+    {
+     "name": "Fermium",
+     "tier": 3,
+     "aliases": [
+      "Fm"
+     ]
+    },
+    {
+     "name": "Lawrencium",
+     "tier": 3,
+     "aliases": [
+      "Lr"
+     ]
+    },
+    {
+     "name": "Mendelevium",
+     "tier": 4,
+     "aliases": [
+      "Md"
+     ]
+    },
+    {
+     "name": "Nobelium",
+     "tier": 4,
+     "aliases": [
+      "No"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-metalloid",
+   "text": "Name a metalloid.",
+   "answers": [
+    {
+     "name": "Silicon",
+     "tier": 0,
+     "aliases": [
+      "Si"
+     ]
+    },
+    {
+     "name": "Boron",
+     "tier": 1,
+     "aliases": [
+      "B"
+     ]
+    },
+    {
+     "name": "Antimony",
+     "tier": 1,
+     "aliases": [
+      "Sb"
+     ]
+    },
+    {
+     "name": "Arsenic",
+     "tier": 2,
+     "aliases": [
+      "As"
+     ]
+    },
+    {
+     "name": "Germanium",
+     "tier": 2,
+     "aliases": [
+      "Ge"
+     ]
+    },
+    {
+     "name": "Tellurium",
+     "tier": 2,
+     "aliases": [
+      "Te"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-transition",
+   "text": "Name a transition metal.",
+   "answers": [
+    {
+     "name": "Titanium",
+     "tier": 0,
+     "aliases": [
+      "Ti"
+     ]
+    },
+    {
+     "name": "Iron",
+     "tier": 0,
+     "aliases": [
+      "Fe"
+     ]
+    },
+    {
+     "name": "Copper",
+     "tier": 0,
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "name": "Cobalt",
+     "tier": 0,
+     "aliases": [
+      "Co"
+     ]
+    },
+    {
+     "name": "Chromium",
+     "tier": 1,
+     "aliases": [
+      "Cr"
+     ]
+    },
+    {
+     "name": "Zinc",
+     "tier": 1,
+     "aliases": [
+      "Zn"
+     ]
+    },
+    {
+     "name": "Vanadium",
+     "tier": 1,
+     "aliases": [
+      "V"
+     ]
+    },
+    {
+     "name": "Manganese",
+     "tier": 1,
+     "aliases": [
+      "Mn"
+     ]
+    },
+    {
+     "name": "Nickel",
+     "tier": 1,
+     "aliases": [
+      "Ni"
+     ]
+    },
+    {
+     "name": "Silver",
+     "tier": 2,
+     "aliases": [
+      "Ag"
+     ]
+    },
+    {
+     "name": "Tungsten",
+     "tier": 2,
+     "aliases": [
+      "W"
+     ]
+    },
+    {
+     "name": "Scandium",
+     "tier": 2,
+     "aliases": [
+      "Sc"
+     ]
+    },
+    {
+     "name": "Palladium",
+     "tier": 2,
+     "aliases": [
+      "Pd"
+     ]
+    },
+    {
+     "name": "Gold",
+     "tier": 2,
+     "aliases": [
+      "Au"
+     ]
+    },
+    {
+     "name": "Molybdenum",
+     "tier": 2,
+     "aliases": [
+      "Mo"
+     ]
+    },
+    {
+     "name": "Mercury",
+     "tier": 2,
+     "aliases": [
+      "Hg"
+     ]
+    },
+    {
+     "name": "Zirconium",
+     "tier": 3,
+     "aliases": [
+      "Zr"
+     ]
+    },
+    {
+     "name": "Platinum",
+     "tier": 3,
+     "aliases": [
+      "Pt"
+     ]
+    },
+    {
+     "name": "Yttrium",
+     "tier": 3,
+     "aliases": [
+      "Y"
+     ]
+    },
+    {
+     "name": "Niobium",
+     "tier": 3,
+     "aliases": [
+      "Nb"
+     ]
+    },
+    {
+     "name": "Iridium",
+     "tier": 3,
+     "aliases": [
+      "Ir"
+     ]
+    },
+    {
+     "name": "Technetium",
+     "tier": 3,
+     "aliases": [
+      "Tc"
+     ]
+    },
+    {
+     "name": "Rhodium",
+     "tier": 3,
+     "aliases": [
+      "Rh"
+     ]
+    },
+    {
+     "name": "Osmium",
+     "tier": 3,
+     "aliases": [
+      "Os"
+     ]
+    },
+    {
+     "name": "Cadmium",
+     "tier": 3,
+     "aliases": [
+      "Cd"
+     ]
+    },
+    {
+     "name": "Tantalum",
+     "tier": 4,
+     "aliases": [
+      "Ta"
+     ]
+    },
+    {
+     "name": "Ruthenium",
+     "tier": 4,
+     "aliases": [
+      "Ru"
+     ]
+    },
+    {
+     "name": "Hafnium",
+     "tier": 4,
+     "aliases": [
+      "Hf"
+     ]
+    },
+    {
+     "name": "Rhenium",
+     "tier": 4,
+     "aliases": [
+      "Re"
+     ]
+    },
+    {
+     "name": "Rutherfordium",
+     "tier": 4,
+     "aliases": [
+      "Rf"
+     ]
+    },
+    {
+     "name": "Seaborgium",
+     "tier": 4,
+     "aliases": [
+      "Sg"
+     ]
+    },
+    {
+     "name": "Copernicium",
+     "tier": 4,
+     "aliases": [
+      "Cn"
+     ]
+    },
+    {
+     "name": "Dubnium",
+     "tier": 4,
+     "aliases": [
+      "Db"
+     ]
+    },
+    {
+     "name": "Roentgenium",
+     "tier": 5,
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ]
+    },
+    {
+     "name": "Hassium",
+     "tier": 5,
+     "aliases": [
+      "Hs"
+     ]
+    },
+    {
+     "name": "Darmstadtium",
+     "tier": 5,
+     "aliases": [
+      "Ds"
+     ]
+    },
+    {
+     "name": "Meitnerium",
+     "tier": 5,
+     "aliases": [
+      "Mt"
+     ]
+    },
+    {
+     "name": "Bohrium",
+     "tier": 5,
+     "aliases": [
+      "Bh"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-gas",
+   "text": "Name an element that is a gas at room temperature.",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "tier": 0,
+     "aliases": [
+      "H"
+     ]
+    },
+    {
+     "name": "Helium",
+     "tier": 0,
+     "aliases": [
+      "He"
+     ]
+    },
+    {
+     "name": "Oxygen",
+     "tier": 1,
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Nitrogen",
+     "tier": 2,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Chlorine",
+     "tier": 2,
+     "aliases": [
+      "Cl"
+     ]
+    },
+    {
+     "name": "Neon",
+     "tier": 2,
+     "aliases": [
+      "Ne"
+     ]
+    },
+    {
+     "name": "Fluorine",
+     "tier": 2,
+     "aliases": [
+      "F"
+     ]
+    },
+    {
+     "name": "Xenon",
+     "tier": 2,
+     "aliases": [
+      "Xe"
+     ]
+    },
+    {
+     "name": "Argon",
+     "tier": 3,
+     "aliases": [
+      "Ar"
+     ]
+    },
+    {
+     "name": "Radon",
+     "tier": 3,
+     "aliases": [
+      "Rn"
+     ]
+    },
+    {
+     "name": "Krypton",
+     "tier": 4,
+     "aliases": [
+      "Kr"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-diatomic",
+   "text": "Name an element that exists as diatomic molecules (like O₂).",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "tier": 0,
+     "aliases": [
+      "H"
+     ]
+    },
+    {
+     "name": "Nitrogen",
+     "tier": 1,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Oxygen",
+     "tier": 1,
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Chlorine",
+     "tier": 2,
+     "aliases": [
+      "Cl"
+     ]
+    },
+    {
+     "name": "Fluorine",
+     "tier": 2,
+     "aliases": [
+      "F"
+     ]
+    },
+    {
+     "name": "Iodine",
+     "tier": 2,
+     "aliases": [
+      "I"
+     ]
+    },
+    {
+     "name": "Bromine",
+     "tier": 2,
+     "aliases": [
+      "Br"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-first20",
+   "text": "Name one of the first 20 elements (atomic numbers 1–20).",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "tier": 0,
+     "aliases": [
+      "H"
+     ]
+    },
+    {
+     "name": "Helium",
+     "tier": 0,
+     "aliases": [
+      "He"
+     ]
+    },
+    {
+     "name": "Lithium",
+     "tier": 1,
+     "aliases": [
+      "Li"
+     ]
+    },
+    {
+     "name": "Oxygen",
+     "tier": 1,
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Carbon",
+     "tier": 1,
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "name": "Nitrogen",
+     "tier": 2,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Aluminium",
+     "tier": 2,
+     "aliases": [
+      "Al",
+      "Aluminum"
+     ]
+    },
+    {
+     "name": "Boron",
+     "tier": 2,
+     "aliases": [
+      "B"
+     ]
+    },
+    {
+     "name": "Sulfur",
+     "tier": 2,
+     "aliases": [
+      "S",
+      "Sulphur"
+     ]
+    },
+    {
+     "name": "Sodium",
+     "tier": 3,
+     "aliases": [
+      "Na"
+     ]
+    },
+    {
+     "name": "Beryllium",
+     "tier": 3,
+     "aliases": [
+      "Be"
+     ]
+    },
+    {
+     "name": "Silicon",
+     "tier": 3,
+     "aliases": [
+      "Si"
+     ]
+    },
+    {
+     "name": "Neon",
+     "tier": 3,
+     "aliases": [
+      "Ne"
+     ]
+    },
+    {
+     "name": "Magnesium",
+     "tier": 4,
+     "aliases": [
+      "Mg"
+     ]
+    },
+    {
+     "name": "Potassium",
+     "tier": 4,
+     "aliases": [
+      "K"
+     ]
+    },
+    {
+     "name": "Phosphorus",
+     "tier": 4,
+     "aliases": [
+      "P"
+     ]
+    },
+    {
+     "name": "Fluorine",
+     "tier": 4,
+     "aliases": [
+      "F"
+     ]
+    },
+    {
+     "name": "Chlorine",
+     "tier": 4,
+     "aliases": [
+      "Cl"
+     ]
+    },
+    {
+     "name": "Argon",
+     "tier": 5,
+     "aliases": [
+      "Ar"
+     ]
+    },
+    {
+     "name": "Calcium",
+     "tier": 5,
+     "aliases": [
+      "Ca"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-period2",
+   "text": "Name an element in period 2 of the periodic table.",
+   "answers": [
+    {
+     "name": "Lithium",
+     "tier": 0,
+     "aliases": [
+      "Li"
+     ]
+    },
+    {
+     "name": "Carbon",
+     "tier": 1,
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "name": "Oxygen",
+     "tier": 2,
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Boron",
+     "tier": 2,
+     "aliases": [
+      "B"
+     ]
+    },
+    {
+     "name": "Nitrogen",
+     "tier": 2,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Beryllium",
+     "tier": 2,
+     "aliases": [
+      "Be"
+     ]
+    },
+    {
+     "name": "Neon",
+     "tier": 3,
+     "aliases": [
+      "Ne"
+     ]
+    },
+    {
+     "name": "Fluorine",
+     "tier": 4,
+     "aliases": [
+      "F"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-group14",
+   "text": "Name an element in group 14 (the carbon group).",
+   "answers": [
+    {
+     "name": "Carbon",
+     "tier": 0,
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "name": "Silicon",
+     "tier": 1,
+     "aliases": [
+      "Si"
+     ]
+    },
+    {
+     "name": "Lead",
+     "tier": 1,
+     "aliases": [
+      "Pb"
+     ]
+    },
+    {
+     "name": "Tin",
+     "tier": 2,
+     "aliases": [
+      "Sn"
+     ]
+    },
+    {
+     "name": "Germanium",
+     "tier": 2,
+     "aliases": [
+      "Ge"
+     ]
+    },
+    {
+     "name": "Flerovium",
+     "tier": 2,
+     "aliases": [
+      "Fl"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-group15",
+   "text": "Name an element in group 15 (the nitrogen group).",
+   "answers": [
+    {
+     "name": "Nitrogen",
+     "tier": 0,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Antimony",
+     "tier": 1,
+     "aliases": [
+      "Sb"
+     ]
+    },
+    {
+     "name": "Phosphorus",
+     "tier": 1,
+     "aliases": [
+      "P"
+     ]
+    },
+    {
+     "name": "Arsenic",
+     "tier": 2,
+     "aliases": [
+      "As"
+     ]
+    },
+    {
+     "name": "Bismuth",
+     "tier": 2,
+     "aliases": [
+      "Bi"
+     ]
+    },
+    {
+     "name": "Moscovium",
+     "tier": 2,
+     "aliases": [
+      "Mc"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-group16",
+   "text": "Name an element in group 16 (the chalcogens).",
+   "answers": [
+    {
+     "name": "Oxygen",
+     "tier": 0,
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Sulfur",
+     "tier": 1,
+     "aliases": [
+      "S",
+      "Sulphur"
+     ]
+    },
+    {
+     "name": "Selenium",
+     "tier": 1,
+     "aliases": [
+      "Se"
+     ]
+    },
+    {
+     "name": "Tellurium",
+     "tier": 2,
+     "aliases": [
+      "Te"
+     ]
+    },
+    {
+     "name": "Polonium",
+     "tier": 2,
+     "aliases": [
+      "Po"
+     ]
+    },
+    {
+     "name": "Livermorium",
+     "tier": 2,
+     "aliases": [
+      "Lv"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-coinage",
+   "text": "Name an element in the copper group (group 11).",
+   "answers": [
+    {
+     "name": "Copper",
+     "tier": 0,
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "name": "Gold",
+     "tier": 1,
+     "aliases": [
+      "Au"
+     ]
+    },
+    {
+     "name": "Silver",
+     "tier": 2,
+     "aliases": [
+      "Ag"
+     ]
+    },
+    {
+     "name": "Roentgenium",
+     "tier": 2,
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-pgm",
+   "text": "Name a platinum-group metal.",
+   "answers": [
+    {
+     "name": "Palladium",
+     "tier": 0,
+     "aliases": [
+      "Pd"
+     ]
+    },
+    {
+     "name": "Ruthenium",
+     "tier": 1,
+     "aliases": [
+      "Ru"
+     ]
+    },
+    {
+     "name": "Rhodium",
+     "tier": 1,
+     "aliases": [
+      "Rh"
+     ]
+    },
+    {
+     "name": "Platinum",
+     "tier": 2,
+     "aliases": [
+      "Pt"
+     ]
+    },
+    {
+     "name": "Osmium",
+     "tier": 2,
+     "aliases": [
+      "Os"
+     ]
+    },
+    {
+     "name": "Iridium",
+     "tier": 2,
+     "aliases": [
+      "Ir"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-single-letter",
+   "text": "Name an element whose symbol is a single letter.",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "tier": 0,
+     "aliases": [
+      "H"
+     ]
+    },
+    {
+     "name": "Oxygen",
+     "tier": 0,
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Carbon",
+     "tier": 1,
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "name": "Nitrogen",
+     "tier": 1,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Boron",
+     "tier": 2,
+     "aliases": [
+      "B"
+     ]
+    },
+    {
+     "name": "Sulfur",
+     "tier": 2,
+     "aliases": [
+      "S",
+      "Sulphur"
+     ]
+    },
+    {
+     "name": "Tungsten",
+     "tier": 2,
+     "aliases": [
+      "W"
+     ]
+    },
+    {
+     "name": "Phosphorus",
+     "tier": 2,
+     "aliases": [
+      "P"
+     ]
+    },
+    {
+     "name": "Potassium",
+     "tier": 2,
+     "aliases": [
+      "K"
+     ]
+    },
+    {
+     "name": "Fluorine",
+     "tier": 3,
+     "aliases": [
+      "F"
+     ]
+    },
+    {
+     "name": "Uranium",
+     "tier": 3,
+     "aliases": [
+      "U"
+     ]
+    },
+    {
+     "name": "Iodine",
+     "tier": 3,
+     "aliases": [
+      "I"
+     ]
+    },
+    {
+     "name": "Vanadium",
+     "tier": 3,
+     "aliases": [
+      "V"
+     ]
+    },
+    {
+     "name": "Yttrium",
+     "tier": 4,
+     "aliases": [
+      "Y"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-latin",
+   "text": "Name an element whose symbol does not come from its English name (like Fe for iron).",
+   "answers": [
+    {
+     "name": "Copper",
+     "tier": 0,
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "name": "Iron",
+     "tier": 0,
+     "aliases": [
+      "Fe"
+     ]
+    },
+    {
+     "name": "Silver",
+     "tier": 1,
+     "aliases": [
+      "Ag"
+     ]
+    },
+    {
+     "name": "Gold",
+     "tier": 2,
+     "aliases": [
+      "Au"
+     ]
+    },
+    {
+     "name": "Tungsten",
+     "tier": 2,
+     "aliases": [
+      "W"
+     ]
+    },
+    {
+     "name": "Sodium",
+     "tier": 2,
+     "aliases": [
+      "Na"
+     ]
+    },
+    {
+     "name": "Potassium",
+     "tier": 2,
+     "aliases": [
+      "K"
+     ]
+    },
+    {
+     "name": "Mercury",
+     "tier": 2,
+     "aliases": [
+      "Hg"
+     ]
+    },
+    {
+     "name": "Tin",
+     "tier": 3,
+     "aliases": [
+      "Sn"
+     ]
+    },
+    {
+     "name": "Antimony",
+     "tier": 3,
+     "aliases": [
+      "Sb"
+     ]
+    },
+    {
+     "name": "Lead",
+     "tier": 4,
+     "aliases": [
+      "Pb"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-place",
+   "text": "Name an element named after a place.",
+   "answers": [
+    {
+     "name": "Magnesium",
+     "tier": 0,
+     "aliases": [
+      "Mg"
+     ]
+    },
+    {
+     "name": "Copper",
+     "tier": 0,
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "name": "Manganese",
+     "tier": 0,
+     "aliases": [
+      "Mn"
+     ]
+    },
+    {
+     "name": "Gallium",
+     "tier": 1,
+     "aliases": [
+      "Ga"
+     ]
+    },
+    {
+     "name": "Germanium",
+     "tier": 1,
+     "aliases": [
+      "Ge"
+     ]
+    },
+    {
+     "name": "Scandium",
+     "tier": 1,
+     "aliases": [
+      "Sc"
+     ]
+    },
+    {
+     "name": "Yttrium",
+     "tier": 1,
+     "aliases": [
+      "Y"
+     ]
+    },
+    {
+     "name": "Strontium",
+     "tier": 2,
+     "aliases": [
+      "Sr"
+     ]
+    },
+    {
+     "name": "Polonium",
+     "tier": 2,
+     "aliases": [
+      "Po"
+     ]
+    },
+    {
+     "name": "Ruthenium",
+     "tier": 2,
+     "aliases": [
+      "Ru"
+     ]
+    },
+    {
+     "name": "Holmium",
+     "tier": 2,
+     "aliases": [
+      "Ho"
+     ]
+    },
+    {
+     "name": "Francium",
+     "tier": 2,
+     "aliases": [
+      "Fr"
+     ]
+    },
+    {
+     "name": "Europium",
+     "tier": 2,
+     "aliases": [
+      "Eu"
+     ]
+    },
+    {
+     "name": "Rhenium",
+     "tier": 3,
+     "aliases": [
+      "Re"
+     ]
+    },
+    {
+     "name": "Californium",
+     "tier": 3,
+     "aliases": [
+      "Cf"
+     ]
+    },
+    {
+     "name": "Moscovium",
+     "tier": 3,
+     "aliases": [
+      "Mc"
+     ]
+    },
+    {
+     "name": "Hafnium",
+     "tier": 3,
+     "aliases": [
+      "Hf"
+     ]
+    },
+    {
+     "name": "Americium",
+     "tier": 3,
+     "aliases": [
+      "Am"
+     ]
+    },
+    {
+     "name": "Terbium",
+     "tier": 3,
+     "aliases": [
+      "Tb"
+     ]
+    },
+    {
+     "name": "Lutetium",
+     "tier": 3,
+     "aliases": [
+      "Lu"
+     ]
+    },
+    {
+     "name": "Tennessine",
+     "tier": 4,
+     "aliases": [
+      "Ts"
+     ]
+    },
+    {
+     "name": "Ytterbium",
+     "tier": 4,
+     "aliases": [
+      "Yb"
+     ]
+    },
+    {
+     "name": "Erbium",
+     "tier": 4,
+     "aliases": [
+      "Er"
+     ]
+    },
+    {
+     "name": "Thulium",
+     "tier": 4,
+     "aliases": [
+      "Tm"
+     ]
+    },
+    {
+     "name": "Berkelium",
+     "tier": 4,
+     "aliases": [
+      "Bk"
+     ]
+    },
+    {
+     "name": "Nihonium",
+     "tier": 4,
+     "aliases": [
+      "Nh"
+     ]
+    },
+    {
+     "name": "Livermorium",
+     "tier": 5,
+     "aliases": [
+      "Lv"
+     ]
+    },
+    {
+     "name": "Darmstadtium",
+     "tier": 5,
+     "aliases": [
+      "Ds"
+     ]
+    },
+    {
+     "name": "Hassium",
+     "tier": 5,
+     "aliases": [
+      "Hs"
+     ]
+    },
+    {
+     "name": "Dubnium",
+     "tier": 5,
+     "aliases": [
+      "Db"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-person",
+   "text": "Name an element named after a person.",
+   "answers": [
+    {
+     "name": "Gadolinium",
+     "tier": 0,
+     "aliases": [
+      "Gd"
+     ]
+    },
+    {
+     "name": "Samarium",
+     "tier": 0,
+     "aliases": [
+      "Sm"
+     ]
+    },
+    {
+     "name": "Curium",
+     "tier": 1,
+     "aliases": [
+      "Cm"
+     ]
+    },
+    {
+     "name": "Einsteinium",
+     "tier": 1,
+     "aliases": [
+      "Es"
+     ]
+    },
+    {
+     "name": "Fermium",
+     "tier": 2,
+     "aliases": [
+      "Fm"
+     ]
+    },
+    {
+     "name": "Lawrencium",
+     "tier": 2,
+     "aliases": [
+      "Lr"
+     ]
+    },
+    {
+     "name": "Oganesson",
+     "tier": 2,
+     "aliases": [
+      "Og"
+     ]
+    },
+    {
+     "name": "Nobelium",
+     "tier": 3,
+     "aliases": [
+      "No"
+     ]
+    },
+    {
+     "name": "Rutherfordium",
+     "tier": 3,
+     "aliases": [
+      "Rf"
+     ]
+    },
+    {
+     "name": "Mendelevium",
+     "tier": 3,
+     "aliases": [
+      "Md"
+     ]
+    },
+    {
+     "name": "Copernicium",
+     "tier": 3,
+     "aliases": [
+      "Cn"
+     ]
+    },
+    {
+     "name": "Flerovium",
+     "tier": 4,
+     "aliases": [
+      "Fl"
+     ]
+    },
+    {
+     "name": "Seaborgium",
+     "tier": 4,
+     "aliases": [
+      "Sg"
+     ]
+    },
+    {
+     "name": "Roentgenium",
+     "tier": 4,
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ]
+    },
+    {
+     "name": "Meitnerium",
+     "tier": 5,
+     "aliases": [
+      "Mt"
+     ]
+    },
+    {
+     "name": "Bohrium",
+     "tier": 5,
+     "aliases": [
+      "Bh"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-sky",
+   "text": "Name an element named after a planet, moon, star or other body in space.",
+   "answers": [
+    {
+     "name": "Helium",
+     "tier": 0,
+     "aliases": [
+      "He"
+     ]
+    },
+    {
+     "name": "Mercury",
+     "tier": 1,
+     "aliases": [
+      "Hg"
+     ]
+    },
+    {
+     "name": "Selenium",
+     "tier": 2,
+     "aliases": [
+      "Se"
+     ]
+    },
+    {
+     "name": "Palladium",
+     "tier": 2,
+     "aliases": [
+      "Pd"
+     ]
+    },
+    {
+     "name": "Uranium",
+     "tier": 2,
+     "aliases": [
+      "U"
+     ]
+    },
+    {
+     "name": "Tellurium",
+     "tier": 2,
+     "aliases": [
+      "Te"
+     ]
+    },
+    {
+     "name": "Plutonium",
+     "tier": 3,
+     "aliases": [
+      "Pu"
+     ]
+    },
+    {
+     "name": "Cerium",
+     "tier": 3,
+     "aliases": [
+      "Ce"
+     ]
+    },
+    {
+     "name": "Neptunium",
+     "tier": 4,
+     "aliases": [
+      "Np"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-myth",
+   "text": "Name an element named after a figure from mythology.",
+   "answers": [
+    {
+     "name": "Titanium",
+     "tier": 0,
+     "aliases": [
+      "Ti"
+     ]
+    },
+    {
+     "name": "Vanadium",
+     "tier": 1,
+     "aliases": [
+      "V"
+     ]
+    },
+    {
+     "name": "Mercury",
+     "tier": 1,
+     "aliases": [
+      "Hg"
+     ]
+    },
+    {
+     "name": "Niobium",
+     "tier": 2,
+     "aliases": [
+      "Nb"
+     ]
+    },
+    {
+     "name": "Tantalum",
+     "tier": 2,
+     "aliases": [
+      "Ta"
+     ]
+    },
+    {
+     "name": "Thorium",
+     "tier": 2,
+     "aliases": [
+      "Th"
+     ]
+    },
+    {
+     "name": "Promethium",
+     "tier": 2,
+     "aliases": [
+      "Pm"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-noium",
+   "text": "Name an element whose name does not end in \"-ium\".",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "tier": 0,
+     "aliases": [
+      "H"
+     ]
+    },
+    {
+     "name": "Oxygen",
+     "tier": 0,
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Carbon",
+     "tier": 0,
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "name": "Nitrogen",
+     "tier": 0,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Sulfur",
+     "tier": 1,
+     "aliases": [
+      "S",
+      "Sulphur"
+     ]
+    },
+    {
+     "name": "Copper",
+     "tier": 1,
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "name": "Iron",
+     "tier": 1,
+     "aliases": [
+      "Fe"
+     ]
+    },
+    {
+     "name": "Silicon",
+     "tier": 1,
+     "aliases": [
+      "Si"
+     ]
+    },
+    {
+     "name": "Boron",
+     "tier": 1,
+     "aliases": [
+      "B"
+     ]
+    },
+    {
+     "name": "Silver",
+     "tier": 2,
+     "aliases": [
+      "Ag"
+     ]
+    },
+    {
+     "name": "Chlorine",
+     "tier": 2,
+     "aliases": [
+      "Cl"
+     ]
+    },
+    {
+     "name": "Phosphorus",
+     "tier": 2,
+     "aliases": [
+      "P"
+     ]
+    },
+    {
+     "name": "Cobalt",
+     "tier": 2,
+     "aliases": [
+      "Co"
+     ]
+    },
+    {
+     "name": "Tungsten",
+     "tier": 2,
+     "aliases": [
+      "W"
+     ]
+    },
+    {
+     "name": "Gold",
+     "tier": 2,
+     "aliases": [
+      "Au"
+     ]
+    },
+    {
+     "name": "Mercury",
+     "tier": 2,
+     "aliases": [
+      "Hg"
+     ]
+    },
+    {
+     "name": "Antimony",
+     "tier": 2,
+     "aliases": [
+      "Sb"
+     ]
+    },
+    {
+     "name": "Tin",
+     "tier": 3,
+     "aliases": [
+      "Sn"
+     ]
+    },
+    {
+     "name": "Neon",
+     "tier": 3,
+     "aliases": [
+      "Ne"
+     ]
+    },
+    {
+     "name": "Arsenic",
+     "tier": 3,
+     "aliases": [
+      "As"
+     ]
+    },
+    {
+     "name": "Fluorine",
+     "tier": 3,
+     "aliases": [
+      "F"
+     ]
+    },
+    {
+     "name": "Zinc",
+     "tier": 3,
+     "aliases": [
+      "Zn"
+     ]
+    },
+    {
+     "name": "Manganese",
+     "tier": 3,
+     "aliases": [
+      "Mn"
+     ]
+    },
+    {
+     "name": "Nickel",
+     "tier": 3,
+     "aliases": [
+      "Ni"
+     ]
+    },
+    {
+     "name": "Platinum",
+     "tier": 3,
+     "aliases": [
+      "Pt"
+     ]
+    },
+    {
+     "name": "Lead",
+     "tier": 4,
+     "aliases": [
+      "Pb"
+     ]
+    },
+    {
+     "name": "Argon",
+     "tier": 4,
+     "aliases": [
+      "Ar"
+     ]
+    },
+    {
+     "name": "Xenon",
+     "tier": 4,
+     "aliases": [
+      "Xe"
+     ]
+    },
+    {
+     "name": "Bromine",
+     "tier": 4,
+     "aliases": [
+      "Br"
+     ]
+    },
+    {
+     "name": "Iodine",
+     "tier": 4,
+     "aliases": [
+      "I"
+     ]
+    },
+    {
+     "name": "Molybdenum",
+     "tier": 4,
+     "aliases": [
+      "Mo"
+     ]
+    },
+    {
+     "name": "Bismuth",
+     "tier": 4,
+     "aliases": [
+      "Bi"
+     ]
+    },
+    {
+     "name": "Oganesson",
+     "tier": 4,
+     "aliases": [
+      "Og"
+     ]
+    },
+    {
+     "name": "Krypton",
+     "tier": 4,
+     "aliases": [
+      "Kr"
+     ]
+    },
+    {
+     "name": "Tantalum",
+     "tier": 5,
+     "aliases": [
+      "Ta"
+     ]
+    },
+    {
+     "name": "Radon",
+     "tier": 5,
+     "aliases": [
+      "Rn"
+     ]
+    },
+    {
+     "name": "Astatine",
+     "tier": 5,
+     "aliases": [
+      "At"
+     ]
+    },
+    {
+     "name": "Lanthanum",
+     "tier": 5,
+     "aliases": [
+      "La"
+     ]
+    },
+    {
+     "name": "Tennessine",
+     "tier": 5,
+     "aliases": [
+      "Ts"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-radioactive",
+   "text": "Name an element with no stable isotopes.",
+   "answers": [
+    {
+     "name": "Bismuth",
+     "tier": 0,
+     "aliases": [
+      "Bi"
+     ]
+    },
+    {
+     "name": "Radon",
+     "tier": 0,
+     "aliases": [
+      "Rn"
+     ]
+    },
+    {
+     "name": "Polonium",
+     "tier": 0,
+     "aliases": [
+      "Po"
+     ]
+    },
+    {
+     "name": "Astatine",
+     "tier": 0,
+     "aliases": [
+      "At"
+     ]
+    },
+    {
+     "name": "Uranium",
+     "tier": 1,
+     "aliases": [
+      "U"
+     ]
+    },
+    {
+     "name": "Technetium",
+     "tier": 1,
+     "aliases": [
+      "Tc"
+     ]
+    },
+    {
+     "name": "Radium",
+     "tier": 1,
+     "aliases": [
+      "Ra"
+     ]
+    },
+    {
+     "name": "Plutonium",
+     "tier": 1,
+     "aliases": [
+      "Pu"
+     ]
+    },
+    {
+     "name": "Thorium",
+     "tier": 1,
+     "aliases": [
+      "Th"
+     ]
+    },
+    {
+     "name": "Promethium",
+     "tier": 2,
+     "aliases": [
+      "Pm"
+     ]
+    },
+    {
+     "name": "Francium",
+     "tier": 2,
+     "aliases": [
+      "Fr"
+     ]
+    },
+    {
+     "name": "Protactinium",
+     "tier": 2,
+     "aliases": [
+      "Pa"
+     ]
+    },
+    {
+     "name": "Actinium",
+     "tier": 2,
+     "aliases": [
+      "Ac"
+     ]
+    },
+    {
+     "name": "Americium",
+     "tier": 2,
+     "aliases": [
+      "Am"
+     ]
+    },
+    {
+     "name": "Neptunium",
+     "tier": 2,
+     "aliases": [
+      "Np"
+     ]
+    },
+    {
+     "name": "Californium",
+     "tier": 2,
+     "aliases": [
+      "Cf"
+     ]
+    },
+    {
+     "name": "Curium",
+     "tier": 3,
+     "aliases": [
+      "Cm"
+     ]
+    },
+    {
+     "name": "Einsteinium",
+     "tier": 3,
+     "aliases": [
+      "Es"
+     ]
+    },
+    {
+     "name": "Oganesson",
+     "tier": 3,
+     "aliases": [
+      "Og"
+     ]
+    },
+    {
+     "name": "Berkelium",
+     "tier": 3,
+     "aliases": [
+      "Bk"
+     ]
+    },
+    {
+     "name": "Moscovium",
+     "tier": 3,
+     "aliases": [
+      "Mc"
+     ]
+    },
+    {
+     "name": "Tennessine",
+     "tier": 3,
+     "aliases": [
+      "Ts"
+     ]
+    },
+    {
+     "name": "Fermium",
+     "tier": 3,
+     "aliases": [
+      "Fm"
+     ]
+    },
+    {
+     "name": "Lawrencium",
+     "tier": 3,
+     "aliases": [
+      "Lr"
+     ]
+    },
+    {
+     "name": "Rutherfordium",
+     "tier": 3,
+     "aliases": [
+      "Rf"
+     ]
+    },
+    {
+     "name": "Nobelium",
+     "tier": 4,
+     "aliases": [
+      "No"
+     ]
+    },
+    {
+     "name": "Nihonium",
+     "tier": 4,
+     "aliases": [
+      "Nh"
+     ]
+    },
+    {
+     "name": "Seaborgium",
+     "tier": 4,
+     "aliases": [
+      "Sg"
+     ]
+    },
+    {
+     "name": "Copernicium",
+     "tier": 4,
+     "aliases": [
+      "Cn"
+     ]
+    },
+    {
+     "name": "Mendelevium",
+     "tier": 4,
+     "aliases": [
+      "Md"
+     ]
+    },
+    {
+     "name": "Flerovium",
+     "tier": 4,
+     "aliases": [
+      "Fl"
+     ]
+    },
+    {
+     "name": "Livermorium",
+     "tier": 4,
+     "aliases": [
+      "Lv"
+     ]
+    },
+    {
+     "name": "Roentgenium",
+     "tier": 4,
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ]
+    },
+    {
+     "name": "Darmstadtium",
+     "tier": 5,
+     "aliases": [
+      "Ds"
+     ]
+    },
+    {
+     "name": "Dubnium",
+     "tier": 5,
+     "aliases": [
+      "Db"
+     ]
+    },
+    {
+     "name": "Hassium",
+     "tier": 5,
+     "aliases": [
+      "Hs"
+     ]
+    },
+    {
+     "name": "Meitnerium",
+     "tier": 5,
+     "aliases": [
+      "Mt"
+     ]
+    },
+    {
+     "name": "Bohrium",
+     "tier": 5,
+     "aliases": [
+      "Bh"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-superheavy",
+   "text": "Name an element with an atomic number above 100.",
+   "answers": [
+    {
+     "name": "Lawrencium",
+     "tier": 0,
+     "aliases": [
+      "Lr"
+     ]
+    },
+    {
+     "name": "Rutherfordium",
+     "tier": 0,
+     "aliases": [
+      "Rf"
+     ]
+    },
+    {
+     "name": "Nobelium",
+     "tier": 1,
+     "aliases": [
+      "No"
+     ]
+    },
+    {
+     "name": "Mendelevium",
+     "tier": 1,
+     "aliases": [
+      "Md"
+     ]
+    },
+    {
+     "name": "Seaborgium",
+     "tier": 2,
+     "aliases": [
+      "Sg"
+     ]
+    },
+    {
+     "name": "Moscovium",
+     "tier": 2,
+     "aliases": [
+      "Mc"
+     ]
+    },
+    {
+     "name": "Nihonium",
+     "tier": 2,
+     "aliases": [
+      "Nh"
+     ]
+    },
+    {
+     "name": "Copernicium",
+     "tier": 2,
+     "aliases": [
+      "Cn"
+     ]
+    },
+    {
+     "name": "Oganesson",
+     "tier": 3,
+     "aliases": [
+      "Og"
+     ]
+    },
+    {
+     "name": "Flerovium",
+     "tier": 3,
+     "aliases": [
+      "Fl"
+     ]
+    },
+    {
+     "name": "Roentgenium",
+     "tier": 3,
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ]
+    },
+    {
+     "name": "Livermorium",
+     "tier": 3,
+     "aliases": [
+      "Lv"
+     ]
+    },
+    {
+     "name": "Tennessine",
+     "tier": 4,
+     "aliases": [
+      "Ts"
+     ]
+    },
+    {
+     "name": "Dubnium",
+     "tier": 4,
+     "aliases": [
+      "Db"
+     ]
+    },
+    {
+     "name": "Darmstadtium",
+     "tier": 4,
+     "aliases": [
+      "Ds"
+     ]
+    },
+    {
+     "name": "Hassium",
+     "tier": 4,
+     "aliases": [
+      "Hs"
+     ]
+    },
+    {
+     "name": "Meitnerium",
+     "tier": 5,
+     "aliases": [
+      "Mt"
+     ]
+    },
+    {
+     "name": "Bohrium",
+     "tier": 5,
+     "aliases": [
+      "Bh"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-body",
+   "text": "Name one of the six most common elements in the human body by mass.",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "tier": 0,
+     "aliases": [
+      "H"
+     ]
+    },
+    {
+     "name": "Carbon",
+     "tier": 1,
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "name": "Oxygen",
+     "tier": 1,
+     "aliases": [
+      "O"
+     ]
+    },
+    {
+     "name": "Nitrogen",
+     "tier": 2,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Phosphorus",
+     "tier": 2,
+     "aliases": [
+      "P"
+     ]
+    },
+    {
+     "name": "Calcium",
+     "tier": 2,
+     "aliases": [
+      "Ca"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-liquid",
+   "text": "Name an element that is liquid at room temperature or melts in your hand.",
+   "answers": [
+    {
+     "name": "Bromine",
+     "tier": 0,
+     "aliases": [
+      "Br"
+     ]
+    },
+    {
+     "name": "Gallium",
+     "tier": 1,
+     "aliases": [
+      "Ga"
+     ]
+    },
+    {
+     "name": "Mercury",
+     "tier": 2,
+     "aliases": [
+      "Hg"
+     ]
+    },
+    {
+     "name": "Caesium",
+     "tier": 2,
+     "aliases": [
+      "Cs",
+      "Cesium"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-starts-B",
+   "text": "Name an element whose name starts with B.",
+   "answers": [
+    {
+     "name": "Boron",
+     "tier": 0,
+     "aliases": [
+      "B"
+     ]
+    },
+    {
+     "name": "Beryllium",
+     "tier": 1,
+     "aliases": [
+      "Be"
+     ]
+    },
+    {
+     "name": "Bromine",
+     "tier": 1,
+     "aliases": [
+      "Br"
+     ]
+    },
+    {
+     "name": "Bismuth",
+     "tier": 2,
+     "aliases": [
+      "Bi"
+     ]
+    },
+    {
+     "name": "Barium",
+     "tier": 2,
+     "aliases": [
+      "Ba"
+     ]
+    },
+    {
+     "name": "Berkelium",
+     "tier": 2,
+     "aliases": [
+      "Bk"
+     ]
+    },
+    {
+     "name": "Bohrium",
+     "tier": 2,
+     "aliases": [
+      "Bh"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-starts-C",
+   "text": "Name an element whose name starts with C.",
+   "answers": [
+    {
+     "name": "Carbon",
+     "tier": 0,
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "name": "Chlorine",
+     "tier": 0,
+     "aliases": [
+      "Cl"
+     ]
+    },
+    {
+     "name": "Copper",
+     "tier": 1,
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "name": "Cobalt",
+     "tier": 2,
+     "aliases": [
+      "Co"
+     ]
+    },
+    {
+     "name": "Chromium",
+     "tier": 2,
+     "aliases": [
+      "Cr"
+     ]
+    },
+    {
+     "name": "Calcium",
+     "tier": 2,
+     "aliases": [
+      "Ca"
+     ]
+    },
+    {
+     "name": "Cadmium",
+     "tier": 2,
+     "aliases": [
+      "Cd"
+     ]
+    },
+    {
+     "name": "Caesium",
+     "tier": 2,
+     "aliases": [
+      "Cs",
+      "Cesium"
+     ]
+    },
+    {
+     "name": "Cerium",
+     "tier": 3,
+     "aliases": [
+      "Ce"
+     ]
+    },
+    {
+     "name": "Californium",
+     "tier": 3,
+     "aliases": [
+      "Cf"
+     ]
+    },
+    {
+     "name": "Curium",
+     "tier": 3,
+     "aliases": [
+      "Cm"
+     ]
+    },
+    {
+     "name": "Copernicium",
+     "tier": 4,
+     "aliases": [
+      "Cn"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-starts-N",
+   "text": "Name an element whose name starts with N.",
+   "answers": [
+    {
+     "name": "Nitrogen",
+     "tier": 0,
+     "aliases": [
+      "N"
+     ]
+    },
+    {
+     "name": "Neon",
+     "tier": 1,
+     "aliases": [
+      "Ne"
+     ]
+    },
+    {
+     "name": "Nickel",
+     "tier": 2,
+     "aliases": [
+      "Ni"
+     ]
+    },
+    {
+     "name": "Niobium",
+     "tier": 2,
+     "aliases": [
+      "Nb"
+     ]
+    },
+    {
+     "name": "Neodymium",
+     "tier": 2,
+     "aliases": [
+      "Nd"
+     ]
+    },
+    {
+     "name": "Neptunium",
+     "tier": 2,
+     "aliases": [
+      "Np"
+     ]
+    },
+    {
+     "name": "Nobelium",
+     "tier": 3,
+     "aliases": [
+      "No"
+     ]
+    },
+    {
+     "name": "Nihonium",
+     "tier": 4,
+     "aliases": [
+      "Nh"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-starts-P",
+   "text": "Name an element whose name starts with P.",
+   "answers": [
+    {
+     "name": "Potassium",
+     "tier": 0,
+     "aliases": [
+      "K"
+     ]
+    },
+    {
+     "name": "Phosphorus",
+     "tier": 1,
+     "aliases": [
+      "P"
+     ]
+    },
+    {
+     "name": "Platinum",
+     "tier": 2,
+     "aliases": [
+      "Pt"
+     ]
+    },
+    {
+     "name": "Palladium",
+     "tier": 2,
+     "aliases": [
+      "Pd"
+     ]
+    },
+    {
+     "name": "Plutonium",
+     "tier": 2,
+     "aliases": [
+      "Pu"
+     ]
+    },
+    {
+     "name": "Praseodymium",
+     "tier": 2,
+     "aliases": [
+      "Pr"
+     ]
+    },
+    {
+     "name": "Promethium",
+     "tier": 3,
+     "aliases": [
+      "Pm"
+     ]
+    },
+    {
+     "name": "Polonium",
+     "tier": 3,
+     "aliases": [
+      "Po"
+     ]
+    },
+    {
+     "name": "Protactinium",
+     "tier": 4,
+     "aliases": [
+      "Pa"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-starts-S",
+   "text": "Name an element whose name starts with S.",
+   "answers": [
+    {
+     "name": "Sodium",
+     "tier": 0,
+     "aliases": [
+      "Na"
+     ]
+    },
+    {
+     "name": "Silicon",
+     "tier": 1,
+     "aliases": [
+      "Si"
+     ]
+    },
+    {
+     "name": "Sulfur",
+     "tier": 2,
+     "aliases": [
+      "S",
+      "Sulphur"
+     ]
+    },
+    {
+     "name": "Silver",
+     "tier": 2,
+     "aliases": [
+      "Ag"
+     ]
+    },
+    {
+     "name": "Selenium",
+     "tier": 2,
+     "aliases": [
+      "Se"
+     ]
+    },
+    {
+     "name": "Scandium",
+     "tier": 2,
+     "aliases": [
+      "Sc"
+     ]
+    },
+    {
+     "name": "Strontium",
+     "tier": 3,
+     "aliases": [
+      "Sr"
+     ]
+    },
+    {
+     "name": "Samarium",
+     "tier": 3,
+     "aliases": [
+      "Sm"
+     ]
+    },
+    {
+     "name": "Seaborgium",
+     "tier": 4,
+     "aliases": [
+      "Sg"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-starts-T",
+   "text": "Name an element whose name starts with T.",
+   "answers": [
+    {
+     "name": "Titanium",
+     "tier": 0,
+     "aliases": [
+      "Ti"
+     ]
+    },
+    {
+     "name": "Tin",
+     "tier": 0,
+     "aliases": [
+      "Sn"
+     ]
+    },
+    {
+     "name": "Tungsten",
+     "tier": 1,
+     "aliases": [
+      "W"
+     ]
+    },
+    {
+     "name": "Technetium",
+     "tier": 2,
+     "aliases": [
+      "Tc"
+     ]
+    },
+    {
+     "name": "Tantalum",
+     "tier": 2,
+     "aliases": [
+      "Ta"
+     ]
+    },
+    {
+     "name": "Tellurium",
+     "tier": 2,
+     "aliases": [
+      "Te"
+     ]
+    },
+    {
+     "name": "Thorium",
+     "tier": 2,
+     "aliases": [
+      "Th"
+     ]
+    },
+    {
+     "name": "Terbium",
+     "tier": 2,
+     "aliases": [
+      "Tb"
+     ]
+    },
+    {
+     "name": "Thallium",
+     "tier": 3,
+     "aliases": [
+      "Tl"
+     ]
+    },
+    {
+     "name": "Thulium",
+     "tier": 3,
+     "aliases": [
+      "Tm"
+     ]
+    },
+    {
+     "name": "Tennessine",
+     "tier": 4,
+     "aliases": [
+      "Ts"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-sym-C",
+   "text": "Name an element whose symbol starts with C.",
+   "answers": [
+    {
+     "name": "Carbon",
+     "tier": 0,
+     "aliases": [
+      "C"
+     ]
+    },
+    {
+     "name": "Chlorine",
+     "tier": 0,
+     "aliases": [
+      "Cl"
+     ]
+    },
+    {
+     "name": "Copper",
+     "tier": 1,
+     "aliases": [
+      "Cu"
+     ]
+    },
+    {
+     "name": "Cobalt",
+     "tier": 2,
+     "aliases": [
+      "Co"
+     ]
+    },
+    {
+     "name": "Chromium",
+     "tier": 2,
+     "aliases": [
+      "Cr"
+     ]
+    },
+    {
+     "name": "Calcium",
+     "tier": 2,
+     "aliases": [
+      "Ca"
+     ]
+    },
+    {
+     "name": "Cadmium",
+     "tier": 2,
+     "aliases": [
+      "Cd"
+     ]
+    },
+    {
+     "name": "Caesium",
+     "tier": 2,
+     "aliases": [
+      "Cs",
+      "Cesium"
+     ]
+    },
+    {
+     "name": "Cerium",
+     "tier": 3,
+     "aliases": [
+      "Ce"
+     ]
+    },
+    {
+     "name": "Californium",
+     "tier": 3,
+     "aliases": [
+      "Cf"
+     ]
+    },
+    {
+     "name": "Curium",
+     "tier": 3,
+     "aliases": [
+      "Cm"
+     ]
+    },
+    {
+     "name": "Copernicium",
+     "tier": 4,
+     "aliases": [
+      "Cn"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-sym-S",
+   "text": "Name an element whose symbol starts with S.",
+   "answers": [
+    {
+     "name": "Sulfur",
+     "tier": 0,
+     "aliases": [
+      "S",
+      "Sulphur"
+     ]
+    },
+    {
+     "name": "Silicon",
+     "tier": 1,
+     "aliases": [
+      "Si"
+     ]
+    },
+    {
+     "name": "Selenium",
+     "tier": 2,
+     "aliases": [
+      "Se"
+     ]
+    },
+    {
+     "name": "Tin",
+     "tier": 2,
+     "aliases": [
+      "Sn"
+     ]
+    },
+    {
+     "name": "Antimony",
+     "tier": 2,
+     "aliases": [
+      "Sb"
+     ]
+    },
+    {
+     "name": "Scandium",
+     "tier": 2,
+     "aliases": [
+      "Sc"
+     ]
+    },
+    {
+     "name": "Strontium",
+     "tier": 3,
+     "aliases": [
+      "Sr"
+     ]
+    },
+    {
+     "name": "Samarium",
+     "tier": 3,
+     "aliases": [
+      "Sm"
+     ]
+    },
+    {
+     "name": "Seaborgium",
+     "tier": 4,
+     "aliases": [
+      "Sg"
+     ]
+    }
+   ],
+   "cat": "elements"
+  },
+  {
+   "id": "chem-acid",
+   "text": "Name an acid.",
+   "answers": [
+    {
+     "name": "Sulfuric acid",
+     "tier": 0
+    },
+    {
+     "name": "Hydrochloric acid",
+     "tier": 0
+    },
+    {
+     "name": "Acetic acid",
+     "tier": 0
+    },
+    {
+     "name": "Citric acid",
+     "tier": 0
+    },
+    {
+     "name": "Deoxyribonucleic acid",
+     "tier": 0,
+     "aliases": [
+      "DNA"
+     ]
+    },
+    {
+     "name": "Nitric acid",
+     "tier": 0
+    },
+    {
+     "name": "Acetylsalicylic acid",
+     "tier": 0,
+     "aliases": [
+      "aspirin"
+     ]
+    },
+    {
+     "name": "Lactic acid",
+     "tier": 1
+    },
+    {
+     "name": "Amino acid",
+     "tier": 1
+    },
+    {
+     "name": "Hydrofluoric acid",
+     "tier": 1
+    },
+    {
+     "name": "Ribonucleic acid",
+     "tier": 1,
+     "aliases": [
+      "RNA"
+     ]
+    },
+    {
+     "name": "Salicylic acid",
+     "tier": 1
+    },
+    {
+     "name": "Phosphoric acid",
+     "tier": 1
+    },
+    {
+     "name": "Formic acid",
+     "tier": 1
+    },
+    {
+     "name": "Folic acid",
+     "tier": 1
+    },
+    {
+     "name": "Oxalic acid",
+     "tier": 1
+    },
+    {
+     "name": "Carbonic acid",
+     "tier": 2
+    },
+    {
+     "name": "Boric acid",
+     "tier": 2
+    },
+    {
+     "name": "Hyaluronic acid",
+     "tier": 2
+    },
+    {
+     "name": "Uric acid",
+     "tier": 2
+    },
+    {
+     "name": "Hydrogen cyanide",
+     "tier": 2,
+     "aliases": [
+      "Hydrocyanic acid",
+      "prussic acid"
+     ]
+    },
+    {
+     "name": "Ascorbic acid",
+     "tier": 2
+    },
+    {
+     "name": "Hydrogen sulfide",
+     "tier": 2,
+     "aliases": [
+      "Hydrosulfuric acid"
+     ]
+    },
+    {
+     "name": "Benzoic acid",
+     "tier": 2
+    },
+    {
+     "name": "Butyric acid",
+     "tier": 2
+    },
+    {
+     "name": "Fluoroantimonic acid",
+     "tier": 2
+    },
+    {
+     "name": "Hypochlorous acid",
+     "tier": 2
+    },
+    {
+     "name": "Malic acid",
+     "tier": 2
+    },
+    {
+     "name": "Tartaric acid",
+     "tier": 2
+    },
+    {
+     "name": "Perchloric acid",
+     "tier": 3
+    },
+    {
+     "name": "Oleic acid",
+     "tier": 3
+    },
+    {
+     "name": "Glycolic acid",
+     "tier": 3
+    },
+    {
+     "name": "Stearic acid",
+     "tier": 3
+    },
+    {
+     "name": "Valproic acid",
+     "tier": 3
+    },
+    {
+     "name": "Gamma-Aminobutyric acid",
+     "tier": 3
+    },
+    {
+     "name": "Glutamic acid",
+     "tier": 3
+    },
+    {
+     "name": "Palmitic acid",
+     "tier": 3
+    },
+    {
+     "name": "Picric acid",
+     "tier": 3
+    },
+    {
+     "name": "Hydroiodic acid",
+     "tier": 3
+    },
+    {
+     "name": "Linoleic acid",
+     "tier": 3
+    },
+    {
+     "name": "Succinic acid",
+     "tier": 3
+    },
+    {
+     "name": "Aspartic acid",
+     "tier": 3
+    },
+    {
+     "name": "Hydrobromic acid",
+     "tier": 3
+    },
+    {
+     "name": "Nitrous acid",
+     "tier": 3
+    },
+    {
+     "name": "Pyruvic acid",
+     "tier": 3
+    },
+    {
+     "name": "Fumaric acid",
+     "tier": 4
+    },
+    {
+     "name": "Fatty acid",
+     "tier": 4
+    },
+    {
+     "name": "Carboxylic acid",
+     "tier": 4
+    },
+    {
+     "name": "Sulfurous acid",
+     "tier": 4
+    },
+    {
+     "name": "Arachidonic acid",
+     "tier": 4
+    },
+    {
+     "name": "Nucleic acid",
+     "tier": 4
+    },
+    {
+     "name": "Tannic acid",
+     "tier": 4
+    },
+    {
+     "name": "Chromic acid",
+     "tier": 4
+    },
+    {
+     "name": "Triflic acid",
+     "tier": 4
+    },
+    {
+     "name": "Propionic acid",
+     "tier": 4
+    },
+    {
+     "name": "Phosphorous acid",
+     "tier": 4
+    },
+    {
+     "name": "Lauric acid",
+     "tier": 4
+    },
+    {
+     "name": "Lipoic acid",
+     "tier": 4
+    },
+    {
+     "name": "Silicic acid",
+     "tier": 4
+    },
+    {
+     "name": "Gallic acid",
+     "tier": 4
+    },
+    {
+     "name": "Retinoic acid",
+     "tier": 5
+    },
+    {
+     "name": "Mandelic acid",
+     "tier": 5
+    },
+    {
+     "name": "Chloroacetic acid",
+     "tier": 5
+    },
+    {
+     "name": "Cyanuric acid",
+     "tier": 5
+    },
+    {
+     "name": "Kojic acid",
+     "tier": 5
+    },
+    {
+     "name": "Fluorosulfuric acid",
+     "tier": 5
+    },
+    {
+     "name": "Caproic acid",
+     "tier": 5
+    },
+    {
+     "name": "Gibberellic acid",
+     "tier": 5
+    },
+    {
+     "name": "Abscisic acid",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-hydrocarbon",
+   "text": "Name a hydrocarbon.",
+   "answers": [
+    {
+     "name": "Methane",
+     "tier": 0
+    },
+    {
+     "name": "Propane",
+     "tier": 0
+    },
+    {
+     "name": "Benzene",
+     "tier": 0
+    },
+    {
+     "name": "Butane",
+     "tier": 0
+    },
+    {
+     "name": "Ethylene",
+     "tier": 0,
+     "aliases": [
+      "ethene"
+     ]
+    },
+    {
+     "name": "Toluene",
+     "tier": 0
+    },
+    {
+     "name": "Ethane",
+     "tier": 1
+    },
+    {
+     "name": "Hexane",
+     "tier": 1
+    },
+    {
+     "name": "Acetylene",
+     "tier": 1,
+     "aliases": [
+      "ethyne"
+     ]
+    },
+    {
+     "name": "Octane",
+     "tier": 1
+    },
+    {
+     "name": "Naphthalene",
+     "tier": 1
+    },
+    {
+     "name": "Xylene",
+     "tier": 1
+    },
+    {
+     "name": "Limonene",
+     "tier": 1
+    },
+    {
+     "name": "Pentane",
+     "tier": 2
+    },
+    {
+     "name": "Heptane",
+     "tier": 2
+    },
+    {
+     "name": "Styrene",
+     "tier": 2
+    },
+    {
+     "name": "Propylene",
+     "tier": 2,
+     "aliases": [
+      "propene"
+     ]
+    },
+    {
+     "name": "Cyclohexane",
+     "tier": 2
+    },
+    {
+     "name": "Isoprene",
+     "tier": 2
+    },
+    {
+     "name": "Isobutane",
+     "tier": 2
+    },
+    {
+     "name": "1,3-Butadiene",
+     "tier": 2,
+     "aliases": [
+      "butadiene"
+     ]
+    },
+    {
+     "name": "Squalene",
+     "tier": 2
+    },
+    {
+     "name": "Cyclopentane",
+     "tier": 2
+    },
+    {
+     "name": "Isooctane",
+     "tier": 2
+    },
+    {
+     "name": "Anthracene",
+     "tier": 3
+    },
+    {
+     "name": "Decane",
+     "tier": 3
+    },
+    {
+     "name": "Cyclopropane",
+     "tier": 3
+    },
+    {
+     "name": "Cubane",
+     "tier": 3
+    },
+    {
+     "name": "Nonane",
+     "tier": 3
+    },
+    {
+     "name": "Lycopene",
+     "tier": 3
+    },
+    {
+     "name": "Beta-Carotene",
+     "tier": 3
+    },
+    {
+     "name": "Propyne",
+     "tier": 3,
+     "aliases": [
+      "methylacetylene"
+     ]
+    },
+    {
+     "name": "Adamantane",
+     "tier": 3
+    },
+    {
+     "name": "Butene",
+     "tier": 3,
+     "aliases": [
+      "butylene"
+     ]
+    },
+    {
+     "name": "Neopentane",
+     "tier": 3
+    },
+    {
+     "name": "Pinene",
+     "tier": 3
+    },
+    {
+     "name": "Biphenyl",
+     "tier": 4
+    },
+    {
+     "name": "Pyrene",
+     "tier": 4
+    },
+    {
+     "name": "Phenanthrene",
+     "tier": 4
+    },
+    {
+     "name": "Azulene",
+     "tier": 4
+    },
+    {
+     "name": "Pentene",
+     "tier": 4
+    },
+    {
+     "name": "Cyclobutane",
+     "tier": 4
+    },
+    {
+     "name": "Cumene",
+     "tier": 4
+    },
+    {
+     "name": "Ethylbenzene",
+     "tier": 4
+    },
+    {
+     "name": "Dodecane",
+     "tier": 4
+    },
+    {
+     "name": "Hexene",
+     "tier": 4
+    },
+    {
+     "name": "Mesitylene",
+     "tier": 4
+    },
+    {
+     "name": "Coronene",
+     "tier": 4
+    },
+    {
+     "name": "Cyclooctatetraene",
+     "tier": 5
+    },
+    {
+     "name": "Eicosane",
+     "tier": 5
+    },
+    {
+     "name": "Undecane",
+     "tier": 5
+    },
+    {
+     "name": "Dodecahedrane",
+     "tier": 5
+    },
+    {
+     "name": "Prismane",
+     "tier": 5
+    },
+    {
+     "name": "Hexatriacontane",
+     "tier": 5
+    },
+    {
+     "name": "Tetracene",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-alcohol",
+   "text": "Name an alcohol (the chemical kind).",
+   "answers": [
+    {
+     "name": "Ethanol",
+     "tier": 0
+    },
+    {
+     "name": "Methanol",
+     "tier": 0
+    },
+    {
+     "name": "Isopropyl alcohol",
+     "tier": 0,
+     "aliases": [
+      "isopropanol",
+      "rubbing alcohol",
+      "2-propanol"
+     ]
+    },
+    {
+     "name": "Glycerol",
+     "tier": 0,
+     "aliases": [
+      "glycerin",
+      "glycerine"
+     ]
+    },
+    {
+     "name": "Cholesterol",
+     "tier": 0
+    },
+    {
+     "name": "Ethylene glycol",
+     "tier": 1,
+     "aliases": [
+      "antifreeze"
+     ]
+    },
+    {
+     "name": "Menthol",
+     "tier": 1
+    },
+    {
+     "name": "Xylitol",
+     "tier": 1
+    },
+    {
+     "name": "Propylene glycol",
+     "tier": 1
+    },
+    {
+     "name": "Erythritol",
+     "tier": 1
+    },
+    {
+     "name": "Sorbitol",
+     "tier": 2
+    },
+    {
+     "name": "Mannitol",
+     "tier": 2
+    },
+    {
+     "name": "Butanol",
+     "tier": 2,
+     "aliases": [
+      "butyl alcohol",
+      "1-butanol"
+     ]
+    },
+    {
+     "name": "Benzyl alcohol",
+     "tier": 2
+    },
+    {
+     "name": "Retinol",
+     "tier": 2
+    },
+    {
+     "name": "Propanol",
+     "tier": 2,
+     "aliases": [
+      "1-propanol",
+      "n-propanol"
+     ]
+    },
+    {
+     "name": "Tert-Butyl alcohol",
+     "tier": 2,
+     "aliases": [
+      "tert-butanol"
+     ]
+    },
+    {
+     "name": "Linalool",
+     "tier": 2
+    },
+    {
+     "name": "Inositol",
+     "tier": 2
+    },
+    {
+     "name": "Geraniol",
+     "tier": 3
+    },
+    {
+     "name": "Calciferol",
+     "tier": 3
+    },
+    {
+     "name": "Cetyl alcohol",
+     "tier": 3
+    },
+    {
+     "name": "Pentanol",
+     "tier": 3
+    },
+    {
+     "name": "Ethchlorvynol",
+     "tier": 3
+    },
+    {
+     "name": "Borneol",
+     "tier": 3
+    },
+    {
+     "name": "Terpineol",
+     "tier": 3
+    },
+    {
+     "name": "Maltitol",
+     "tier": 3
+    },
+    {
+     "name": "Isoamyl alcohol",
+     "tier": 3
+    },
+    {
+     "name": "Cyclohexanol",
+     "tier": 3
+    },
+    {
+     "name": "Allyl alcohol",
+     "tier": 4
+    },
+    {
+     "name": "Octanol",
+     "tier": 4
+    },
+    {
+     "name": "Ergosterol",
+     "tier": 4
+    },
+    {
+     "name": "Hexanol",
+     "tier": 4
+    },
+    {
+     "name": "Fusel alcohol",
+     "tier": 4
+    },
+    {
+     "name": "Phytol",
+     "tier": 4
+    },
+    {
+     "name": "Furfuryl alcohol",
+     "tier": 4
+    },
+    {
+     "name": "Lanosterol",
+     "tier": 4
+    },
+    {
+     "name": "Pentaerythritol",
+     "tier": 4
+    },
+    {
+     "name": "Stearyl alcohol",
+     "tier": 4
+    },
+    {
+     "name": "Cinnamyl alcohol",
+     "tier": 5
+    },
+    {
+     "name": "Lauryl alcohol",
+     "tier": 5
+    },
+    {
+     "name": "Lactitol",
+     "tier": 5
+    },
+    {
+     "name": "Ribitol",
+     "tier": 5
+    },
+    {
+     "name": "Arabitol",
+     "tier": 5
+    },
+    {
+     "name": "Heptanol",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-sugar",
+   "text": "Name a sugar (a specific carbohydrate).",
+   "answers": [
+    {
+     "name": "Glucose",
+     "tier": 0
+    },
+    {
+     "name": "Fructose",
+     "tier": 0
+    },
+    {
+     "name": "Sucrose",
+     "tier": 0
+    },
+    {
+     "name": "Lactose",
+     "tier": 0
+    },
+    {
+     "name": "Dextrose",
+     "tier": 0
+    },
+    {
+     "name": "Maltose",
+     "tier": 1
+    },
+    {
+     "name": "Galactose",
+     "tier": 1
+    },
+    {
+     "name": "Ribose",
+     "tier": 1
+    },
+    {
+     "name": "Deoxyribose",
+     "tier": 1
+    },
+    {
+     "name": "Mannose",
+     "tier": 1
+    },
+    {
+     "name": "Trehalose",
+     "tier": 2
+    },
+    {
+     "name": "Xylose",
+     "tier": 2
+    },
+    {
+     "name": "Allulose",
+     "tier": 2
+    },
+    {
+     "name": "Arabinose",
+     "tier": 2
+    },
+    {
+     "name": "Raffinose",
+     "tier": 2
+    },
+    {
+     "name": "Tagatose",
+     "tier": 2
+    },
+    {
+     "name": "Lactulose",
+     "tier": 2
+    },
+    {
+     "name": "Cellobiose",
+     "tier": 2
+    },
+    {
+     "name": "Dihydroxyacetone",
+     "tier": 3
+    },
+    {
+     "name": "Sorbose",
+     "tier": 3
+    },
+    {
+     "name": "Glyceraldehyde",
+     "tier": 3
+    },
+    {
+     "name": "Erythrose",
+     "tier": 3
+    },
+    {
+     "name": "Stachyose",
+     "tier": 3
+    },
+    {
+     "name": "Threose",
+     "tier": 3
+    },
+    {
+     "name": "Isomaltose",
+     "tier": 3
+    },
+    {
+     "name": "Fucose",
+     "tier": 3
+    },
+    {
+     "name": "Ribulose",
+     "tier": 3
+    },
+    {
+     "name": "Rhamnose",
+     "tier": 4
+    },
+    {
+     "name": "Psicose",
+     "tier": 4
+    },
+    {
+     "name": "Isomaltulose",
+     "tier": 4
+    },
+    {
+     "name": "Xylulose",
+     "tier": 4
+    },
+    {
+     "name": "Sedoheptulose",
+     "tier": 4
+    },
+    {
+     "name": "Melibiose",
+     "tier": 4
+    },
+    {
+     "name": "Allose",
+     "tier": 4
+    },
+    {
+     "name": "Gulose",
+     "tier": 4
+    },
+    {
+     "name": "Kestose",
+     "tier": 4
+    },
+    {
+     "name": "Lyxose",
+     "tier": 5
+    },
+    {
+     "name": "Turanose",
+     "tier": 5
+    },
+    {
+     "name": "Altrose",
+     "tier": 5
+    },
+    {
+     "name": "Idose",
+     "tier": 5
+    },
+    {
+     "name": "Talose",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-carbon-allotrope",
+   "text": "Name a form (allotrope) of carbon.",
+   "answers": [
+    {
+     "name": "Diamond",
+     "tier": 0
+    },
+    {
+     "name": "Graphene",
+     "tier": 0
+    },
+    {
+     "name": "Graphite",
+     "tier": 0
+    },
+    {
+     "name": "Fullerene",
+     "tier": 1,
+     "aliases": [
+      "buckyball",
+      "buckminsterfullerene",
+      "C60"
+     ]
+    },
+    {
+     "name": "Charcoal",
+     "tier": 1
+    },
+    {
+     "name": "Carbon nanotube",
+     "tier": 1,
+     "aliases": [
+      "nanotube"
+     ]
+    },
+    {
+     "name": "Coke (fuel)",
+     "tier": 2
+    },
+    {
+     "name": "Lonsdaleite",
+     "tier": 2
+    },
+    {
+     "name": "Amorphous carbon",
+     "tier": 2
+    },
+    {
+     "name": "Activated carbon",
+     "tier": 2
+    },
+    {
+     "name": "Glassy carbon",
+     "tier": 2
+    },
+    {
+     "name": "Soot",
+     "tier": 3
+    },
+    {
+     "name": "Q-carbon",
+     "tier": 3
+    },
+    {
+     "name": "Fullerite",
+     "tier": 3
+    },
+    {
+     "name": "Carbon fiber",
+     "tier": 3
+    },
+    {
+     "name": "Carbon black",
+     "tier": 3
+    },
+    {
+     "name": "Graphyne",
+     "tier": 4
+    },
+    {
+     "name": "Carbon nanofoam",
+     "tier": 4
+    },
+    {
+     "name": "Diamond-like carbon",
+     "tier": 4
+    },
+    {
+     "name": "Linear acetylenic carbon",
+     "tier": 4
+    },
+    {
+     "name": "Cyclocarbon",
+     "tier": 4
+    },
+    {
+     "name": "Carbon nanobud",
+     "tier": 5
+    },
+    {
+     "name": "Schwarzite",
+     "tier": 5
+    },
+    {
+     "name": "Penta-graphene",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-polymer",
+   "text": "Name a polymer.",
+   "answers": [
+    {
+     "name": "Polypropylene",
+     "tier": 0
+    },
+    {
+     "name": "Polyvinyl chloride",
+     "tier": 0,
+     "aliases": [
+      "PVC"
+     ]
+    },
+    {
+     "name": "Polytetrafluoroethylene",
+     "tier": 0,
+     "aliases": [
+      "Teflon",
+      "PTFE"
+     ]
+    },
+    {
+     "name": "Polyethylene terephthalate",
+     "tier": 0,
+     "aliases": [
+      "PET",
+      "PETE"
+     ]
+    },
+    {
+     "name": "Polyester",
+     "tier": 0
+    },
+    {
+     "name": "DNA",
+     "tier": 0
+    },
+    {
+     "name": "Polyethylene",
+     "tier": 1,
+     "aliases": [
+      "polythene",
+      "HDPE",
+      "LDPE"
+     ]
+    },
+    {
+     "name": "Nylon",
+     "tier": 1
+    },
+    {
+     "name": "Protein",
+     "tier": 1
+    },
+    {
+     "name": "Polystyrene",
+     "tier": 1
+    },
+    {
+     "name": "Kevlar",
+     "tier": 1
+    },
+    {
+     "name": "Natural rubber",
+     "tier": 1,
+     "aliases": [
+      "rubber",
+      "latex"
+     ]
+    },
+    {
+     "name": "Polyurethane",
+     "tier": 2
+    },
+    {
+     "name": "Bakelite",
+     "tier": 2
+    },
+    {
+     "name": "Rayon",
+     "tier": 2
+    },
+    {
+     "name": "Silicone",
+     "tier": 2
+    },
+    {
+     "name": "Starch",
+     "tier": 2
+    },
+    {
+     "name": "Cellulose",
+     "tier": 2
+    },
+    {
+     "name": "Poly(methyl methacrylate)",
+     "tier": 2,
+     "aliases": [
+      "PMMA",
+      "acrylic",
+      "plexiglass",
+      "Plexiglas",
+      "Lucite"
+     ]
+    },
+    {
+     "name": "Collagen",
+     "tier": 2
+    },
+    {
+     "name": "Chitin",
+     "tier": 2
+    },
+    {
+     "name": "Silk",
+     "tier": 2
+    },
+    {
+     "name": "Polycarbonate",
+     "tier": 2
+    },
+    {
+     "name": "Acrylonitrile butadiene styrene",
+     "tier": 3,
+     "aliases": [
+      "ABS"
+     ]
+    },
+    {
+     "name": "Polylactic acid",
+     "tier": 3,
+     "aliases": [
+      "PLA"
+     ]
+    },
+    {
+     "name": "Epoxy",
+     "tier": 3
+    },
+    {
+     "name": "Keratin",
+     "tier": 3
+    },
+    {
+     "name": "Neoprene",
+     "tier": 3
+    },
+    {
+     "name": "Lignin",
+     "tier": 3
+    },
+    {
+     "name": "Spandex",
+     "tier": 3
+    },
+    {
+     "name": "Glycogen",
+     "tier": 3
+    },
+    {
+     "name": "Polyvinyl alcohol",
+     "tier": 3
+    },
+    {
+     "name": "Wool",
+     "tier": 3
+    },
+    {
+     "name": "Polyvinyl acetate",
+     "tier": 3
+    },
+    {
+     "name": "Polyacrylamide",
+     "tier": 3
+    },
+    {
+     "name": "Pectin",
+     "tier": 4
+    },
+    {
+     "name": "Polyimide",
+     "tier": 4
+    },
+    {
+     "name": "Nomex",
+     "tier": 4
+    },
+    {
+     "name": "Polyoxymethylene",
+     "tier": 4
+    },
+    {
+     "name": "Gutta-percha",
+     "tier": 4
+    },
+    {
+     "name": "Inulin",
+     "tier": 4
+    },
+    {
+     "name": "Melamine resin",
+     "tier": 4
+    },
+    {
+     "name": "Polyisoprene",
+     "tier": 4
+    },
+    {
+     "name": "Styrene-butadiene",
+     "tier": 4
+    },
+    {
+     "name": "Polysulfone",
+     "tier": 4
+    },
+    {
+     "name": "Polybutadiene",
+     "tier": 4
+    },
+    {
+     "name": "Polyetheretherketone",
+     "tier": 4
+    },
+    {
+     "name": "Dextran",
+     "tier": 5
+    },
+    {
+     "name": "Agarose",
+     "tier": 5
+    },
+    {
+     "name": "Saran (plastic)",
+     "tier": 5
+    },
+    {
+     "name": "Polyglycolic acid",
+     "tier": 5
+    },
+    {
+     "name": "Polyaniline",
+     "tier": 5
+    },
+    {
+     "name": "Parylene",
+     "tier": 5
+    },
+    {
+     "name": "Polyacetylene",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-ionic",
+   "text": "Name an ionic compound (a salt) by its chemical name.",
+   "answers": [
+    {
+     "name": "Sodium chloride",
+     "tier": 0
+    },
+    {
+     "name": "Sodium bicarbonate",
+     "tier": 0,
+     "aliases": [
+      "sodium hydrogen carbonate"
+     ]
+    },
+    {
+     "name": "Calcium carbonate",
+     "tier": 0
+    },
+    {
+     "name": "Sodium hydroxide",
+     "tier": 0
+    },
+    {
+     "name": "Potassium chloride",
+     "tier": 0
+    },
+    {
+     "name": "Potassium nitrate",
+     "tier": 0
+    },
+    {
+     "name": "Magnesium sulfate",
+     "tier": 0
+    },
+    {
+     "name": "Ammonium nitrate",
+     "tier": 1
+    },
+    {
+     "name": "Sodium carbonate",
+     "tier": 1
+    },
+    {
+     "name": "Calcium chloride",
+     "tier": 1
+    },
+    {
+     "name": "Potassium iodide",
+     "tier": 1
+    },
+    {
+     "name": "Copper(II) sulfate",
+     "tier": 1,
+     "aliases": [
+      "copper sulfate"
+     ]
+    },
+    {
+     "name": "Calcium hydroxide",
+     "tier": 1
+    },
+    {
+     "name": "Silver nitrate",
+     "tier": 1
+    },
+    {
+     "name": "Potassium hydroxide",
+     "tier": 1
+    },
+    {
+     "name": "Sodium hypochlorite",
+     "tier": 2
+    },
+    {
+     "name": "Aluminium oxide",
+     "tier": 2,
+     "aliases": [
+      "aluminum oxide",
+      "alumina"
+     ]
+    },
+    {
+     "name": "Sodium nitrate",
+     "tier": 2
+    },
+    {
+     "name": "Magnesium oxide",
+     "tier": 2
+    },
+    {
+     "name": "Potassium permanganate",
+     "tier": 2
+    },
+    {
+     "name": "Calcium oxide",
+     "tier": 2
+    },
+    {
+     "name": "Sodium nitrite",
+     "tier": 2
+    },
+    {
+     "name": "Zinc oxide",
+     "tier": 2
+    },
+    {
+     "name": "Sodium fluoride",
+     "tier": 2
+    },
+    {
+     "name": "Ammonium chloride",
+     "tier": 2
+    },
+    {
+     "name": "Iron(III) oxide",
+     "tier": 2,
+     "aliases": [
+      "iron oxide",
+      "ferric oxide",
+      "rust"
+     ]
+    },
+    {
+     "name": "Calcium sulfate",
+     "tier": 2
+    },
+    {
+     "name": "Lithium carbonate",
+     "tier": 3
+    },
+    {
+     "name": "Sodium sulfate",
+     "tier": 3
+    },
+    {
+     "name": "Magnesium chloride",
+     "tier": 3
+    },
+    {
+     "name": "Potassium cyanide",
+     "tier": 3
+    },
+    {
+     "name": "Barium sulfate",
+     "tier": 3
+    },
+    {
+     "name": "Calcium phosphate",
+     "tier": 3
+    },
+    {
+     "name": "Potassium chlorate",
+     "tier": 3
+    },
+    {
+     "name": "Sodium acetate",
+     "tier": 3
+    },
+    {
+     "name": "Potassium carbonate",
+     "tier": 3
+    },
+    {
+     "name": "Potassium bromide",
+     "tier": 3
+    },
+    {
+     "name": "Lithium chloride",
+     "tier": 3
+    },
+    {
+     "name": "Sodium phosphate",
+     "tier": 3
+    },
+    {
+     "name": "Potassium dichromate",
+     "tier": 3
+    },
+    {
+     "name": "Magnesium hydroxide",
+     "tier": 3
+    },
+    {
+     "name": "Sodium thiosulfate",
+     "tier": 4
+    },
+    {
+     "name": "Ammonium sulfate",
+     "tier": 4
+    },
+    {
+     "name": "Iron(II) sulfate",
+     "tier": 4
+    },
+    {
+     "name": "Silver chloride",
+     "tier": 4
+    },
+    {
+     "name": "Sodium azide",
+     "tier": 4
+    },
+    {
+     "name": "Cobalt(II) chloride",
+     "tier": 4
+    },
+    {
+     "name": "Sodium sulfide",
+     "tier": 4
+    },
+    {
+     "name": "Calcium fluoride",
+     "tier": 4
+    },
+    {
+     "name": "Lead(II) nitrate",
+     "tier": 4
+    },
+    {
+     "name": "Barium chloride",
+     "tier": 4
+    },
+    {
+     "name": "Sodium iodide",
+     "tier": 4
+    },
+    {
+     "name": "Calcium nitrate",
+     "tier": 4
+    },
+    {
+     "name": "Cesium chloride",
+     "tier": 4
+    },
+    {
+     "name": "Zinc sulfate",
+     "tier": 4
+    },
+    {
+     "name": "Copper(II) chloride",
+     "tier": 4
+    },
+    {
+     "name": "Strontium chloride",
+     "tier": 5
+    },
+    {
+     "name": "Lithium hydroxide",
+     "tier": 5
+    },
+    {
+     "name": "Potassium sulfate",
+     "tier": 5
+    },
+    {
+     "name": "Lithium fluoride",
+     "tier": 5
+    },
+    {
+     "name": "Silver bromide",
+     "tier": 5
+    },
+    {
+     "name": "Sodium borate",
+     "tier": 5
+    },
+    {
+     "name": "Nickel(II) chloride",
+     "tier": 5
+    },
+    {
+     "name": "Tin(II) fluoride",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-gas-compound",
+   "text": "Name a compound (not an element) that is a gas at room temperature.",
+   "answers": [
+    {
+     "name": "Carbon dioxide",
+     "tier": 0
+    },
+    {
+     "name": "Ammonia",
+     "tier": 0
+    },
+    {
+     "name": "Methane",
+     "tier": 0
+    },
+    {
+     "name": "Nitrous oxide",
+     "tier": 0,
+     "aliases": [
+      "laughing gas"
+     ]
+    },
+    {
+     "name": "Hydrogen sulfide",
+     "tier": 0
+    },
+    {
+     "name": "Carbon monoxide",
+     "tier": 0
+    },
+    {
+     "name": "Propane",
+     "tier": 1
+    },
+    {
+     "name": "Sulfur dioxide",
+     "tier": 1
+    },
+    {
+     "name": "Butane",
+     "tier": 1
+    },
+    {
+     "name": "Ethylene",
+     "tier": 1,
+     "aliases": [
+      "ethene"
+     ]
+    },
+    {
+     "name": "Hydrogen cyanide",
+     "tier": 1
+    },
+    {
+     "name": "Nitric oxide",
+     "tier": 1
+    },
+    {
+     "name": "Formaldehyde",
+     "tier": 2
+    },
+    {
+     "name": "Acetylene",
+     "tier": 2,
+     "aliases": [
+      "ethyne"
+     ]
+    },
+    {
+     "name": "Nitrogen dioxide",
+     "tier": 2
+    },
+    {
+     "name": "Phosgene",
+     "tier": 2
+    },
+    {
+     "name": "Chlorofluorocarbon",
+     "tier": 2
+    },
+    {
+     "name": "Hydrogen chloride",
+     "tier": 2
+    },
+    {
+     "name": "Hydrogen fluoride",
+     "tier": 2
+    },
+    {
+     "name": "Ethane",
+     "tier": 2
+    },
+    {
+     "name": "Sulfur hexafluoride",
+     "tier": 2
+    },
+    {
+     "name": "Chlorine dioxide",
+     "tier": 2
+    },
+    {
+     "name": "Phosphine",
+     "tier": 3
+    },
+    {
+     "name": "Silane",
+     "tier": 3
+    },
+    {
+     "name": "Dimethyl ether",
+     "tier": 3
+    },
+    {
+     "name": "Ethylene oxide",
+     "tier": 3
+    },
+    {
+     "name": "Methylamine",
+     "tier": 3
+    },
+    {
+     "name": "Diborane",
+     "tier": 3
+    },
+    {
+     "name": "Propylene",
+     "tier": 3
+    },
+    {
+     "name": "Arsine",
+     "tier": 3
+    },
+    {
+     "name": "Vinyl chloride",
+     "tier": 3
+    },
+    {
+     "name": "Chloromethane",
+     "tier": 3
+    },
+    {
+     "name": "Isobutane",
+     "tier": 3
+    },
+    {
+     "name": "Hydrogen iodide",
+     "tier": 4
+    },
+    {
+     "name": "Hydrogen bromide",
+     "tier": 4
+    },
+    {
+     "name": "Dinitrogen tetroxide",
+     "tier": 4
+    },
+    {
+     "name": "Nitrogen trifluoride",
+     "tier": 4
+    },
+    {
+     "name": "Dichlorodifluoromethane",
+     "tier": 4
+    },
+    {
+     "name": "Uranium hexafluoride",
+     "tier": 4
+    },
+    {
+     "name": "Tetrafluoromethane",
+     "tier": 4
+    },
+    {
+     "name": "Sulfur trioxide",
+     "tier": 4
+    },
+    {
+     "name": "Carbonyl sulfide",
+     "tier": 4
+    },
+    {
+     "name": "Boron trifluoride",
+     "tier": 4
+    },
+    {
+     "name": "Cyanogen",
+     "tier": 4
+    },
+    {
+     "name": "Chlorodifluoromethane",
+     "tier": 5
+    },
+    {
+     "name": "Hydrogen selenide",
+     "tier": 5
+    },
+    {
+     "name": "Stibine",
+     "tier": 5
+    },
+    {
+     "name": "Germane",
+     "tier": 5
+    },
+    {
+     "name": "Tungsten hexafluoride",
+     "tier": 5
+    },
+    {
+     "name": "Ketene",
+     "tier": 5
+    },
+    {
+     "name": "Fluoromethane",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-common-name",
+   "text": "Name a chemical compound you would find at home (by its common name).",
+   "answers": [
+    {
+     "name": "Water",
+     "tier": 0
+    },
+    {
+     "name": "Table salt",
+     "tier": 0,
+     "aliases": [
+      "salt"
+     ]
+    },
+    {
+     "name": "Baking soda",
+     "tier": 0
+    },
+    {
+     "name": "Bleach",
+     "tier": 0
+    },
+    {
+     "name": "Vinegar",
+     "tier": 0
+    },
+    {
+     "name": "Sugar",
+     "tier": 0,
+     "aliases": [
+      "table sugar"
+     ]
+    },
+    {
+     "name": "Rubbing alcohol",
+     "tier": 1
+    },
+    {
+     "name": "Hydrogen peroxide",
+     "tier": 1
+    },
+    {
+     "name": "Ammonia",
+     "tier": 1
+    },
+    {
+     "name": "Baking powder",
+     "tier": 1
+    },
+    {
+     "name": "Epsom salt",
+     "tier": 1
+    },
+    {
+     "name": "Chalk",
+     "tier": 1
+    },
+    {
+     "name": "Rust",
+     "tier": 2
+    },
+    {
+     "name": "Lye",
+     "tier": 2,
+     "aliases": [
+      "drain cleaner"
+     ]
+    },
+    {
+     "name": "Washing soda",
+     "tier": 2
+    },
+    {
+     "name": "Borax",
+     "tier": 2
+    },
+    {
+     "name": "Caffeine",
+     "tier": 2
+    },
+    {
+     "name": "Aspirin",
+     "tier": 2
+    },
+    {
+     "name": "Acetone",
+     "tier": 2,
+     "aliases": [
+      "nail polish remover"
+     ]
+    },
+    {
+     "name": "Antifreeze",
+     "tier": 2
+    },
+    {
+     "name": "Ibuprofen",
+     "tier": 2
+    },
+    {
+     "name": "Acetaminophen",
+     "tier": 2,
+     "aliases": [
+      "paracetamol",
+      "Tylenol"
+     ]
+    },
+    {
+     "name": "Fluoride",
+     "tier": 3,
+     "aliases": [
+      "sodium fluoride"
+     ]
+    },
+    {
+     "name": "MSG",
+     "tier": 3,
+     "aliases": [
+      "monosodium glutamate"
+     ]
+    },
+    {
+     "name": "Cream of tartar",
+     "tier": 3
+    },
+    {
+     "name": "Citric acid",
+     "tier": 3
+    },
+    {
+     "name": "Glycerin",
+     "tier": 3,
+     "aliases": [
+      "glycerol"
+     ]
+    },
+    {
+     "name": "Propane",
+     "tier": 3
+    },
+    {
+     "name": "Butane",
+     "tier": 3
+    },
+    {
+     "name": "Isopropyl alcohol",
+     "tier": 3,
+     "aliases": [
+      "isopropanol"
+     ]
+    },
+    {
+     "name": "Milk of magnesia",
+     "tier": 3
+    },
+    {
+     "name": "Plaster of Paris",
+     "tier": 3
+    },
+    {
+     "name": "Gypsum",
+     "tier": 3
+    },
+    {
+     "name": "Saltpeter",
+     "tier": 4,
+     "aliases": [
+      "potassium nitrate"
+     ]
+    },
+    {
+     "name": "Dry ice",
+     "tier": 4
+    },
+    {
+     "name": "Muriatic acid",
+     "tier": 4
+    },
+    {
+     "name": "Mothballs",
+     "tier": 4,
+     "aliases": [
+      "naphthalene"
+     ]
+    },
+    {
+     "name": "Menthol",
+     "tier": 4
+    },
+    {
+     "name": "Sucralose",
+     "tier": 4
+    },
+    {
+     "name": "Aspartame",
+     "tier": 4
+    },
+    {
+     "name": "Quicklime",
+     "tier": 4
+    },
+    {
+     "name": "Slaked lime",
+     "tier": 4
+    },
+    {
+     "name": "Silica gel",
+     "tier": 4
+    },
+    {
+     "name": "Calcium carbonate",
+     "tier": 4
+    },
+    {
+     "name": "Sodium bicarbonate",
+     "tier": 5
+    },
+    {
+     "name": "Sodium chloride",
+     "tier": 5
+    },
+    {
+     "name": "Ethanol",
+     "tier": 5
+    },
+    {
+     "name": "Petroleum jelly",
+     "tier": 5,
+     "aliases": [
+      "vaseline"
+     ]
+    },
+    {
+     "name": "Mineral oil",
+     "tier": 5
+    },
+    {
+     "name": "Charcoal",
+     "tier": 5
+    },
+    {
+     "name": "Trisodium phosphate",
+     "tier": 5,
+     "aliases": [
+      "TSP"
+     ]
+    }
+   ],
+   "cat": "compounds"
+  },
+  {
+   "id": "chem-drug-molecule",
+   "text": "Name a drug or medicine by the name of its molecule.",
+   "answers": [
+    {
+     "name": "Paracetamol",
+     "tier": 0,
+     "aliases": [
+      "acetaminophen"
+     ]
+    },
+    {
+     "name": "Ibuprofen",
+     "tier": 0
+    },
+    {
+     "name": "Caffeine",
+     "tier": 0
+    },
+    {
+     "name": "Fentanyl",
+     "tier": 0
+    },
+    {
+     "name": "Aspirin",
+     "tier": 0,
+     "aliases": [
+      "acetylsalicylic acid"
+     ]
+    },
+    {
+     "name": "Penicillin",
+     "tier": 0
+    },
+    {
+     "name": "Sertraline",
+     "tier": 0
+    },
+    {
+     "name": "Fluoxetine",
+     "tier": 0
+    },
+    {
+     "name": "Diphenhydramine",
+     "tier": 0
+    },
+    {
+     "name": "Metformin",
+     "tier": 1
+    },
+    {
+     "name": "Morphine",
+     "tier": 1
+    },
+    {
+     "name": "Nicotine",
+     "tier": 1
+    },
+    {
+     "name": "Cetirizine",
+     "tier": 1
+    },
+    {
+     "name": "Naproxen",
+     "tier": 1
+    },
+    {
+     "name": "Omeprazole",
+     "tier": 1
+    },
+    {
+     "name": "Atorvastatin",
+     "tier": 1
+    },
+    {
+     "name": "Amoxicillin",
+     "tier": 1
+    },
+    {
+     "name": "Ketamine",
+     "tier": 1
+    },
+    {
+     "name": "Diazepam",
+     "tier": 1
+    },
+    {
+     "name": "Alprazolam",
+     "tier": 2
+    },
+    {
+     "name": "Methylphenidate",
+     "tier": 2
+    },
+    {
+     "name": "Propofol",
+     "tier": 2
+    },
+    {
+     "name": "Insulin",
+     "tier": 2
+    },
+    {
+     "name": "Amphetamine",
+     "tier": 2
+    },
+    {
+     "name": "Oxycodone",
+     "tier": 2
+    },
+    {
+     "name": "Dopamine",
+     "tier": 2
+    },
+    {
+     "name": "Amlodipine",
+     "tier": 2
+    },
+    {
+     "name": "Ivermectin",
+     "tier": 2
+    },
+    {
+     "name": "Codeine",
+     "tier": 2
+    },
+    {
+     "name": "Lidocaine",
+     "tier": 2
+    },
+    {
+     "name": "Cortisol",
+     "tier": 2
+    },
+    {
+     "name": "Quinine",
+     "tier": 2
+    },
+    {
+     "name": "Testosterone",
+     "tier": 2
+    },
+    {
+     "name": "Prednisone",
+     "tier": 2
+    },
+    {
+     "name": "Doxycycline",
+     "tier": 2
+    },
+    {
+     "name": "Adrenaline",
+     "tier": 3
+    },
+    {
+     "name": "Serotonin",
+     "tier": 3
+    },
+    {
+     "name": "Gabapentin",
+     "tier": 3
+    },
+    {
+     "name": "Loratadine",
+     "tier": 3
+    },
+    {
+     "name": "Semaglutide",
+     "tier": 3
+    },
+    {
+     "name": "Melatonin",
+     "tier": 3
+    },
+    {
+     "name": "Tramadol",
+     "tier": 3
+    },
+    {
+     "name": "Azithromycin",
+     "tier": 3
+    },
+    {
+     "name": "Pregabalin",
+     "tier": 3
+    },
+    {
+     "name": "Estrogen",
+     "tier": 3
+    },
+    {
+     "name": "Lisinopril",
+     "tier": 3
+    },
+    {
+     "name": "Tirzepatide",
+     "tier": 3
+    },
+    {
+     "name": "Ciprofloxacin",
+     "tier": 3
+    },
+    {
+     "name": "Sildenafil",
+     "tier": 3
+    },
+    {
+     "name": "Naloxone",
+     "tier": 3
+    },
+    {
+     "name": "Digoxin",
+     "tier": 3
+    },
+    {
+     "name": "Oseltamivir",
+     "tier": 3
+    },
+    {
+     "name": "Warfarin",
+     "tier": 3
+    },
+    {
+     "name": "Heparin",
+     "tier": 4
+    },
+    {
+     "name": "Minoxidil",
+     "tier": 4
+    },
+    {
+     "name": "Hydroxychloroquine",
+     "tier": 4
+    },
+    {
+     "name": "Dextromethorphan",
+     "tier": 4
+    },
+    {
+     "name": "Hydrocodone",
+     "tier": 4
+    },
+    {
+     "name": "Methadone",
+     "tier": 4
+    },
+    {
+     "name": "Nitroglycerin",
+     "tier": 4
+    },
+    {
+     "name": "Levothyroxine",
+     "tier": 4
+    },
+    {
+     "name": "Chloroquine",
+     "tier": 4
+    },
+    {
+     "name": "Remdesivir",
+     "tier": 4
+    },
+    {
+     "name": "Finasteride",
+     "tier": 4
+    },
+    {
+     "name": "Pseudoephedrine",
+     "tier": 4
+    },
+    {
+     "name": "Albuterol",
+     "tier": 4
+    },
+    {
+     "name": "Risperidone",
+     "tier": 4
+    },
+    {
+     "name": "Epinephrine",
+     "tier": 4
+    },
+    {
+     "name": "Atropine",
+     "tier": 4
+    },
+    {
+     "name": "Haloperidol",
+     "tier": 4
+    },
+    {
+     "name": "Vancomycin",
+     "tier": 4
+    },
+    {
+     "name": "Famotidine",
+     "tier": 5
+    },
+    {
+     "name": "Clozapine",
+     "tier": 5
+    },
+    {
+     "name": "Tetracycline",
+     "tier": 5
+    },
+    {
+     "name": "Streptomycin",
+     "tier": 5
+    },
+    {
+     "name": "Loperamide",
+     "tier": 5
+    },
+    {
+     "name": "Bismuth subsalicylate",
+     "tier": 5
+    },
+    {
+     "name": "Valproic acid",
+     "tier": 5
+    },
+    {
+     "name": "Montelukast",
+     "tier": 5
+    },
+    {
+     "name": "Guaifenesin",
+     "tier": 5
+    },
+    {
+     "name": "Lithium carbonate",
+     "tier": 5
+    },
+    {
+     "name": "Ranitidine",
+     "tier": 5
+    }
+   ],
+   "cat": "compounds"
+  }
+ ]
+}

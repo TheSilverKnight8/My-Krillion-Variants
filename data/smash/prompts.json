@@ -1,0 +1,3503 @@
+{
+ "game": "smash",
+ "vocab": [
+  [
+   "Mario"
+  ],
+  [
+   "Donkey Kong",
+   "DK"
+  ],
+  [
+   "Link"
+  ],
+  [
+   "Samus"
+  ],
+  [
+   "Dark Samus"
+  ],
+  [
+   "Yoshi"
+  ],
+  [
+   "Kirby"
+  ],
+  [
+   "Fox",
+   "Fox McCloud"
+  ],
+  [
+   "Pikachu"
+  ],
+  [
+   "Luigi"
+  ],
+  [
+   "Ness"
+  ],
+  [
+   "Captain Falcon",
+   "Falcon"
+  ],
+  [
+   "Jigglypuff",
+   "Puff"
+  ],
+  [
+   "Peach",
+   "Princess Peach"
+  ],
+  [
+   "Daisy",
+   "Princess Daisy"
+  ],
+  [
+   "Bowser"
+  ],
+  [
+   "Ice Climbers",
+   "Ice Climber",
+   "Popo",
+   "Nana"
+  ],
+  [
+   "Sheik"
+  ],
+  [
+   "Zelda",
+   "Princess Zelda"
+  ],
+  [
+   "Dr. Mario",
+   "Doctor Mario"
+  ],
+  [
+   "Pichu"
+  ],
+  [
+   "Falco",
+   "Falco Lombardi"
+  ],
+  [
+   "Marth"
+  ],
+  [
+   "Lucina"
+  ],
+  [
+   "Young Link"
+  ],
+  [
+   "Ganondorf",
+   "Ganon"
+  ],
+  [
+   "Mewtwo"
+  ],
+  [
+   "Roy"
+  ],
+  [
+   "Chrom"
+  ],
+  [
+   "Mr. Game & Watch",
+   "Game and Watch",
+   "Mr Game and Watch",
+   "G&W"
+  ],
+  [
+   "Meta Knight"
+  ],
+  [
+   "Pit"
+  ],
+  [
+   "Dark Pit",
+   "Pittoo"
+  ],
+  [
+   "Zero Suit Samus",
+   "ZSS"
+  ],
+  [
+   "Wario"
+  ],
+  [
+   "Snake",
+   "Solid Snake"
+  ],
+  [
+   "Ike"
+  ],
+  [
+   "Pokemon Trainer",
+   "Pokémon Trainer",
+   "PT"
+  ],
+  [
+   "Squirtle"
+  ],
+  [
+   "Ivysaur"
+  ],
+  [
+   "Charizard"
+  ],
+  [
+   "Diddy Kong",
+   "Diddy"
+  ],
+  [
+   "Lucas"
+  ],
+  [
+   "Sonic",
+   "Sonic the Hedgehog"
+  ],
+  [
+   "King Dedede",
+   "Dedede",
+   "DDD"
+  ],
+  [
+   "Olimar",
+   "Captain Olimar",
+   "Alph"
+  ],
+  [
+   "Lucario"
+  ],
+  [
+   "R.O.B.",
+   "ROB",
+   "Robot"
+  ],
+  [
+   "Toon Link"
+  ],
+  [
+   "Wolf",
+   "Wolf O'Donnell"
+  ],
+  [
+   "Villager"
+  ],
+  [
+   "Mega Man",
+   "Megaman"
+  ],
+  [
+   "Wii Fit Trainer"
+  ],
+  [
+   "Rosalina & Luma",
+   "Rosalina",
+   "Rosalina and Luma"
+  ],
+  [
+   "Little Mac",
+   "Mac"
+  ],
+  [
+   "Greninja"
+  ],
+  [
+   "Mii Brawler"
+  ],
+  [
+   "Mii Swordfighter"
+  ],
+  [
+   "Mii Gunner"
+  ],
+  [
+   "Palutena"
+  ],
+  [
+   "Pac-Man",
+   "Pacman"
+  ],
+  [
+   "Robin"
+  ],
+  [
+   "Shulk"
+  ],
+  [
+   "Bowser Jr.",
+   "Bowser Jr",
+   "Bowser Junior",
+   "Koopalings"
+  ],
+  [
+   "Duck Hunt",
+   "Duck Hunt Duo"
+  ],
+  [
+   "Ryu"
+  ],
+  [
+   "Ken"
+  ],
+  [
+   "Cloud",
+   "Cloud Strife"
+  ],
+  [
+   "Corrin"
+  ],
+  [
+   "Bayonetta"
+  ],
+  [
+   "Inkling"
+  ],
+  [
+   "Ridley"
+  ],
+  [
+   "Simon",
+   "Simon Belmont"
+  ],
+  [
+   "Richter",
+   "Richter Belmont"
+  ],
+  [
+   "King K. Rool",
+   "King K Rool",
+   "K. Rool",
+   "K Rool"
+  ],
+  [
+   "Isabelle"
+  ],
+  [
+   "Incineroar"
+  ],
+  [
+   "Piranha Plant"
+  ],
+  [
+   "Joker"
+  ],
+  [
+   "Hero"
+  ],
+  [
+   "Banjo & Kazooie",
+   "Banjo",
+   "Banjo and Kazooie",
+   "Banjo-Kazooie"
+  ],
+  [
+   "Terry",
+   "Terry Bogard"
+  ],
+  [
+   "Byleth"
+  ],
+  [
+   "Min Min"
+  ],
+  [
+   "Steve",
+   "Alex",
+   "Minecraft Steve"
+  ],
+  [
+   "Sephiroth"
+  ],
+  [
+   "Pyra/Mythra",
+   "Pyra",
+   "Mythra",
+   "Pyra and Mythra"
+  ],
+  [
+   "Kazuya",
+   "Kazuya Mishima"
+  ],
+  [
+   "Sora"
+  ],
+  "Brawl",
+  "Melee",
+  "Smash 4",
+  "Super Smash Bros. for Wii U",
+  "Master Hand",
+  "Crazy Hand"
+ ],
+ "prompts": [
+  {
+   "id": "ssb-fighter",
+   "text": "Name a playable fighter in Super Smash Bros. Ultimate.",
+   "answers": [
+    {
+     "name": "Mario",
+     "tier": 0
+    },
+    {
+     "name": "Pikachu",
+     "tier": 0
+    },
+    {
+     "name": "Link",
+     "tier": 0
+    },
+    {
+     "name": "Kirby",
+     "tier": 0
+    },
+    {
+     "name": "Fox",
+     "tier": 0,
+     "aliases": [
+      "Fox McCloud"
+     ]
+    },
+    {
+     "name": "Donkey Kong",
+     "tier": 0,
+     "aliases": [
+      "DK"
+     ]
+    },
+    {
+     "name": "Samus",
+     "tier": 0
+    },
+    {
+     "name": "Luigi",
+     "tier": 0
+    },
+    {
+     "name": "Bowser",
+     "tier": 0
+    },
+    {
+     "name": "Yoshi",
+     "tier": 1
+    },
+    {
+     "name": "Sonic",
+     "tier": 1,
+     "aliases": [
+      "Sonic the Hedgehog"
+     ]
+    },
+    {
+     "name": "Peach",
+     "tier": 1,
+     "aliases": [
+      "Princess Peach"
+     ]
+    },
+    {
+     "name": "Captain Falcon",
+     "tier": 1,
+     "aliases": [
+      "Falcon"
+     ]
+    },
+    {
+     "name": "Jigglypuff",
+     "tier": 1,
+     "aliases": [
+      "Puff"
+     ]
+    },
+    {
+     "name": "Ness",
+     "tier": 1
+    },
+    {
+     "name": "Marth",
+     "tier": 1
+    },
+    {
+     "name": "Ganondorf",
+     "tier": 1,
+     "aliases": [
+      "Ganon"
+     ]
+    },
+    {
+     "name": "Zelda",
+     "tier": 1,
+     "aliases": [
+      "Princess Zelda"
+     ]
+    },
+    {
+     "name": "Sheik",
+     "tier": 1
+    },
+    {
+     "name": "Falco",
+     "tier": 1,
+     "aliases": [
+      "Falco Lombardi"
+     ]
+    },
+    {
+     "name": "Snake",
+     "tier": 2,
+     "aliases": [
+      "Solid Snake"
+     ]
+    },
+    {
+     "name": "Cloud",
+     "tier": 2,
+     "aliases": [
+      "Cloud Strife"
+     ]
+    },
+    {
+     "name": "Joker",
+     "tier": 2
+    },
+    {
+     "name": "Steve",
+     "tier": 2,
+     "aliases": [
+      "Alex",
+      "Minecraft Steve"
+     ]
+    },
+    {
+     "name": "Sora",
+     "tier": 2
+    },
+    {
+     "name": "Mewtwo",
+     "tier": 2
+    },
+    {
+     "name": "Meta Knight",
+     "tier": 2
+    },
+    {
+     "name": "Wario",
+     "tier": 2
+    },
+    {
+     "name": "Pit",
+     "tier": 2
+    },
+    {
+     "name": "Lucario",
+     "tier": 2
+    },
+    {
+     "name": "Ike",
+     "tier": 2
+    },
+    {
+     "name": "Roy",
+     "tier": 2
+    },
+    {
+     "name": "King Dedede",
+     "tier": 2,
+     "aliases": [
+      "Dedede",
+      "DDD"
+     ]
+    },
+    {
+     "name": "Greninja",
+     "tier": 2
+    },
+    {
+     "name": "Inkling",
+     "tier": 2
+    },
+    {
+     "name": "Ridley",
+     "tier": 2
+    },
+    {
+     "name": "Pac-Man",
+     "tier": 2,
+     "aliases": [
+      "Pacman"
+     ]
+    },
+    {
+     "name": "Mega Man",
+     "tier": 2,
+     "aliases": [
+      "Megaman"
+     ]
+    },
+    {
+     "name": "Villager",
+     "tier": 3
+    },
+    {
+     "name": "Isabelle",
+     "tier": 3
+    },
+    {
+     "name": "Diddy Kong",
+     "tier": 3,
+     "aliases": [
+      "Diddy"
+     ]
+    },
+    {
+     "name": "Bayonetta",
+     "tier": 3
+    },
+    {
+     "name": "Ryu",
+     "tier": 3
+    },
+    {
+     "name": "Ken",
+     "tier": 3
+    },
+    {
+     "name": "Lucina",
+     "tier": 3
+    },
+    {
+     "name": "Young Link",
+     "tier": 3
+    },
+    {
+     "name": "Toon Link",
+     "tier": 3
+    },
+    {
+     "name": "Daisy",
+     "tier": 3,
+     "aliases": [
+      "Princess Daisy"
+     ]
+    },
+    {
+     "name": "Dr. Mario",
+     "tier": 3,
+     "aliases": [
+      "Doctor Mario"
+     ]
+    },
+    {
+     "name": "Zero Suit Samus",
+     "tier": 3,
+     "aliases": [
+      "ZSS"
+     ]
+    },
+    {
+     "name": "Charizard",
+     "tier": 3
+    },
+    {
+     "name": "Incineroar",
+     "tier": 3
+    },
+    {
+     "name": "Sephiroth",
+     "tier": 3
+    },
+    {
+     "name": "Kazuya",
+     "tier": 3,
+     "aliases": [
+      "Kazuya Mishima"
+     ]
+    },
+    {
+     "name": "Hero",
+     "tier": 3
+    },
+    {
+     "name": "Terry",
+     "tier": 3,
+     "aliases": [
+      "Terry Bogard"
+     ]
+    },
+    {
+     "name": "Banjo & Kazooie",
+     "tier": 3,
+     "aliases": [
+      "Banjo",
+      "Banjo and Kazooie",
+      "Banjo-Kazooie"
+     ]
+    },
+    {
+     "name": "Byleth",
+     "tier": 4
+    },
+    {
+     "name": "Pyra/Mythra",
+     "tier": 4,
+     "aliases": [
+      "Pyra",
+      "Mythra",
+      "Pyra and Mythra"
+     ]
+    },
+    {
+     "name": "Min Min",
+     "tier": 4
+    },
+    {
+     "name": "Pichu",
+     "tier": 4
+    },
+    {
+     "name": "Lucas",
+     "tier": 4
+    },
+    {
+     "name": "Wolf",
+     "tier": 4,
+     "aliases": [
+      "Wolf O'Donnell"
+     ]
+    },
+    {
+     "name": "Little Mac",
+     "tier": 4,
+     "aliases": [
+      "Mac"
+     ]
+    },
+    {
+     "name": "Shulk",
+     "tier": 4
+    },
+    {
+     "name": "Robin",
+     "tier": 4
+    },
+    {
+     "name": "Corrin",
+     "tier": 4
+    },
+    {
+     "name": "Chrom",
+     "tier": 4
+    },
+    {
+     "name": "King K. Rool",
+     "tier": 4,
+     "aliases": [
+      "King K Rool",
+      "K. Rool",
+      "K Rool"
+     ]
+    },
+    {
+     "name": "Simon",
+     "tier": 4,
+     "aliases": [
+      "Simon Belmont"
+     ]
+    },
+    {
+     "name": "Richter",
+     "tier": 4,
+     "aliases": [
+      "Richter Belmont"
+     ]
+    },
+    {
+     "name": "Palutena",
+     "tier": 4
+    },
+    {
+     "name": "Rosalina & Luma",
+     "tier": 4,
+     "aliases": [
+      "Rosalina",
+      "Rosalina and Luma"
+     ]
+    },
+    {
+     "name": "Bowser Jr.",
+     "tier": 4,
+     "aliases": [
+      "Bowser Jr",
+      "Bowser Junior",
+      "Koopalings"
+     ]
+    },
+    {
+     "name": "Olimar",
+     "tier": 4,
+     "aliases": [
+      "Captain Olimar",
+      "Alph"
+     ]
+    },
+    {
+     "name": "Ice Climbers",
+     "tier": 4,
+     "aliases": [
+      "Ice Climber",
+      "Popo",
+      "Nana"
+     ]
+    },
+    {
+     "name": "Dark Pit",
+     "tier": 4,
+     "aliases": [
+      "Pittoo"
+     ]
+    },
+    {
+     "name": "Dark Samus",
+     "tier": 5
+    },
+    {
+     "name": "Mr. Game & Watch",
+     "tier": 5,
+     "aliases": [
+      "Game and Watch",
+      "Mr Game and Watch",
+      "G&W"
+     ]
+    },
+    {
+     "name": "R.O.B.",
+     "tier": 5,
+     "aliases": [
+      "ROB",
+      "Robot"
+     ]
+    },
+    {
+     "name": "Wii Fit Trainer",
+     "tier": 5
+    },
+    {
+     "name": "Duck Hunt",
+     "tier": 5,
+     "aliases": [
+      "Duck Hunt Duo"
+     ]
+    },
+    {
+     "name": "Piranha Plant",
+     "tier": 5
+    },
+    {
+     "name": "Pokemon Trainer",
+     "tier": 5,
+     "aliases": [
+      "Pokémon Trainer",
+      "PT"
+     ]
+    },
+    {
+     "name": "Squirtle",
+     "tier": 5
+    },
+    {
+     "name": "Ivysaur",
+     "tier": 5
+    },
+    {
+     "name": "Mii Brawler",
+     "tier": 5
+    },
+    {
+     "name": "Mii Swordfighter",
+     "tier": 5
+    },
+    {
+     "name": "Mii Gunner",
+     "tier": 5
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-original64",
+   "text": "Name one of the 12 fighters from the original Super Smash Bros. (N64) roster.",
+   "answers": [
+    {
+     "name": "Mario",
+     "tier": 0
+    },
+    {
+     "name": "Pikachu",
+     "tier": 0
+    },
+    {
+     "name": "Link",
+     "tier": 1
+    },
+    {
+     "name": "Kirby",
+     "tier": 2
+    },
+    {
+     "name": "Fox",
+     "tier": 2,
+     "aliases": [
+      "Fox McCloud"
+     ]
+    },
+    {
+     "name": "Donkey Kong",
+     "tier": 2,
+     "aliases": [
+      "DK"
+     ]
+    },
+    {
+     "name": "Samus",
+     "tier": 2
+    },
+    {
+     "name": "Luigi",
+     "tier": 2
+    },
+    {
+     "name": "Yoshi",
+     "tier": 3
+    },
+    {
+     "name": "Captain Falcon",
+     "tier": 3,
+     "aliases": [
+      "Falcon"
+     ]
+    },
+    {
+     "name": "Jigglypuff",
+     "tier": 3,
+     "aliases": [
+      "Puff"
+     ]
+    },
+    {
+     "name": "Ness",
+     "tier": 4
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-echo",
+   "text": "Name an Echo Fighter in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Ken",
+     "tier": 0
+    },
+    {
+     "name": "Lucina",
+     "tier": 1
+    },
+    {
+     "name": "Daisy",
+     "tier": 1,
+     "aliases": [
+      "Princess Daisy"
+     ]
+    },
+    {
+     "name": "Chrom",
+     "tier": 2
+    },
+    {
+     "name": "Richter",
+     "tier": 2,
+     "aliases": [
+      "Richter Belmont"
+     ]
+    },
+    {
+     "name": "Dark Pit",
+     "tier": 2,
+     "aliases": [
+      "Pittoo"
+     ]
+    },
+    {
+     "name": "Dark Samus",
+     "tier": 2
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-dlc",
+   "text": "Name a Smash Ultimate DLC fighter (Fighters Pass or Piranha Plant).",
+   "answers": [
+    {
+     "name": "Joker",
+     "tier": 0
+    },
+    {
+     "name": "Steve",
+     "tier": 0,
+     "aliases": [
+      "Alex",
+      "Minecraft Steve"
+     ]
+    },
+    {
+     "name": "Sora",
+     "tier": 1
+    },
+    {
+     "name": "Sephiroth",
+     "tier": 2
+    },
+    {
+     "name": "Kazuya",
+     "tier": 2,
+     "aliases": [
+      "Kazuya Mishima"
+     ]
+    },
+    {
+     "name": "Hero",
+     "tier": 2
+    },
+    {
+     "name": "Terry",
+     "tier": 2,
+     "aliases": [
+      "Terry Bogard"
+     ]
+    },
+    {
+     "name": "Banjo & Kazooie",
+     "tier": 2,
+     "aliases": [
+      "Banjo",
+      "Banjo and Kazooie",
+      "Banjo-Kazooie"
+     ]
+    },
+    {
+     "name": "Byleth",
+     "tier": 3
+    },
+    {
+     "name": "Pyra/Mythra",
+     "tier": 3,
+     "aliases": [
+      "Pyra",
+      "Mythra",
+      "Pyra and Mythra"
+     ]
+    },
+    {
+     "name": "Min Min",
+     "tier": 3
+    },
+    {
+     "name": "Piranha Plant",
+     "tier": 4
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-third",
+   "text": "Name a third-party fighter in Smash Ultimate (from a non-Nintendo series).",
+   "answers": [
+    {
+     "name": "Sonic",
+     "tier": 0,
+     "aliases": [
+      "Sonic the Hedgehog"
+     ]
+    },
+    {
+     "name": "Snake",
+     "tier": 0,
+     "aliases": [
+      "Solid Snake"
+     ]
+    },
+    {
+     "name": "Cloud",
+     "tier": 1,
+     "aliases": [
+      "Cloud Strife"
+     ]
+    },
+    {
+     "name": "Joker",
+     "tier": 1
+    },
+    {
+     "name": "Steve",
+     "tier": 2,
+     "aliases": [
+      "Alex",
+      "Minecraft Steve"
+     ]
+    },
+    {
+     "name": "Sora",
+     "tier": 2
+    },
+    {
+     "name": "Pac-Man",
+     "tier": 2,
+     "aliases": [
+      "Pacman"
+     ]
+    },
+    {
+     "name": "Mega Man",
+     "tier": 2,
+     "aliases": [
+      "Megaman"
+     ]
+    },
+    {
+     "name": "Bayonetta",
+     "tier": 3
+    },
+    {
+     "name": "Ryu",
+     "tier": 3
+    },
+    {
+     "name": "Ken",
+     "tier": 3
+    },
+    {
+     "name": "Sephiroth",
+     "tier": 3
+    },
+    {
+     "name": "Kazuya",
+     "tier": 4,
+     "aliases": [
+      "Kazuya Mishima"
+     ]
+    },
+    {
+     "name": "Hero",
+     "tier": 4
+    },
+    {
+     "name": "Terry",
+     "tier": 4,
+     "aliases": [
+      "Terry Bogard"
+     ]
+    },
+    {
+     "name": "Banjo & Kazooie",
+     "tier": 4,
+     "aliases": [
+      "Banjo",
+      "Banjo and Kazooie",
+      "Banjo-Kazooie"
+     ]
+    },
+    {
+     "name": "Simon",
+     "tier": 5,
+     "aliases": [
+      "Simon Belmont"
+     ]
+    },
+    {
+     "name": "Richter",
+     "tier": 5,
+     "aliases": [
+      "Richter Belmont"
+     ]
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-fe",
+   "text": "Name a Fire Emblem fighter in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Marth",
+     "tier": 0
+    },
+    {
+     "name": "Ike",
+     "tier": 1
+    },
+    {
+     "name": "Roy",
+     "tier": 2
+    },
+    {
+     "name": "Lucina",
+     "tier": 2
+    },
+    {
+     "name": "Byleth",
+     "tier": 2
+    },
+    {
+     "name": "Robin",
+     "tier": 2
+    },
+    {
+     "name": "Corrin",
+     "tier": 3
+    },
+    {
+     "name": "Chrom",
+     "tier": 4
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-sword",
+   "text": "Name a Smash Ultimate fighter who fights with a sword or blade.",
+   "answers": [
+    {
+     "name": "Link",
+     "tier": 0
+    },
+    {
+     "name": "Marth",
+     "tier": 0
+    },
+    {
+     "name": "Ganondorf",
+     "tier": 0,
+     "aliases": [
+      "Ganon"
+     ]
+    },
+    {
+     "name": "Cloud",
+     "tier": 1,
+     "aliases": [
+      "Cloud Strife"
+     ]
+    },
+    {
+     "name": "Steve",
+     "tier": 1,
+     "aliases": [
+      "Alex",
+      "Minecraft Steve"
+     ]
+    },
+    {
+     "name": "Sora",
+     "tier": 1
+    },
+    {
+     "name": "Meta Knight",
+     "tier": 2
+    },
+    {
+     "name": "Pit",
+     "tier": 2
+    },
+    {
+     "name": "Ike",
+     "tier": 2
+    },
+    {
+     "name": "Roy",
+     "tier": 2
+    },
+    {
+     "name": "Lucina",
+     "tier": 3
+    },
+    {
+     "name": "Young Link",
+     "tier": 3
+    },
+    {
+     "name": "Toon Link",
+     "tier": 3
+    },
+    {
+     "name": "Sephiroth",
+     "tier": 3
+    },
+    {
+     "name": "Hero",
+     "tier": 3
+    },
+    {
+     "name": "Byleth",
+     "tier": 4
+    },
+    {
+     "name": "Pyra/Mythra",
+     "tier": 4,
+     "aliases": [
+      "Pyra",
+      "Mythra",
+      "Pyra and Mythra"
+     ]
+    },
+    {
+     "name": "Shulk",
+     "tier": 4
+    },
+    {
+     "name": "Robin",
+     "tier": 4
+    },
+    {
+     "name": "Corrin",
+     "tier": 4
+    },
+    {
+     "name": "Chrom",
+     "tier": 5
+    },
+    {
+     "name": "Dark Pit",
+     "tier": 5,
+     "aliases": [
+      "Pittoo"
+     ]
+    },
+    {
+     "name": "Mii Swordfighter",
+     "tier": 5
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-poke",
+   "text": "Name a Pokémon you can play as in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Pikachu",
+     "tier": 0
+    },
+    {
+     "name": "Jigglypuff",
+     "tier": 1,
+     "aliases": [
+      "Puff"
+     ]
+    },
+    {
+     "name": "Mewtwo",
+     "tier": 1
+    },
+    {
+     "name": "Lucario",
+     "tier": 2
+    },
+    {
+     "name": "Greninja",
+     "tier": 2
+    },
+    {
+     "name": "Charizard",
+     "tier": 2
+    },
+    {
+     "name": "Incineroar",
+     "tier": 2
+    },
+    {
+     "name": "Pichu",
+     "tier": 3
+    },
+    {
+     "name": "Squirtle",
+     "tier": 3
+    },
+    {
+     "name": "Ivysaur",
+     "tier": 4
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-mario",
+   "text": "Name a Smash Ultimate fighter from the Super Mario series.",
+   "answers": [
+    {
+     "name": "Mario",
+     "tier": 0
+    },
+    {
+     "name": "Luigi",
+     "tier": 1
+    },
+    {
+     "name": "Bowser",
+     "tier": 2
+    },
+    {
+     "name": "Peach",
+     "tier": 2,
+     "aliases": [
+      "Princess Peach"
+     ]
+    },
+    {
+     "name": "Daisy",
+     "tier": 2,
+     "aliases": [
+      "Princess Daisy"
+     ]
+    },
+    {
+     "name": "Dr. Mario",
+     "tier": 2,
+     "aliases": [
+      "Doctor Mario"
+     ]
+    },
+    {
+     "name": "Rosalina & Luma",
+     "tier": 3,
+     "aliases": [
+      "Rosalina",
+      "Rosalina and Luma"
+     ]
+    },
+    {
+     "name": "Bowser Jr.",
+     "tier": 3,
+     "aliases": [
+      "Bowser Jr",
+      "Bowser Junior",
+      "Koopalings"
+     ]
+    },
+    {
+     "name": "Piranha Plant",
+     "tier": 4
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-zelda",
+   "text": "Name a Smash Ultimate fighter from The Legend of Zelda series.",
+   "answers": [
+    {
+     "name": "Link",
+     "tier": 0
+    },
+    {
+     "name": "Ganondorf",
+     "tier": 1,
+     "aliases": [
+      "Ganon"
+     ]
+    },
+    {
+     "name": "Zelda",
+     "tier": 1,
+     "aliases": [
+      "Princess Zelda"
+     ]
+    },
+    {
+     "name": "Sheik",
+     "tier": 2
+    },
+    {
+     "name": "Young Link",
+     "tier": 2
+    },
+    {
+     "name": "Toon Link",
+     "tier": 2
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-kirby",
+   "text": "Name a Smash Ultimate fighter from the Kirby series.",
+   "answers": [
+    {
+     "name": "Kirby",
+     "tier": 0
+    },
+    {
+     "name": "Meta Knight",
+     "tier": 1
+    },
+    {
+     "name": "King Dedede",
+     "tier": 2,
+     "aliases": [
+      "Dedede",
+      "DDD"
+     ]
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-metroid",
+   "text": "Name a Smash Ultimate fighter from the Metroid series.",
+   "answers": [
+    {
+     "name": "Samus",
+     "tier": 0
+    },
+    {
+     "name": "Ridley",
+     "tier": 1
+    },
+    {
+     "name": "Zero Suit Samus",
+     "tier": 2,
+     "aliases": [
+      "ZSS"
+     ]
+    },
+    {
+     "name": "Dark Samus",
+     "tier": 2
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-starfox",
+   "text": "Name a Smash Ultimate fighter from the Star Fox series.",
+   "answers": [
+    {
+     "name": "Fox",
+     "tier": 0,
+     "aliases": [
+      "Fox McCloud"
+     ]
+    },
+    {
+     "name": "Falco",
+     "tier": 1,
+     "aliases": [
+      "Falco Lombardi"
+     ]
+    },
+    {
+     "name": "Wolf",
+     "tier": 2,
+     "aliases": [
+      "Wolf O'Donnell"
+     ]
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-stage",
+   "text": "Name a stage in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Final Destination",
+     "tier": 0,
+     "aliases": [
+      "FD"
+     ]
+    },
+    {
+     "name": "Battlefield",
+     "tier": 0,
+     "aliases": [
+      "BF"
+     ]
+    },
+    {
+     "name": "Pokémon Stadium 2",
+     "tier": 0,
+     "aliases": [
+      "Pokemon Stadium 2",
+      "PS2"
+     ]
+    },
+    {
+     "name": "Smashville",
+     "tier": 0
+    },
+    {
+     "name": "Town and City",
+     "tier": 0,
+     "aliases": [
+      "T&C"
+     ]
+    },
+    {
+     "name": "Small Battlefield",
+     "tier": 0,
+     "aliases": [
+      "Small BF"
+     ]
+    },
+    {
+     "name": "Kalos Pokémon League",
+     "tier": 0,
+     "aliases": [
+      "Kalos",
+      "Kalos Pokemon League"
+     ]
+    },
+    {
+     "name": "Lylat Cruise",
+     "tier": 0,
+     "aliases": [
+      "Lylat"
+     ]
+    },
+    {
+     "name": "Yoshi's Story",
+     "tier": 0
+    },
+    {
+     "name": "Hollow Bastion",
+     "tier": 0
+    },
+    {
+     "name": "Pokémon Stadium",
+     "tier": 0,
+     "aliases": [
+      "Pokemon Stadium"
+     ]
+    },
+    {
+     "name": "Big Battlefield",
+     "tier": 0
+    },
+    {
+     "name": "Dream Land",
+     "tier": 1
+    },
+    {
+     "name": "Hyrule Castle",
+     "tier": 1
+    },
+    {
+     "name": "Northern Cave",
+     "tier": 1
+    },
+    {
+     "name": "Mushroom Kingdom",
+     "tier": 1
+    },
+    {
+     "name": "Princess Peach's Castle",
+     "tier": 1,
+     "aliases": [
+      "Peach's Castle"
+     ]
+    },
+    {
+     "name": "Corneria",
+     "tier": 1
+    },
+    {
+     "name": "Great Plateau Tower",
+     "tier": 1
+    },
+    {
+     "name": "Temple",
+     "tier": 1
+    },
+    {
+     "name": "Fountain of Dreams",
+     "tier": 1
+    },
+    {
+     "name": "Green Greens",
+     "tier": 1
+    },
+    {
+     "name": "Onett",
+     "tier": 1
+    },
+    {
+     "name": "Fourside",
+     "tier": 1
+    },
+    {
+     "name": "Saffron City",
+     "tier": 1
+    },
+    {
+     "name": "Brinstar",
+     "tier": 2
+    },
+    {
+     "name": "Brinstar Depths",
+     "tier": 2
+    },
+    {
+     "name": "Kongo Jungle",
+     "tier": 2
+    },
+    {
+     "name": "Kongo Falls",
+     "tier": 2
+    },
+    {
+     "name": "Jungle Japes",
+     "tier": 2
+    },
+    {
+     "name": "Delfino Plaza",
+     "tier": 2
+    },
+    {
+     "name": "Rainbow Cruise",
+     "tier": 2
+    },
+    {
+     "name": "Mario Circuit",
+     "tier": 2
+    },
+    {
+     "name": "Luigi's Mansion",
+     "tier": 2
+    },
+    {
+     "name": "Mario Galaxy",
+     "tier": 2
+    },
+    {
+     "name": "Mushroomy Kingdom",
+     "tier": 2
+    },
+    {
+     "name": "Mario Bros.",
+     "tier": 2
+    },
+    {
+     "name": "3D Land",
+     "tier": 2
+    },
+    {
+     "name": "Golden Plains",
+     "tier": 2
+    },
+    {
+     "name": "Paper Mario",
+     "tier": 2
+    },
+    {
+     "name": "Super Mario Maker",
+     "tier": 2
+    },
+    {
+     "name": "New Donk City Hall",
+     "tier": 2
+    },
+    {
+     "name": "Super Happy Tree",
+     "tier": 2
+    },
+    {
+     "name": "Yoshi's Island",
+     "tier": 2
+    },
+    {
+     "name": "Yoshi's Island (Melee)",
+     "tier": 2
+    },
+    {
+     "name": "Halberd",
+     "tier": 2
+    },
+    {
+     "name": "Castle Siege",
+     "tier": 2
+    },
+    {
+     "name": "Coliseum",
+     "tier": 2
+    },
+    {
+     "name": "Arena Ferox",
+     "tier": 3
+    },
+    {
+     "name": "Flat Zone X",
+     "tier": 3
+    },
+    {
+     "name": "PictoChat 2",
+     "tier": 3
+    },
+    {
+     "name": "Distant Planet",
+     "tier": 3
+    },
+    {
+     "name": "Garden of Hope",
+     "tier": 3
+    },
+    {
+     "name": "Shadow Moses Island",
+     "tier": 3
+    },
+    {
+     "name": "Green Hill Zone",
+     "tier": 3
+    },
+    {
+     "name": "Windy Hill Zone",
+     "tier": 3
+    },
+    {
+     "name": "Wily Castle",
+     "tier": 3
+    },
+    {
+     "name": "Pac-Land",
+     "tier": 3
+    },
+    {
+     "name": "Suzaku Castle",
+     "tier": 3
+    },
+    {
+     "name": "Midgar",
+     "tier": 3
+    },
+    {
+     "name": "Umbra Clock Tower",
+     "tier": 3
+    },
+    {
+     "name": "Moray Towers",
+     "tier": 3
+    },
+    {
+     "name": "Dracula's Castle",
+     "tier": 3
+    },
+    {
+     "name": "Mementos",
+     "tier": 3
+    },
+    {
+     "name": "Yggdrasil's Altar",
+     "tier": 3
+    },
+    {
+     "name": "Spiral Mountain",
+     "tier": 3
+    },
+    {
+     "name": "King of Fighters Stadium",
+     "tier": 3
+    },
+    {
+     "name": "Garreg Mach Monastery",
+     "tier": 3
+    },
+    {
+     "name": "Spring Stadium",
+     "tier": 3
+    },
+    {
+     "name": "Minecraft World",
+     "tier": 3
+    },
+    {
+     "name": "Mishima Dojo",
+     "tier": 3
+    },
+    {
+     "name": "Venom",
+     "tier": 3
+    },
+    {
+     "name": "Big Blue",
+     "tier": 3
+    },
+    {
+     "name": "Mute City SNES",
+     "tier": 4,
+     "aliases": [
+      "Mute City"
+     ]
+    },
+    {
+     "name": "Port Town Aero Dive",
+     "tier": 4
+    },
+    {
+     "name": "Magicant",
+     "tier": 4
+    },
+    {
+     "name": "New Pork City",
+     "tier": 4
+    },
+    {
+     "name": "Spear Pillar",
+     "tier": 4
+    },
+    {
+     "name": "Unova Pokémon League",
+     "tier": 4,
+     "aliases": [
+      "Unova Pokemon League"
+     ]
+    },
+    {
+     "name": "Prism Tower",
+     "tier": 4
+    },
+    {
+     "name": "Mushroom Kingdom II",
+     "tier": 4
+    },
+    {
+     "name": "Mushroom Kingdom U",
+     "tier": 4
+    },
+    {
+     "name": "Figure-8 Circuit",
+     "tier": 4
+    },
+    {
+     "name": "WarioWare, Inc.",
+     "tier": 4,
+     "aliases": [
+      "WarioWare Inc"
+     ]
+    },
+    {
+     "name": "Gamer",
+     "tier": 4
+    },
+    {
+     "name": "Skyworld",
+     "tier": 4
+    },
+    {
+     "name": "Reset Bomb Forest",
+     "tier": 4
+    },
+    {
+     "name": "Palutena's Temple",
+     "tier": 4
+    },
+    {
+     "name": "Bridge of Eldin",
+     "tier": 4
+    },
+    {
+     "name": "Pirate Ship",
+     "tier": 4
+    },
+    {
+     "name": "Gerudo Valley",
+     "tier": 4
+    },
+    {
+     "name": "Spirit Train",
+     "tier": 4
+    },
+    {
+     "name": "Skyloft",
+     "tier": 4
+    },
+    {
+     "name": "Frigate Orpheon",
+     "tier": 4
+    },
+    {
+     "name": "Norfair",
+     "tier": 4
+    },
+    {
+     "name": "75 m",
+     "tier": 4
+    },
+    {
+     "name": "Planet Zebes",
+     "tier": 4
+    },
+    {
+     "name": "Gaur Plain",
+     "tier": 4
+    },
+    {
+     "name": "Find Mii",
+     "tier": 5
+    },
+    {
+     "name": "Tomodachi Life",
+     "tier": 5
+    },
+    {
+     "name": "Wii Fit Studio",
+     "tier": 5
+    },
+    {
+     "name": "Boxing Ring",
+     "tier": 5
+    },
+    {
+     "name": "Duck Hunt",
+     "tier": 5
+    },
+    {
+     "name": "Wuhu Island",
+     "tier": 5
+    },
+    {
+     "name": "Pilotwings",
+     "tier": 5
+    },
+    {
+     "name": "Living Room",
+     "tier": 5
+    },
+    {
+     "name": "Balloon Fight",
+     "tier": 5
+    },
+    {
+     "name": "Hanenbow",
+     "tier": 5
+    },
+    {
+     "name": "Summit",
+     "tier": 5
+    },
+    {
+     "name": "Tortimer Island",
+     "tier": 5
+    },
+    {
+     "name": "Orbital Gate Assault",
+     "tier": 5
+    },
+    {
+     "name": "The Great Cave Offensive",
+     "tier": 5,
+     "aliases": [
+      "Great Cave Offensive"
+     ]
+    },
+    {
+     "name": "Unova",
+     "tier": 5
+    }
+   ],
+   "cat": "stages"
+  },
+  {
+   "id": "ssb-legal-stage",
+   "text": "Name a stage commonly legal in competitive Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Battlefield",
+     "tier": 0,
+     "aliases": [
+      "BF"
+     ]
+    },
+    {
+     "name": "Final Destination",
+     "tier": 0,
+     "aliases": [
+      "FD"
+     ]
+    },
+    {
+     "name": "Pokémon Stadium 2",
+     "tier": 1,
+     "aliases": [
+      "Pokemon Stadium 2",
+      "PS2"
+     ]
+    },
+    {
+     "name": "Smashville",
+     "tier": 2
+    },
+    {
+     "name": "Town and City",
+     "tier": 2,
+     "aliases": [
+      "T&C"
+     ]
+    },
+    {
+     "name": "Small Battlefield",
+     "tier": 2,
+     "aliases": [
+      "Small BF"
+     ]
+    },
+    {
+     "name": "Kalos Pokémon League",
+     "tier": 2,
+     "aliases": [
+      "Kalos"
+     ]
+    },
+    {
+     "name": "Lylat Cruise",
+     "tier": 2,
+     "aliases": [
+      "Lylat"
+     ]
+    },
+    {
+     "name": "Yoshi's Story",
+     "tier": 2
+    },
+    {
+     "name": "Hollow Bastion",
+     "tier": 3
+    },
+    {
+     "name": "Northern Cave",
+     "tier": 3
+    },
+    {
+     "name": "Yoshi's Island (Brawl)",
+     "tier": 3,
+     "aliases": [
+      "Yoshi's Island"
+     ]
+    },
+    {
+     "name": "Unova Pokémon League",
+     "tier": 4,
+     "aliases": [
+      "Unova"
+     ]
+    }
+   ],
+   "cat": "stages"
+  },
+  {
+   "id": "ssb-item",
+   "text": "Name an item in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Smash Ball",
+     "tier": 0
+    },
+    {
+     "name": "Home-Run Bat",
+     "tier": 0,
+     "aliases": [
+      "Home Run Bat",
+      "bat"
+     ]
+    },
+    {
+     "name": "Beam Sword",
+     "tier": 0
+    },
+    {
+     "name": "Hammer",
+     "tier": 0
+    },
+    {
+     "name": "Bob-omb",
+     "tier": 0,
+     "aliases": [
+      "Bobomb",
+      "Bob omb"
+     ]
+    },
+    {
+     "name": "Poké Ball",
+     "tier": 0,
+     "aliases": [
+      "Poke Ball",
+      "Pokeball"
+     ]
+    },
+    {
+     "name": "Assist Trophy",
+     "tier": 0
+    },
+    {
+     "name": "Fire Flower",
+     "tier": 0
+    },
+    {
+     "name": "Super Mushroom",
+     "tier": 1,
+     "aliases": [
+      "Mushroom"
+     ]
+    },
+    {
+     "name": "Poison Mushroom",
+     "tier": 1
+    },
+    {
+     "name": "Super Star",
+     "tier": 1,
+     "aliases": [
+      "Starman",
+      "Star"
+     ]
+    },
+    {
+     "name": "Heart Container",
+     "tier": 1,
+     "aliases": [
+      "Heart"
+     ]
+    },
+    {
+     "name": "Maxim Tomato",
+     "tier": 1,
+     "aliases": [
+      "Tomato"
+     ]
+    },
+    {
+     "name": "Golden Hammer",
+     "tier": 1
+    },
+    {
+     "name": "Banana Peel",
+     "tier": 1,
+     "aliases": [
+      "Banana"
+     ]
+    },
+    {
+     "name": "Green Shell",
+     "tier": 1
+    },
+    {
+     "name": "Red Shell",
+     "tier": 1
+    },
+    {
+     "name": "Ray Gun",
+     "tier": 1
+    },
+    {
+     "name": "Super Scope",
+     "tier": 2
+    },
+    {
+     "name": "Fan",
+     "tier": 2
+    },
+    {
+     "name": "Lip's Stick",
+     "tier": 2
+    },
+    {
+     "name": "Star Rod",
+     "tier": 2
+    },
+    {
+     "name": "Motion-Sensor Bomb",
+     "tier": 2,
+     "aliases": [
+      "Motion Sensor Bomb",
+      "Proximity mine"
+     ]
+    },
+    {
+     "name": "Smoke Ball",
+     "tier": 2
+    },
+    {
+     "name": "Freezie",
+     "tier": 2
+    },
+    {
+     "name": "Bumper",
+     "tier": 2
+    },
+    {
+     "name": "Unira",
+     "tier": 2
+    },
+    {
+     "name": "Gooey Bomb",
+     "tier": 2
+    },
+    {
+     "name": "Deku Nut",
+     "tier": 2
+    },
+    {
+     "name": "Party Ball",
+     "tier": 2
+    },
+    {
+     "name": "Crate",
+     "tier": 2
+    },
+    {
+     "name": "Barrel",
+     "tier": 2
+    },
+    {
+     "name": "Capsule",
+     "tier": 2
+    },
+    {
+     "name": "Blast Box",
+     "tier": 3
+    },
+    {
+     "name": "Cracker Launcher",
+     "tier": 3
+    },
+    {
+     "name": "Killing Edge",
+     "tier": 3
+    },
+    {
+     "name": "Ore Club",
+     "tier": 3
+    },
+    {
+     "name": "Drill",
+     "tier": 3
+    },
+    {
+     "name": "Steel Diver",
+     "tier": 3
+    },
+    {
+     "name": "Bullet Bill",
+     "tier": 3
+    },
+    {
+     "name": "Boomerang",
+     "tier": 3
+    },
+    {
+     "name": "Hothead",
+     "tier": 3
+    },
+    {
+     "name": "Fire Bar",
+     "tier": 3
+    },
+    {
+     "name": "Beetle",
+     "tier": 3
+    },
+    {
+     "name": "Back Shield",
+     "tier": 3
+    },
+    {
+     "name": "Super Leaf",
+     "tier": 3
+    },
+    {
+     "name": "Super Launch Star",
+     "tier": 3
+    },
+    {
+     "name": "Bomber",
+     "tier": 3
+    },
+    {
+     "name": "Killer Eye",
+     "tier": 3
+    },
+    {
+     "name": "Rocket Belt",
+     "tier": 3
+    },
+    {
+     "name": "Spring",
+     "tier": 4
+    },
+    {
+     "name": "Daybreak",
+     "tier": 4
+    },
+    {
+     "name": "Sandbag",
+     "tier": 4
+    },
+    {
+     "name": "Death's Scythe",
+     "tier": 4
+    },
+    {
+     "name": "Banana Gun",
+     "tier": 4
+    },
+    {
+     "name": "Black Hole",
+     "tier": 4
+    },
+    {
+     "name": "Boss Galaga",
+     "tier": 4
+    },
+    {
+     "name": "Rage Blaster",
+     "tier": 4
+    },
+    {
+     "name": "Staff",
+     "tier": 4
+    },
+    {
+     "name": "Healing Field",
+     "tier": 4
+    },
+    {
+     "name": "Fake Smash Ball",
+     "tier": 4
+    },
+    {
+     "name": "Metal Box",
+     "tier": 4
+    },
+    {
+     "name": "Lightning",
+     "tier": 4
+    },
+    {
+     "name": "Timer",
+     "tier": 4
+    },
+    {
+     "name": "Warp Star",
+     "tier": 4
+    },
+    {
+     "name": "Dragoon",
+     "tier": 4
+    },
+    {
+     "name": "Soccer Ball",
+     "tier": 4
+    },
+    {
+     "name": "Gust Bellows",
+     "tier": 4
+    },
+    {
+     "name": "Hocotate Bomb",
+     "tier": 5
+    },
+    {
+     "name": "Ramblin' Evil Mushroom",
+     "tier": 5
+    },
+    {
+     "name": "Screw Attack",
+     "tier": 5
+    },
+    {
+     "name": "Franklin Badge",
+     "tier": 5
+    },
+    {
+     "name": "Bunny Hood",
+     "tier": 5
+    },
+    {
+     "name": "Food",
+     "tier": 5
+    },
+    {
+     "name": "Mr. Saturn",
+     "tier": 5
+    },
+    {
+     "name": "Healing Sprout",
+     "tier": 5
+    },
+    {
+     "name": "Bombchu",
+     "tier": 5
+    },
+    {
+     "name": "Pitfall",
+     "tier": 5
+    }
+   ],
+   "cat": "items"
+  },
+  {
+   "id": "ssb-mode",
+   "text": "Name a game mode or menu option in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Smash",
+     "tier": 0,
+     "aliases": [
+      "Smash mode",
+      "Versus",
+      "Vs"
+     ]
+    },
+    {
+     "name": "World of Light",
+     "tier": 0,
+     "aliases": [
+      "Adventure"
+     ]
+    },
+    {
+     "name": "Spirits",
+     "tier": 0,
+     "aliases": [
+      "Spirits mode"
+     ]
+    },
+    {
+     "name": "Classic Mode",
+     "tier": 0,
+     "aliases": [
+      "Classic"
+     ]
+    },
+    {
+     "name": "Online",
+     "tier": 0,
+     "aliases": [
+      "Quickplay"
+     ]
+    },
+    {
+     "name": "Training",
+     "tier": 1,
+     "aliases": [
+      "Training mode"
+     ]
+    },
+    {
+     "name": "Elite Smash",
+     "tier": 1,
+     "aliases": [
+      "GSP"
+     ]
+    },
+    {
+     "name": "Battle Arenas",
+     "tier": 1,
+     "aliases": [
+      "Arenas"
+     ]
+    },
+    {
+     "name": "Squad Strike",
+     "tier": 1
+    },
+    {
+     "name": "Tourney",
+     "tier": 1,
+     "aliases": [
+      "Tournament"
+     ]
+    },
+    {
+     "name": "Spirit Board",
+     "tier": 2
+    },
+    {
+     "name": "Home-Run Contest",
+     "tier": 2,
+     "aliases": [
+      "Home Run Contest"
+     ]
+    },
+    {
+     "name": "Special Smash",
+     "tier": 2
+    },
+    {
+     "name": "Custom Smash",
+     "tier": 2
+    },
+    {
+     "name": "Super Sudden Death",
+     "tier": 2
+    },
+    {
+     "name": "Smashdown",
+     "tier": 2
+    },
+    {
+     "name": "Mob Smash",
+     "tier": 2
+    },
+    {
+     "name": "Century Smash",
+     "tier": 2
+    },
+    {
+     "name": "All-Star Smash",
+     "tier": 2,
+     "aliases": [
+      "All Star Smash"
+     ]
+    },
+    {
+     "name": "Cruel Smash",
+     "tier": 3
+    },
+    {
+     "name": "Stamina",
+     "tier": 3
+    },
+    {
+     "name": "Stage Builder",
+     "tier": 3,
+     "aliases": [
+      "Stage Creation"
+     ]
+    },
+    {
+     "name": "Mii Fighter",
+     "tier": 3
+    },
+    {
+     "name": "Vault",
+     "tier": 3
+    },
+    {
+     "name": "Replays",
+     "tier": 3
+    },
+    {
+     "name": "Challenges",
+     "tier": 3
+    },
+    {
+     "name": "Shop",
+     "tier": 3
+    },
+    {
+     "name": "Dojo",
+     "tier": 3
+    },
+    {
+     "name": "Spectate",
+     "tier": 4
+    },
+    {
+     "name": "Background Smash",
+     "tier": 4
+    },
+    {
+     "name": "Sounds",
+     "tier": 4,
+     "aliases": [
+      "Sound Test"
+     ]
+    },
+    {
+     "name": "Movies",
+     "tier": 4
+    },
+    {
+     "name": "Records",
+     "tier": 4
+    },
+    {
+     "name": "Tips",
+     "tier": 4
+    },
+    {
+     "name": "amiibo",
+     "tier": 4
+    },
+    {
+     "name": "Stamina Battle",
+     "tier": 4
+    },
+    {
+     "name": "Time Battle",
+     "tier": 4,
+     "aliases": [
+      "Timed"
+     ]
+    },
+    {
+     "name": "Stock Battle",
+     "tier": 5,
+     "aliases": [
+      "Stock"
+     ]
+    },
+    {
+     "name": "Team Battle",
+     "tier": 5,
+     "aliases": [
+      "Teams"
+     ]
+    },
+    {
+     "name": "8-Player Smash",
+     "tier": 5,
+     "aliases": [
+      "8 player smash"
+     ]
+    },
+    {
+     "name": "Spirit Battle",
+     "tier": 5
+    },
+    {
+     "name": "Online Tourney",
+     "tier": 5
+    },
+    {
+     "name": "Smash World",
+     "tier": 5,
+     "aliases": [
+      "Smash World service"
+     ]
+    }
+   ],
+   "cat": "modes"
+  },
+  {
+   "id": "ssb-boss",
+   "text": "Name a boss you fight in Smash Ultimate's Classic Mode or World of Light.",
+   "answers": [
+    {
+     "name": "Master Hand",
+     "tier": 0
+    },
+    {
+     "name": "Crazy Hand",
+     "tier": 1
+    },
+    {
+     "name": "Galeem",
+     "tier": 1
+    },
+    {
+     "name": "Dharkon",
+     "tier": 2
+    },
+    {
+     "name": "Giga Bowser",
+     "tier": 2
+    },
+    {
+     "name": "Ganon",
+     "tier": 2
+    },
+    {
+     "name": "Rathalos",
+     "tier": 2
+    },
+    {
+     "name": "Dracula",
+     "tier": 3
+    },
+    {
+     "name": "Marx",
+     "tier": 3
+    },
+    {
+     "name": "Galleom",
+     "tier": 4
+    }
+   ],
+   "cat": "spirits"
+  },
+  {
+   "id": "ssb-spirit-class",
+   "text": "Name a Spirit class or Spirit type in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Legend",
+     "tier": 0
+    },
+    {
+     "name": "Ace",
+     "tier": 0
+    },
+    {
+     "name": "Advanced",
+     "tier": 1
+    },
+    {
+     "name": "Novice",
+     "tier": 2
+    },
+    {
+     "name": "Attack",
+     "tier": 2
+    },
+    {
+     "name": "Shield",
+     "tier": 2
+    },
+    {
+     "name": "Grab",
+     "tier": 2
+    },
+    {
+     "name": "Neutral",
+     "tier": 2
+    },
+    {
+     "name": "Primary",
+     "tier": 3
+    },
+    {
+     "name": "Support",
+     "tier": 3
+    },
+    {
+     "name": "Master Spirit",
+     "tier": 3,
+     "aliases": [
+      "Master"
+     ]
+    },
+    {
+     "name": "Fighter Spirit",
+     "tier": 4,
+     "aliases": [
+      "Fighter"
+     ]
+    }
+   ],
+   "cat": "spirits"
+  },
+  {
+   "id": "ssb-franchise",
+   "text": "Name a game series with at least one fighter in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Super Mario",
+     "tier": 0,
+     "aliases": [
+      "Mario"
+     ]
+    },
+    {
+     "name": "Pokémon",
+     "tier": 0,
+     "aliases": [
+      "Pokemon"
+     ]
+    },
+    {
+     "name": "The Legend of Zelda",
+     "tier": 0,
+     "aliases": [
+      "Zelda",
+      "Legend of Zelda"
+     ]
+    },
+    {
+     "name": "Kirby",
+     "tier": 0
+    },
+    {
+     "name": "Donkey Kong",
+     "tier": 0,
+     "aliases": [
+      "DK"
+     ]
+    },
+    {
+     "name": "Metroid",
+     "tier": 1
+    },
+    {
+     "name": "Star Fox",
+     "tier": 1,
+     "aliases": [
+      "Starfox"
+     ]
+    },
+    {
+     "name": "Fire Emblem",
+     "tier": 1
+    },
+    {
+     "name": "Sonic the Hedgehog",
+     "tier": 1,
+     "aliases": [
+      "Sonic"
+     ]
+    },
+    {
+     "name": "Yoshi",
+     "tier": 1
+    },
+    {
+     "name": "EarthBound",
+     "tier": 2,
+     "aliases": [
+      "Mother"
+     ]
+    },
+    {
+     "name": "F-Zero",
+     "tier": 2,
+     "aliases": [
+      "F Zero"
+     ]
+    },
+    {
+     "name": "Final Fantasy",
+     "tier": 2
+    },
+    {
+     "name": "Kingdom Hearts",
+     "tier": 2
+    },
+    {
+     "name": "Minecraft",
+     "tier": 2
+    },
+    {
+     "name": "Street Fighter",
+     "tier": 2
+    },
+    {
+     "name": "Mega Man",
+     "tier": 2,
+     "aliases": [
+      "Megaman"
+     ]
+    },
+    {
+     "name": "Pac-Man",
+     "tier": 2,
+     "aliases": [
+      "Pacman"
+     ]
+    },
+    {
+     "name": "Metal Gear",
+     "tier": 3,
+     "aliases": [
+      "Metal Gear Solid"
+     ]
+    },
+    {
+     "name": "Animal Crossing",
+     "tier": 3
+    },
+    {
+     "name": "Splatoon",
+     "tier": 3
+    },
+    {
+     "name": "Persona",
+     "tier": 3
+    },
+    {
+     "name": "Tekken",
+     "tier": 3
+    },
+    {
+     "name": "Castlevania",
+     "tier": 3
+    },
+    {
+     "name": "Bayonetta",
+     "tier": 3
+    },
+    {
+     "name": "Kid Icarus",
+     "tier": 3
+    },
+    {
+     "name": "Xenoblade Chronicles",
+     "tier": 3,
+     "aliases": [
+      "Xenoblade"
+     ]
+    },
+    {
+     "name": "Pikmin",
+     "tier": 4
+    },
+    {
+     "name": "Punch-Out!!",
+     "tier": 4,
+     "aliases": [
+      "Punch-Out",
+      "Punch Out"
+     ]
+    },
+    {
+     "name": "Dragon Quest",
+     "tier": 4
+    },
+    {
+     "name": "Banjo-Kazooie",
+     "tier": 4,
+     "aliases": [
+      "Banjo"
+     ]
+    },
+    {
+     "name": "Fatal Fury",
+     "tier": 4,
+     "aliases": [
+      "King of Fighters",
+      "SNK"
+     ]
+    },
+    {
+     "name": "Ice Climber",
+     "tier": 4
+    },
+    {
+     "name": "Wario",
+     "tier": 4,
+     "aliases": [
+      "WarioWare"
+     ]
+    },
+    {
+     "name": "Game & Watch",
+     "tier": 4,
+     "aliases": [
+      "Game and Watch"
+     ]
+    },
+    {
+     "name": "R.O.B.",
+     "tier": 4,
+     "aliases": [
+      "ROB",
+      "Robotic Operating Buddy"
+     ]
+    },
+    {
+     "name": "Wii Fit",
+     "tier": 5
+    },
+    {
+     "name": "Duck Hunt",
+     "tier": 5
+    },
+    {
+     "name": "ARMS",
+     "tier": 5
+    },
+    {
+     "name": "Mii",
+     "tier": 5
+    },
+    {
+     "name": "Super Smash Bros.",
+     "tier": 5,
+     "aliases": [
+      "Smash Bros"
+     ]
+    }
+   ],
+   "cat": "fighters"
+  },
+  {
+   "id": "ssb-player",
+   "text": "Name a top competitive Smash Ultimate player (by tag).",
+   "answers": [
+    {
+     "name": "MkLeo",
+     "tier": 0,
+     "aliases": [
+      "Leo"
+     ]
+    },
+    {
+     "name": "Tweek",
+     "tier": 0
+    },
+    {
+     "name": "Sparg0",
+     "tier": 0,
+     "aliases": [
+      "Sparg0"
+     ]
+    },
+    {
+     "name": "Glutonny",
+     "tier": 0
+    },
+    {
+     "name": "Light",
+     "tier": 0
+    },
+    {
+     "name": "acola",
+     "tier": 0
+    },
+    {
+     "name": "Dabuz",
+     "tier": 0
+    },
+    {
+     "name": "Riddles",
+     "tier": 1
+    },
+    {
+     "name": "Marss",
+     "tier": 1
+    },
+    {
+     "name": "Samsora",
+     "tier": 1
+    },
+    {
+     "name": "Nairo",
+     "tier": 1
+    },
+    {
+     "name": "ESAM",
+     "tier": 1
+    },
+    {
+     "name": "Zackray",
+     "tier": 1
+    },
+    {
+     "name": "Shuton",
+     "tier": 1
+    },
+    {
+     "name": "Kameme",
+     "tier": 1
+    },
+    {
+     "name": "Tea",
+     "tier": 2
+    },
+    {
+     "name": "MuteAce",
+     "tier": 2
+    },
+    {
+     "name": "Maister",
+     "tier": 2
+    },
+    {
+     "name": "ZeRo",
+     "tier": 2
+    },
+    {
+     "name": "Larry Lurr",
+     "tier": 2,
+     "aliases": [
+      "LarryLurr"
+     ]
+    },
+    {
+     "name": "Cosmos",
+     "tier": 2
+    },
+    {
+     "name": "Hikaru",
+     "tier": 2
+    },
+    {
+     "name": "Kola",
+     "tier": 2
+    },
+    {
+     "name": "Lui$",
+     "tier": 2,
+     "aliases": [
+      "Luis"
+     ]
+    },
+    {
+     "name": "Miya",
+     "tier": 2
+    },
+    {
+     "name": "Yoshidora",
+     "tier": 2
+    },
+    {
+     "name": "Mr. R",
+     "tier": 2,
+     "aliases": [
+      "Mr R"
+     ]
+    },
+    {
+     "name": "Lea",
+     "tier": 2
+    },
+    {
+     "name": "Jakal",
+     "tier": 3
+    },
+    {
+     "name": "Kurama",
+     "tier": 3
+    },
+    {
+     "name": "Shirayuki",
+     "tier": 3
+    },
+    {
+     "name": "Abadango",
+     "tier": 3
+    },
+    {
+     "name": "Raito",
+     "tier": 3
+    },
+    {
+     "name": "Kome",
+     "tier": 3
+    },
+    {
+     "name": "Salem",
+     "tier": 3
+    },
+    {
+     "name": "Mew2King",
+     "tier": 3,
+     "aliases": [
+      "M2K"
+     ]
+    },
+    {
+     "name": "Quidd",
+     "tier": 3
+    },
+    {
+     "name": "Fatality",
+     "tier": 3
+    },
+    {
+     "name": "Ned",
+     "tier": 3
+    },
+    {
+     "name": "Wrath",
+     "tier": 3
+    },
+    {
+     "name": "BassMage",
+     "tier": 3
+    },
+    {
+     "name": "Big D",
+     "tier": 3
+    },
+    {
+     "name": "Protobanham",
+     "tier": 4
+    },
+    {
+     "name": "Peabnut",
+     "tier": 4
+    },
+    {
+     "name": "Sonix",
+     "tier": 4
+    },
+    {
+     "name": "Myran",
+     "tier": 4
+    },
+    {
+     "name": "Ouch!?",
+     "tier": 4,
+     "aliases": [
+      "Ouch"
+     ]
+    },
+    {
+     "name": "Elegant",
+     "tier": 4
+    },
+    {
+     "name": "Mkbigboss",
+     "tier": 4
+    },
+    {
+     "name": "Raffi-X",
+     "tier": 4
+    },
+    {
+     "name": "Zomba",
+     "tier": 4
+    },
+    {
+     "name": "Lima",
+     "tier": 4
+    },
+    {
+     "name": "Tarik",
+     "tier": 4
+    },
+    {
+     "name": "Gackt",
+     "tier": 4
+    },
+    {
+     "name": "KEN",
+     "tier": 4,
+     "aliases": [
+      "Ken (player)"
+     ]
+    },
+    {
+     "name": "Nietono",
+     "tier": 4
+    },
+    {
+     "name": "Paseriman",
+     "tier": 5
+    },
+    {
+     "name": "Shogun",
+     "tier": 5
+    },
+    {
+     "name": "Goblin",
+     "tier": 5
+    },
+    {
+     "name": "Chag",
+     "tier": 5
+    },
+    {
+     "name": "Dark Wizzy",
+     "tier": 5
+    },
+    {
+     "name": "Kiyarash",
+     "tier": 5
+    },
+    {
+     "name": "Tilde",
+     "tier": 5
+    },
+    {
+     "name": "Mr.E",
+     "tier": 5
+    },
+    {
+     "name": "8BitMan",
+     "tier": 5
+    }
+   ],
+   "cat": "players"
+  },
+  {
+   "id": "ssb-tournament",
+   "text": "Name a Smash Ultimate tournament or tournament series.",
+   "answers": [
+    {
+     "name": "Evo",
+     "tier": 0,
+     "aliases": [
+      "EVO"
+     ]
+    },
+    {
+     "name": "Genesis",
+     "tier": 0
+    },
+    {
+     "name": "Smash Ultimate Summit",
+     "tier": 0,
+     "aliases": [
+      "Summit"
+     ]
+    },
+    {
+     "name": "The Big House",
+     "tier": 0,
+     "aliases": [
+      "Big House"
+     ]
+    },
+    {
+     "name": "Super Smash Con",
+     "tier": 1,
+     "aliases": [
+      "Smash Con"
+     ]
+    },
+    {
+     "name": "CEO",
+     "tier": 1
+    },
+    {
+     "name": "Pound",
+     "tier": 1
+    },
+    {
+     "name": "Frosty Faustings",
+     "tier": 1
+    },
+    {
+     "name": "Glitch",
+     "tier": 1
+    },
+    {
+     "name": "Kagaribi",
+     "tier": 2
+    },
+    {
+     "name": "Umebura",
+     "tier": 2
+    },
+    {
+     "name": "Maesuma",
+     "tier": 2
+    },
+    {
+     "name": "Mainstage",
+     "tier": 2
+    },
+    {
+     "name": "Battle of BC",
+     "tier": 2,
+     "aliases": [
+      "BoBC"
+     ]
+    },
+    {
+     "name": "Collision",
+     "tier": 2
+    },
+    {
+     "name": "Get On My Level",
+     "tier": 2,
+     "aliases": [
+      "GOML"
+     ]
+    },
+    {
+     "name": "Smash Factor",
+     "tier": 2
+    },
+    {
+     "name": "Port Priority",
+     "tier": 3
+    },
+    {
+     "name": "Let's Make Big Moves",
+     "tier": 3,
+     "aliases": [
+      "LMBM"
+     ]
+    },
+    {
+     "name": "Riptide",
+     "tier": 3
+    },
+    {
+     "name": "2GG",
+     "tier": 3
+    },
+    {
+     "name": "Smash World Tour",
+     "tier": 3,
+     "aliases": [
+      "SWT"
+     ]
+    },
+    {
+     "name": "Panda Cup",
+     "tier": 3
+    },
+    {
+     "name": "Ludwig Smash Invitational",
+     "tier": 3
+    },
+    {
+     "name": "DreamHack",
+     "tier": 3
+    },
+    {
+     "name": "MomoCon",
+     "tier": 4
+    },
+    {
+     "name": "Low Tide City",
+     "tier": 4
+    },
+    {
+     "name": "Thunder Smash",
+     "tier": 4
+    },
+    {
+     "name": "Supernova",
+     "tier": 4
+    },
+    {
+     "name": "Double Down",
+     "tier": 4
+    },
+    {
+     "name": "Sumabato",
+     "tier": 4
+    },
+    {
+     "name": "Delfino Maine",
+     "tier": 4
+    },
+    {
+     "name": "Lost Tech City",
+     "tier": 4
+    },
+    {
+     "name": "Major Upset",
+     "tier": 4
+    },
+    {
+     "name": "Tipped Off",
+     "tier": 5
+    },
+    {
+     "name": "Ultimate Fighting Arena",
+     "tier": 5,
+     "aliases": [
+      "UFA"
+     ]
+    },
+    {
+     "name": "Albion",
+     "tier": 5
+    },
+    {
+     "name": "Syndicate",
+     "tier": 5
+    },
+    {
+     "name": "Sumabato SP",
+     "tier": 5
+    }
+   ],
+   "cat": "tournaments"
+  }
+ ]
+}

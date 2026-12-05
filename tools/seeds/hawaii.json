@@ -1,0 +1,5337 @@
+{
+ "game": "hawaii",
+ "note": "Local Hawaii: everyday life today. No history, nothing ancient Hawaiian. Answers listed most-guessed first (model-estimated).",
+ "proxyWeight": 0.4,
+ "prompts": [
+  {
+   "id": "haw-island",
+   "cat": "places",
+   "text": "Name an island in the state of Hawaii.",
+   "answers": [
+    [
+     "Oahu",
+     "O'ahu"
+    ],
+    "Maui",
+    [
+     "Hawaii Island",
+     "Big Island",
+     "Hawaii",
+     "Hawai'i"
+    ],
+    [
+     "Kauai",
+     "Kaua'i"
+    ],
+    [
+     "Molokai",
+     "Moloka'i"
+    ],
+    [
+     "Lanai",
+     "Lana'i"
+    ],
+    [
+     "Niihau",
+     "Ni'ihau"
+    ],
+    [
+     "Kahoolawe",
+     "Kaho'olawe"
+    ],
+    [
+     "Molokini"
+    ],
+    [
+     "Ford Island"
+    ],
+    [
+     "Mokolii",
+     "Mokoli'i",
+     "Chinaman's Hat"
+    ],
+    [
+     "Lehua",
+     "Lehua Island"
+    ],
+    [
+     "Manana Island",
+     "Rabbit Island",
+     "Mānana"
+    ],
+    [
+     "Coconut Island",
+     "Moku o Loe",
+     "Moku o Lo'e"
+    ],
+    [
+     "Mokulua Islands",
+     "Mokuluas",
+     "Moku Nui",
+     "Moku Iki"
+    ],
+    [
+     "Laysan",
+     "Laysan Island"
+    ],
+    [
+     "Nihoa"
+    ],
+    [
+     "Necker Island",
+     "Mokumanamana"
+    ],
+    [
+     "French Frigate Shoals",
+     "Lalo"
+    ],
+    [
+     "Kure Atoll",
+     "Kure"
+    ],
+    [
+     "Lisianski Island",
+     "Lisianski"
+    ],
+    [
+     "Pearl and Hermes Atoll"
+    ],
+    [
+     "Kaula"
+    ],
+    [
+     "Sand Island"
+    ],
+    [
+     "Flat Island",
+     "Popoia"
+    ],
+    [
+     "Mokuauia",
+     "Goat Island"
+    ],
+    [
+     "Kapapa Island"
+    ],
+    [
+     "Gardner Pinnacles"
+    ]
+   ]
+  },
+  {
+   "id": "haw-oahu-beach",
+   "cat": "places",
+   "text": "Name a beach on Oahu.",
+   "answers": [
+    [
+     "Waikiki Beach",
+     "Waikiki"
+    ],
+    [
+     "Hanauma Bay"
+    ],
+    [
+     "Sandy Beach",
+     "Sandys",
+     "Sandy's"
+    ],
+    [
+     "Ala Moana Beach Park",
+     "Ala Moana Beach",
+     "Ala Moana"
+    ],
+    [
+     "Kailua Beach"
+    ],
+    [
+     "Lanikai Beach",
+     "Lanikai"
+    ],
+    [
+     "Sunset Beach"
+    ],
+    [
+     "Waimea Bay"
+    ],
+    [
+     "Makapuu Beach",
+     "Makapuu",
+     "Makapu'u"
+    ],
+    [
+     "Waimanalo Beach",
+     "Waimanalo"
+    ],
+    [
+     "Bellows Beach",
+     "Bellows"
+    ],
+    [
+     "Ehukai Beach",
+     "Pipeline",
+     "Banzai Pipeline",
+     "Ehukai"
+    ],
+    [
+     "Haleiwa Beach Park",
+     "Haleiwa Beach"
+    ],
+    [
+     "Ko Olina Lagoons",
+     "Ko Olina"
+    ],
+    [
+     "Kualoa Regional Park",
+     "Kualoa Beach",
+     "Kualoa"
+    ],
+    [
+     "Yokohama Bay",
+     "Keawaula"
+    ],
+    [
+     "Makaha Beach",
+     "Makaha"
+    ],
+    [
+     "Kahala Beach"
+    ],
+    [
+     "Kaimana Beach",
+     "Sans Souci Beach",
+     "Sans Souci"
+    ],
+    [
+     "Magic Island"
+    ],
+    [
+     "Diamond Head Beach"
+    ],
+    [
+     "Laniakea Beach",
+     "Turtle Beach",
+     "Laniakea"
+    ],
+    [
+     "Shark's Cove",
+     "Sharks Cove"
+    ],
+    [
+     "Three Tables"
+    ],
+    [
+     "Pupukea Beach Park",
+     "Pupukea"
+    ],
+    [
+     "Kahana Bay"
+    ],
+    [
+     "Malaekahana Beach",
+     "Malaekahana"
+    ],
+    [
+     "Pounders Beach",
+     "Pounders"
+    ],
+    [
+     "Hukilau Beach"
+    ],
+    [
+     "Kawela Bay"
+    ],
+    [
+     "Turtle Bay"
+    ],
+    [
+     "Mokuleia Beach",
+     "Mokuleia"
+    ],
+    [
+     "Electric Beach",
+     "Kahe Point"
+    ],
+    [
+     "Nanakuli Beach Park",
+     "Nanakuli"
+    ],
+    [
+     "Maili Beach",
+     "Maili"
+    ],
+    [
+     "Pokai Bay"
+    ],
+    [
+     "Kaaawa Beach",
+     "Swanzy Beach"
+    ],
+    [
+     "Kokololio Beach"
+    ],
+    [
+     "Waialae Beach Park"
+    ],
+    [
+     "Kuhio Beach"
+    ],
+    [
+     "Queen's Beach",
+     "Queens"
+    ],
+    [
+     "Fort DeRussy Beach"
+    ],
+    [
+     "Gray's Beach"
+    ],
+    [
+     "Waikiki Wall",
+     "The Wall"
+    ],
+    [
+     "Ewa Beach"
+    ],
+    [
+     "White Plains Beach",
+     "White Plains"
+    ],
+    [
+     "Kalama Beach"
+    ],
+    [
+     "Waimanalo Bay"
+    ],
+    [
+     "Makua Beach",
+     "Makua"
+    ],
+    [
+     "Mokuleia Army Beach",
+     "Army Beach"
+    ],
+    [
+     "Chun's Reef",
+     "Chuns"
+    ],
+    [
+     "Ke Iki Beach"
+    ],
+    [
+     "Kaiona Beach"
+    ],
+    [
+     "Punaluu Beach"
+    ],
+    [
+     "Kalaeoio Beach"
+    ],
+    [
+     "Kahanamoku Beach"
+    ],
+    [
+     "Kaupo Beach"
+    ],
+    [
+     "Kaiaka Bay"
+    ]
+   ]
+  },
+  {
+   "id": "haw-oahu-town",
+   "cat": "places",
+   "text": "Name a town or neighborhood on Oahu.",
+   "answers": [
+    "Honolulu",
+    "Waikiki",
+    "Kailua",
+    [
+     "Kaneohe",
+     "Kāne'ohe"
+    ],
+    "Pearl City",
+    [
+     "Aiea",
+     "'Aiea"
+    ],
+    "Kapolei",
+    "Ewa Beach",
+    "Mililani",
+    "Waipahu",
+    [
+     "Haleiwa",
+     "Hale'iwa"
+    ],
+    "Hawaii Kai",
+    "Kaimuki",
+    "Manoa",
+    "Kalihi",
+    [
+     "Moiliili",
+     "Mo'ili'ili"
+    ],
+    "Makiki",
+    [
+     "Kakaako",
+     "Kaka'ako"
+    ],
+    "Kahala",
+    [
+     "Waianae",
+     "Wai'anae"
+    ],
+    "Nanakuli",
+    "Waimanalo",
+    [
+     "Laie",
+     "La'ie"
+    ],
+    "Kahuku",
+    "Wahiawa",
+    "Salt Lake",
+    "Moanalua",
+    "McCully",
+    "Palolo",
+    [
+     "Nuuanu",
+     "Nu'uanu"
+    ],
+    "Kapahulu",
+    [
+     "Aina Haina",
+     "'Aina Haina"
+    ],
+    "Niu Valley",
+    [
+     "Kuliouou",
+     "Kuli'ou'ou"
+    ],
+    "Waialae",
+    "St. Louis Heights",
+    "Pauoa",
+    "Liliha",
+    "Iwilei",
+    "Chinatown",
+    "Downtown",
+    "Ala Moana",
+    "Makakilo",
+    "Waikele",
+    "Royal Kunia",
+    "Ko Olina",
+    "Maili",
+    "Makaha",
+    "Waialua",
+    "Mokuleia",
+    "Sunset Beach",
+    [
+     "Kaaawa",
+     "Ka'a'awa"
+    ],
+    [
+     "Kahaluu",
+     "Kahalu'u"
+    ],
+    [
+     "Hauula",
+     "Hau'ula"
+    ],
+    [
+     "Punaluu",
+     "Punalu'u"
+    ],
+    "Ahuimanu",
+    "Enchanted Lake",
+    "Lanikai",
+    "Maunawili",
+    "Halawa",
+    "Foster Village",
+    "Red Hill",
+    "Pearlridge",
+    "Waimalu",
+    "Kalaeloa",
+    "Ewa Gentry",
+    [
+     "Hoopili",
+     "Ho'opili"
+    ],
+    "Kunia",
+    "Whitmore Village",
+    "Schofield Barracks",
+    "Mililani Mauka",
+    "Waipio",
+    "Kalama Valley",
+    "Portlock",
+    "Diamond Head",
+    "Kalihi Valley",
+    "Kamehameha Heights",
+    "Alewa Heights",
+    "Dowsett Highlands",
+    "Pacific Heights",
+    "Tantalus",
+    "Papakolea",
+    "Punchbowl",
+    "Kewalo",
+    "Mapunapuna",
+    "Hickam",
+    "Pearl Harbor",
+    "Olomana",
+    "Keolu Hills",
+    "Haiku Village",
+    "Temple Valley",
+    "Waiahole",
+    "Waikane",
+    "Kualoa",
+    "Pupukea",
+    "Waimea"
+   ]
+  },
+  {
+   "id": "haw-local-food",
+   "cat": "food",
+   "text": "Name a local food you'd find in Hawaii.",
+   "answers": [
+    [
+     "Spam musubi",
+     "musubi"
+    ],
+    [
+     "Poke",
+     "poke bowl"
+    ],
+    [
+     "Loco moco"
+    ],
+    [
+     "Plate lunch"
+    ],
+    [
+     "Shave ice",
+     "shaved ice"
+    ],
+    [
+     "Malasada",
+     "malasadas"
+    ],
+    [
+     "Saimin"
+    ],
+    [
+     "Kalua pig",
+     "kalua pork"
+    ],
+    [
+     "Laulau",
+     "lau lau"
+    ],
+    [
+     "Poi"
+    ],
+    [
+     "Haupia"
+    ],
+    [
+     "Huli huli chicken"
+    ],
+    [
+     "Chicken katsu",
+     "katsu"
+    ],
+    [
+     "Garlic shrimp"
+    ],
+    [
+     "Mac salad",
+     "macaroni salad"
+    ],
+    [
+     "Lomi salmon",
+     "lomi lomi salmon"
+    ],
+    [
+     "Manapua"
+    ],
+    [
+     "Spam"
+    ],
+    [
+     "Li hing mui"
+    ],
+    [
+     "Crack seed"
+    ],
+    [
+     "Butter mochi"
+    ],
+    [
+     "Mochi"
+    ],
+    [
+     "Kalbi",
+     "galbi",
+     "kal bi"
+    ],
+    [
+     "Teriyaki beef"
+    ],
+    [
+     "Portuguese sausage"
+    ],
+    [
+     "Portuguese bean soup"
+    ],
+    [
+     "Oxtail soup"
+    ],
+    [
+     "Chili rice",
+     "chili and rice"
+    ],
+    [
+     "Pipikaula"
+    ],
+    [
+     "Squid luau",
+     "luau stew",
+     "squid lu'au"
+    ],
+    [
+     "Chicken long rice"
+    ],
+    [
+     "Pastele",
+     "pasteles"
+    ],
+    [
+     "Hurricane popcorn"
+    ],
+    [
+     "Spam fried rice"
+    ],
+    [
+     "Gau",
+     "gau gee"
+    ],
+    [
+     "Andagi",
+     "sata andagi"
+    ],
+    [
+     "Sweet bread",
+     "Hawaiian sweet bread"
+    ],
+    [
+     "Guava chiffon cake"
+    ],
+    [
+     "Lilikoi butter",
+     "liliko'i butter"
+    ],
+    [
+     "Coco puffs",
+     "coco puff"
+    ],
+    [
+     "Kulolo"
+    ],
+    [
+     "Opihi",
+     "'opihi"
+    ],
+    [
+     "Ahi"
+    ],
+    [
+     "Tako poke"
+    ],
+    [
+     "Pork adobo",
+     "adobo"
+    ],
+    [
+     "Lumpia"
+    ],
+    [
+     "Pancit"
+    ],
+    [
+     "Korean chicken"
+    ],
+    [
+     "Mochiko chicken"
+    ],
+    [
+     "Kalua cabbage"
+    ],
+    [
+     "Fried saimin"
+    ],
+    [
+     "Bento"
+    ],
+    [
+     "Manju"
+    ],
+    [
+     "Okazu"
+    ],
+    [
+     "Poi mochi"
+    ],
+    [
+     "Vienna sausage"
+    ],
+    [
+     "Beef stew"
+    ],
+    [
+     "Pork hash"
+    ],
+    [
+     "Cone sushi",
+     "inari sushi",
+     "inari"
+    ],
+    [
+     "Furikake chex mix",
+     "Chex mix",
+     "furikake mix"
+    ],
+    [
+     "Banana lumpia",
+     "turon"
+    ],
+    [
+     "Smoke meat",
+     "smoked meat"
+    ],
+    [
+     "Dried aku",
+     "dried fish"
+    ],
+    [
+     "Ahi limu poke",
+     "limu poke"
+    ],
+    [
+     "Shoyu chicken"
+    ],
+    [
+     "Mahimahi plate",
+     "mahi mahi"
+    ],
+    [
+     "Hamburger steak"
+    ],
+    [
+     "Kim chee",
+     "kimchi"
+    ],
+    [
+     "Zippy's chili",
+     "Zippys chili"
+    ],
+    [
+     "Taro chips"
+    ],
+    [
+     "Macadamia nuts",
+     "mac nuts"
+    ],
+    [
+     "Kona coffee"
+    ],
+    [
+     "Chi chi dango"
+    ],
+    [
+     "Dobash cake",
+     "dobash"
+    ],
+    [
+     "Pupu",
+     "pupus"
+    ],
+    [
+     "Teri burger",
+     "teriyaki burger"
+    ],
+    [
+     "Spam and eggs"
+    ],
+    [
+     "Pork and peas"
+    ],
+    [
+     "Chicken papaya"
+    ]
+   ]
+  },
+  {
+   "id": "haw-shave-ice-flavor",
+   "cat": "food",
+   "text": "Name a shave ice flavor or topping.",
+   "answers": [
+    "Strawberry",
+    [
+     "Li hing mui",
+     "li hing"
+    ],
+    [
+     "Lilikoi",
+     "liliko'i",
+     "passion fruit"
+    ],
+    "Guava",
+    "Blue raspberry",
+    "Cherry",
+    "Grape",
+    "Mango",
+    "Coconut",
+    "Pineapple",
+    [
+     "Rainbow"
+    ],
+    [
+     "Ice cream",
+     "vanilla ice cream"
+    ],
+    [
+     "Condensed milk",
+     "sweetened condensed milk"
+    ],
+    [
+     "Snow cap"
+    ],
+    [
+     "Azuki beans",
+     "azuki",
+     "adzuki beans",
+     "red beans"
+    ],
+    [
+     "Mochi balls",
+     "mochi"
+    ],
+    "Banana",
+    "Root beer",
+    "Cotton candy",
+    "Watermelon",
+    "Lemon lime",
+    "Lychee",
+    [
+     "Green tea",
+     "matcha"
+    ],
+    "Ume",
+    "Haupia",
+    "Melon",
+    "Orange",
+    [
+     "POG",
+     "passion orange guava"
+    ],
+    [
+     "Blue Hawaii"
+    ],
+    "Vanilla",
+    "Bubblegum",
+    "Lemon",
+    "Lime",
+    "Coconut cream",
+    "Pickled mango",
+    "Kiwi",
+    "Peach",
+    "Tamarind",
+    "Papaya",
+    "Calamansi",
+    "Root beer float",
+    "Tiger's blood",
+    "Pina colada",
+    "Sour apple",
+    "Ube"
+   ]
+  },
+  {
+   "id": "haw-eatery",
+   "cat": "food",
+   "text": "Name a Hawaii restaurant, drive-in or bakery known by locals.",
+   "answers": [
+    [
+     "Zippy's",
+     "Zippys"
+    ],
+    [
+     "L&L Hawaiian Barbecue",
+     "L&L",
+     "L and L",
+     "L&L Drive-Inn"
+    ],
+    [
+     "Rainbow Drive-In",
+     "Rainbow Drive In",
+     "Rainbow"
+    ],
+    [
+     "Leonard's Bakery",
+     "Leonards",
+     "Leonard's"
+    ],
+    [
+     "Helena's Hawaiian Food",
+     "Helena's",
+     "Helenas"
+    ],
+    [
+     "Ono Seafood"
+    ],
+    [
+     "Matsumoto Shave Ice",
+     "Matsumoto's",
+     "Matsumoto"
+    ],
+    [
+     "Liliha Bakery",
+     "Liliha"
+    ],
+    [
+     "Side Street Inn",
+     "Side Street"
+    ],
+    [
+     "Ted's Bakery",
+     "Teds Bakery",
+     "Ted's"
+    ],
+    [
+     "Giovanni's Shrimp Truck",
+     "Giovanni's"
+    ],
+    [
+     "Kua Aina",
+     "Kua 'Aina"
+    ],
+    [
+     "Teddy's Bigger Burgers",
+     "Teddy's"
+    ],
+    [
+     "Waiola Shave Ice",
+     "Waiola"
+    ],
+    [
+     "Island Snow"
+    ],
+    [
+     "Highway Inn"
+    ],
+    [
+     "Yama's Fish Market",
+     "Yama's"
+    ],
+    [
+     "Marukame Udon",
+     "Marukame"
+    ],
+    [
+     "Yummy Korean BBQ",
+     "Yummy's",
+     "Yummy Korean"
+    ],
+    [
+     "Diamond Head Market & Grill",
+     "Diamond Head Market"
+    ],
+    [
+     "Nico's Pier 38",
+     "Nico's"
+    ],
+    [
+     "Romy's Kahuku Prawns",
+     "Romy's"
+    ],
+    [
+     "Fumi's Kahuku Shrimp",
+     "Fumi's"
+    ],
+    [
+     "Haleiwa Joe's"
+    ],
+    [
+     "Kono's",
+     "Konos"
+    ],
+    [
+     "Tanaka Saimin"
+    ],
+    [
+     "Palace Saimin"
+    ],
+    [
+     "Shiro's Saimin Haven",
+     "Shiro's"
+    ],
+    [
+     "Hamura Saimin",
+     "Hamura's"
+    ],
+    [
+     "Cafe 100"
+    ],
+    [
+     "Ken's House of Pancakes",
+     "Ken's"
+    ],
+    [
+     "Sam Sato's"
+    ],
+    [
+     "Da Kitchen"
+    ],
+    [
+     "Aloha Mixed Plate"
+    ],
+    [
+     "Tasty Crust"
+    ],
+    [
+     "Mama's Fish House"
+    ],
+    [
+     "Musubi Cafe Iyasume",
+     "Iyasume"
+    ],
+    [
+     "Kahai Street Kitchen"
+    ],
+    [
+     "Mitsu-Ken",
+     "Mitsuken"
+    ],
+    [
+     "Tamura's Fine Wine",
+     "Tamura's Poke"
+    ],
+    [
+     "Foodland Poke",
+     "Foodland"
+    ],
+    [
+     "Pioneer Saloon"
+    ],
+    [
+     "Big City Diner"
+    ],
+    [
+     "Bubbies"
+    ],
+    [
+     "Uncle Clay's House of Pure Aloha",
+     "Uncle Clay's"
+    ],
+    [
+     "Duke's Waikiki",
+     "Duke's"
+    ],
+    [
+     "Hula Grill"
+    ],
+    [
+     "Eggs 'n Things",
+     "Eggs n Things"
+    ],
+    [
+     "Koko Head Cafe"
+    ],
+    [
+     "Moke's Bread and Breakfast",
+     "Moke's"
+    ],
+    [
+     "Cinnamon's Restaurant",
+     "Cinnamon's"
+    ],
+    [
+     "Boots & Kimo's",
+     "Boots and Kimos"
+    ],
+    [
+     "Sweet Home Cafe"
+    ],
+    [
+     "Kam Bowl"
+    ],
+    [
+     "Like Like Drive Inn"
+    ],
+    [
+     "Gulick Delicatessen",
+     "Gulick Deli"
+    ],
+    [
+     "Masa & Joyce"
+    ],
+    [
+     "Ahi Assassins"
+    ],
+    [
+     "Fresh Catch"
+    ],
+    [
+     "Ono Hawaiian Foods"
+    ],
+    [
+     "Young's Fish Market"
+    ],
+    [
+     "Alicia's Market"
+    ],
+    [
+     "Mana Bu's"
+    ],
+    [
+     "Shimazu Shave Ice",
+     "Shimazu"
+    ],
+    [
+     "Ezogiku"
+    ],
+    [
+     "Kozo Sushi"
+    ],
+    [
+     "Genki Sushi",
+     "Genki"
+    ],
+    [
+     "Zippy's Napoleon's Bakery",
+     "Napoleon's Bakery"
+    ],
+    [
+     "Kaimuki Superette"
+    ],
+    [
+     "Waiahole Poi Factory"
+    ],
+    [
+     "Kalapawai Market",
+     "Kalapawai"
+    ],
+    [
+     "Buzz's Original Steakhouse",
+     "Buzz's"
+    ],
+    [
+     "Lanikai Juice"
+    ],
+    [
+     "Island Brew Coffeehouse"
+    ],
+    [
+     "Honolulu Coffee"
+    ],
+    [
+     "Ala Moana Poi Bowl"
+    ],
+    [
+     "Pa'ina Cafe",
+     "Paina Cafe"
+    ],
+    [
+     "Bogart's Cafe"
+    ],
+    [
+     "Diamond Head Cove Health Bar"
+    ]
+   ]
+  },
+  {
+   "id": "haw-store",
+   "cat": "everyday",
+   "text": "Name a store or supermarket chain that people in Hawaii shop at.",
+   "answers": [
+    "Foodland",
+    "Costco",
+    [
+     "Longs Drugs",
+     "Longs"
+    ],
+    [
+     "Times Supermarket",
+     "Times"
+    ],
+    "Safeway",
+    "Walmart",
+    "Target",
+    [
+     "Don Quijote",
+     "Donki",
+     "Daiei"
+    ],
+    [
+     "ABC Stores",
+     "ABC Store",
+     "ABC"
+    ],
+    [
+     "Tamura's",
+     "Tamuras"
+    ],
+    [
+     "Marukai"
+    ],
+    [
+     "Nijiya Market",
+     "Nijiya"
+    ],
+    [
+     "Whole Foods"
+    ],
+    [
+     "Down to Earth"
+    ],
+    [
+     "City Mill"
+    ],
+    [
+     "KTA Super Stores",
+     "KTA"
+    ],
+    [
+     "Sack N Save",
+     "Sack 'n Save"
+    ],
+    [
+     "Big Save"
+    ],
+    [
+     "Ross",
+     "Ross Dress for Less"
+    ],
+    [
+     "Sam's Club"
+    ],
+    [
+     "Home Depot"
+    ],
+    [
+     "Lowe's"
+    ],
+    [
+     "Ben Franklin Crafts",
+     "Ben Franklin"
+    ],
+    [
+     "Macy's"
+    ],
+    [
+     "Kmart"
+    ],
+    [
+     "7-Eleven",
+     "7 Eleven",
+     "Seven Eleven"
+    ],
+    [
+     "Tamura Super Market"
+    ],
+    [
+     "Island Country Markets"
+    ],
+    [
+     "Aloha Island Mart"
+    ],
+    [
+     "Palama Supermarket",
+     "Palama"
+    ],
+    [
+     "Mitsuwa"
+    ],
+    [
+     "H Mart"
+    ],
+    [
+     "Trader Joe's"
+    ],
+    [
+     "CVS"
+    ],
+    [
+     "Hilo Hattie"
+    ],
+    [
+     "Na Hoku"
+    ],
+    [
+     "Hawaiian Island Creations",
+     "HIC"
+    ],
+    [
+     "Local Motion"
+    ],
+    [
+     "Crazy Shirts"
+    ],
+    [
+     "Ace Hardware"
+    ],
+    [
+     "Hardware Hawaii"
+    ],
+    [
+     "T.J. Maxx",
+     "TJ Maxx"
+    ],
+    [
+     "Nordstrom"
+    ],
+    [
+     "Nordstrom Rack"
+    ],
+    [
+     "Neiman Marcus"
+    ],
+    [
+     "Barnes & Noble"
+    ],
+    [
+     "Daiso"
+    ],
+    [
+     "Savers"
+    ],
+    [
+     "Goodwill"
+    ],
+    [
+     "Big Island Candies"
+    ],
+    [
+     "Foodland Farms"
+    ]
+   ]
+  },
+  {
+   "id": "haw-high-school",
+   "cat": "schools",
+   "text": "Name a high school in Hawaii.",
+   "answers": [
+    [
+     "Punahou",
+     "Punahou School"
+    ],
+    [
+     "Iolani",
+     "'Iolani",
+     "Iolani School"
+    ],
+    [
+     "Kamehameha Schools",
+     "Kamehameha",
+     "KS",
+     "Kamehameha Kapalama"
+    ],
+    [
+     "Kalani High School",
+     "Kalani"
+    ],
+    [
+     "Roosevelt High School",
+     "Roosevelt"
+    ],
+    [
+     "McKinley High School",
+     "McKinley"
+    ],
+    [
+     "Farrington High School",
+     "Farrington"
+    ],
+    [
+     "Kaimuki High School",
+     "Kaimuki"
+    ],
+    [
+     "Kaiser High School",
+     "Kaiser"
+    ],
+    [
+     "Moanalua High School",
+     "Moanalua",
+     "Moanalua High"
+    ],
+    [
+     "Radford High School",
+     "Radford"
+    ],
+    [
+     "Aiea High School",
+     "Aiea"
+    ],
+    [
+     "Pearl City High School",
+     "Pearl City"
+    ],
+    [
+     "Waipahu High School",
+     "Waipahu"
+    ],
+    [
+     "Campbell High School",
+     "Campbell",
+     "James Campbell"
+    ],
+    [
+     "Kapolei High School",
+     "Kapolei"
+    ],
+    [
+     "Nanakuli High School",
+     "Nanakuli"
+    ],
+    [
+     "Waianae High School",
+     "Waianae"
+    ],
+    [
+     "Leilehua High School",
+     "Leilehua"
+    ],
+    [
+     "Mililani High School",
+     "Mililani"
+    ],
+    [
+     "Waialua High School",
+     "Waialua"
+    ],
+    [
+     "Kahuku High School",
+     "Kahuku"
+    ],
+    [
+     "Castle High School",
+     "Castle"
+    ],
+    [
+     "Kailua High School",
+     "Kailua"
+    ],
+    [
+     "Kalaheo High School",
+     "Kalaheo"
+    ],
+    [
+     "Saint Louis School",
+     "Saint Louis",
+     "St. Louis"
+    ],
+    [
+     "Damien Memorial School",
+     "Damien"
+    ],
+    [
+     "Mid-Pacific Institute",
+     "Mid-Pac",
+     "Mid Pac"
+    ],
+    [
+     "Sacred Hearts Academy",
+     "Sacred Hearts"
+    ],
+    [
+     "Saint Francis School",
+     "St. Francis"
+    ],
+    [
+     "Maryknoll School",
+     "Maryknoll"
+    ],
+    [
+     "Hawaii Baptist Academy",
+     "HBA"
+    ],
+    [
+     "Le Jardin Academy",
+     "Le Jardin"
+    ],
+    [
+     "Hawaii Preparatory Academy",
+     "HPA"
+    ],
+    [
+     "Seabury Hall"
+    ],
+    [
+     "Baldwin High School",
+     "Baldwin"
+    ],
+    [
+     "Maui High School",
+     "Maui High"
+    ],
+    [
+     "King Kekaulike High School",
+     "King Kekaulike",
+     "Kekaulike"
+    ],
+    [
+     "Lahainaluna High School",
+     "Lahainaluna"
+    ],
+    [
+     "Kapaa High School",
+     "Kapaa"
+    ],
+    [
+     "Waimea High School",
+     "Waimea"
+    ],
+    [
+     "Kauai High School",
+     "Kauai High"
+    ],
+    [
+     "Hilo High School",
+     "Hilo High"
+    ],
+    [
+     "Waiakea High School",
+     "Waiakea"
+    ],
+    [
+     "Kealakehe High School",
+     "Kealakehe"
+    ],
+    [
+     "Konawaena High School",
+     "Konawaena"
+    ],
+    [
+     "Honokaa High School",
+     "Honokaa"
+    ],
+    [
+     "Kau High School",
+     "Ka'u High"
+    ],
+    [
+     "Pahoa High School",
+     "Pahoa"
+    ],
+    [
+     "Keaau High School",
+     "Keaau"
+    ],
+    [
+     "Kohala High School",
+     "Kohala"
+    ],
+    [
+     "Molokai High School",
+     "Molokai High"
+    ],
+    [
+     "Lanai High and Elementary School",
+     "Lanai High"
+    ],
+    [
+     "University Laboratory School",
+     "Lab School",
+     "UH Lab School"
+    ],
+    [
+     "Hawaii Technology Academy"
+    ],
+    [
+     "Island Pacific Academy",
+     "IPA"
+    ],
+    [
+     "Assets School"
+    ],
+    [
+     "Kamehameha Schools Maui",
+     "Kamehameha Maui"
+    ],
+    [
+     "Kamehameha Schools Hawaii",
+     "Kamehameha Hawaii",
+     "Kamehameha Keaau"
+    ],
+    [
+     "St. Andrew's Schools",
+     "Saint Andrew's Priory",
+     "St. Andrew's",
+     "The Priory"
+    ],
+    [
+     "Hanalani Schools",
+     "Hanalani"
+    ],
+    [
+     "Waimea Country School"
+    ],
+    [
+     "Parker School"
+    ],
+    [
+     "Makua Lani"
+    ],
+    [
+     "Kanu o ka Aina"
+    ],
+    [
+     "Kihei Charter School",
+     "Kihei Charter"
+    ],
+    [
+     "Hawaii School for the Deaf and the Blind"
+    ],
+    [
+     "Olomana School"
+    ],
+    [
+     "Myron B. Thompson Academy",
+     "Thompson Academy"
+    ],
+    [
+     "Halau Ku Mana"
+    ],
+    [
+     "Kua o ka La"
+    ],
+    [
+     "Kanuikapono"
+    ],
+    [
+     "Hakipuu Learning Center"
+    ],
+    [
+     "Hawaii Academy of Arts and Science",
+     "HAAS"
+    ],
+    [
+     "Laupahoehoe Community Public Charter School",
+     "Laupahoehoe"
+    ],
+    [
+     "Hawaii Mission Academy",
+     "HMA"
+    ]
+   ]
+  },
+  {
+   "id": "haw-pidgin",
+   "cat": "local style",
+   "text": "Name a Hawaii Pidgin word or phrase.",
+   "answers": [
+    [
+     "Da kine",
+     "dakine"
+    ],
+    [
+     "Brah",
+     "bra",
+     "braddah",
+     "bruddah"
+    ],
+    [
+     "Howzit"
+    ],
+    [
+     "Shoots"
+    ],
+    [
+     "Broke da mouth",
+     "broke the mouth"
+    ],
+    [
+     "Grinds",
+     "grindz"
+    ],
+    [
+     "Pau"
+    ],
+    [
+     "Stink eye"
+    ],
+    [
+     "Choke"
+    ],
+    [
+     "Slippahs",
+     "slippers",
+     "rubbah slippahs"
+    ],
+    [
+     "Chicken skin"
+    ],
+    [
+     "Bumbye",
+     "bumbai"
+    ],
+    [
+     "Shaka"
+    ],
+    [
+     "Ono"
+    ],
+    [
+     "Pau hana"
+    ],
+    [
+     "Akamai"
+    ],
+    [
+     "Mo bettah",
+     "mo betta"
+    ],
+    [
+     "Small kine"
+    ],
+    [
+     "Any kine"
+    ],
+    [
+     "Li dat",
+     "li'dat",
+     "like dat"
+    ],
+    [
+     "Chee hoo",
+     "chee hu",
+     "cheehoo"
+    ],
+    [
+     "Hamajang",
+     "hammajang"
+    ],
+    [
+     "Junk"
+    ],
+    [
+     "K den",
+     "kay den",
+     "ok den"
+    ],
+    [
+     "Laytahs",
+     "laters",
+     "latahs"
+    ],
+    [
+     "No make",
+     "no make li dat"
+    ],
+    [
+     "Stay"
+    ],
+    [
+     "Try wait",
+     "try wait"
+    ],
+    [
+     "Cockaroach",
+     "cockaroach (to steal)"
+    ],
+    [
+     "Shishi",
+     "shi shi"
+    ],
+    [
+     "Bambucha",
+     "bambuchas"
+    ],
+    [
+     "Sistah",
+     "sista"
+    ],
+    [
+     "Tita"
+    ],
+    [
+     "Moke"
+    ],
+    [
+     "Kolohe"
+    ],
+    [
+     "Lolo"
+    ],
+    [
+     "Buggah",
+     "bugga"
+    ],
+    [
+     "Fo real",
+     "fo reals"
+    ],
+    [
+     "High makamaka"
+    ],
+    [
+     "Humbug"
+    ],
+    [
+     "Lua"
+    ],
+    [
+     "Haole"
+    ],
+    [
+     "Keiki"
+    ],
+    [
+     "Puka"
+    ],
+    [
+     "Kaukau"
+    ],
+    [
+     "Wikiwiki"
+    ],
+    [
+     "Mauka"
+    ],
+    [
+     "Makai"
+    ],
+    [
+     "Uncle"
+    ],
+    [
+     "Auntie",
+     "aunty"
+    ],
+    [
+     "Bocha",
+     "bocha"
+    ],
+    [
+     "Hana hou"
+    ],
+    [
+     "Talk story"
+    ],
+    [
+     "Yeah no",
+     "yah no"
+    ],
+    [
+     "Eh"
+    ],
+    [
+     "Garans",
+     "garanz",
+     "guarans"
+    ],
+    [
+     "Ho brah",
+     "ho"
+    ],
+    [
+     "Bodda you",
+     "bodda"
+    ],
+    [
+     "Pilau"
+    ],
+    [
+     "Chance em",
+     "chance 'em"
+    ],
+    [
+     "Make ass",
+     "make A"
+    ],
+    [
+     "Waddascoops",
+     "wassup"
+    ],
+    [
+     "Geev um",
+     "geev 'um",
+     "give um"
+    ],
+    [
+     "Ass why",
+     "ass why"
+    ],
+    [
+     "Lickins",
+     "lickens"
+    ],
+    [
+     "Hele on",
+     "hele"
+    ],
+    [
+     "Mento",
+     "menti"
+    ],
+    [
+     "Lesgo",
+     "les go",
+     "lessgo"
+    ],
+    [
+     "Ainokea"
+    ],
+    [
+     "Ono grinds"
+    ],
+    [
+     "Kine"
+    ],
+    [
+     "Wahine"
+    ],
+    [
+     "Kane"
+    ],
+    [
+     "Kapakahi"
+    ],
+    [
+     "Holoholo"
+    ],
+    [
+     "Pilikia"
+    ],
+    [
+     "Huhu"
+    ],
+    [
+     "Opala"
+    ],
+    [
+     "Mahalo"
+    ],
+    [
+     "Ohana"
+    ],
+    [
+     "Pakalolo"
+    ],
+    [
+     "Okole"
+    ]
+   ]
+  },
+  {
+   "id": "haw-word",
+   "cat": "local style",
+   "text": "Name a Hawaiian word people in Hawaii use in everyday English.",
+   "answers": [
+    "Aloha",
+    "Mahalo",
+    [
+     "Ohana",
+     "'ohana"
+    ],
+    "Keiki",
+    "Pau",
+    "Ono",
+    "Mauka",
+    "Makai",
+    [
+     "Lanai",
+     "lana'i"
+    ],
+    "Puka",
+    [
+     "Kokua",
+     "kōkua"
+    ],
+    "Wikiwiki",
+    "Kapu",
+    "Haole",
+    [
+     "Kamaaina",
+     "kama'aina"
+    ],
+    "Malihini",
+    "Lei",
+    [
+     "Luau",
+     "lu'au"
+    ],
+    "Hula",
+    [
+     "Ukulele",
+     "'ukulele"
+    ],
+    "Poke",
+    "Poi",
+    "Akamai",
+    "Hale",
+    "Wahine",
+    "Kane",
+    "Kupuna",
+    "Tutu",
+    "Hanai",
+    "Pupu",
+    [
+     "Opala",
+     "'opala"
+    ],
+    "Huhu",
+    "Pilikia",
+    "Holoholo",
+    "Lolo",
+    "Kolohe",
+    "Mana",
+    "Kuleana",
+    "Mele",
+    "Honu",
+    "Nene",
+    [
+     "A hui hou"
+    ],
+    "Ewa",
+    "Pono",
+    [
+     "Aina",
+     "'aina"
+    ],
+    "Kai",
+    "Lua",
+    "Hapa",
+    "Pakalolo",
+    "Okole",
+    "Mahalo nui",
+    [
+     "Hana hou"
+    ],
+    "Kau kau",
+    "Moana",
+    "Pali",
+    "Wai",
+    "Ala",
+    "Hui",
+    "Halau",
+    "Kumu",
+    "Makua",
+    "Hoaloha",
+    "Kanaka",
+    [
+     "Mo'opuna",
+     "moopuna"
+    ],
+    "Iki",
+    "Nui",
+    "Hauoli",
+    "Mele Kalikimaka",
+    "Hauoli Makahiki Hou",
+    "Aloha ahiahi",
+    "Aloha kakahiaka",
+    "Komo mai",
+    "E komo mai",
+    "Pupule",
+    "Kapakahi",
+    "Momona",
+    "Pau hana",
+    "Lomi",
+    "Imu",
+    "Ohia",
+    "Limu",
+    "Kalo",
+    "Ulu",
+    "Malama",
+    "Laulima",
+    "Maika'i",
+    "Lokahi"
+   ]
+  },
+  {
+   "id": "haw-musician",
+   "cat": "song",
+   "text": "Name a musician or band from Hawaii.",
+   "answers": [
+    [
+     "Bruno Mars"
+    ],
+    [
+     "Israel Kamakawiwoole",
+     "Iz",
+     "Bruddah Iz",
+     "Israel Kamakawiwo'ole"
+    ],
+    [
+     "Jack Johnson"
+    ],
+    [
+     "Don Ho"
+    ],
+    [
+     "Jake Shimabukuro"
+    ],
+    [
+     "Bette Midler"
+    ],
+    [
+     "Nicole Scherzinger"
+    ],
+    [
+     "Kolohe Kai"
+    ],
+    [
+     "Keali'i Reichel",
+     "Kealii Reichel"
+    ],
+    [
+     "Gabby Pahinui"
+    ],
+    [
+     "Hapa"
+    ],
+    [
+     "Kapena"
+    ],
+    [
+     "Ka'au Crater Boys",
+     "Kaau Crater Boys"
+    ],
+    [
+     "Henry Kapono"
+    ],
+    [
+     "Cecilio & Kapono",
+     "C&K",
+     "Cecilio and Kapono"
+    ],
+    [
+     "Kalapana"
+    ],
+    [
+     "The Brothers Cazimero",
+     "Brothers Cazimero"
+    ],
+    [
+     "Makaha Sons"
+    ],
+    [
+     "Sean Na'auao",
+     "Sean Naauao"
+    ],
+    [
+     "Ledward Kaapana"
+    ],
+    [
+     "Amy Hanaiali'i",
+     "Amy Hanaialii"
+    ],
+    [
+     "Raiatea Helm"
+    ],
+    [
+     "Kimie Miner"
+    ],
+    [
+     "Anuhea"
+    ],
+    [
+     "Josh Tatofi"
+    ],
+    [
+     "Iam Tongi"
+    ],
+    [
+     "Jordan Segundo"
+    ],
+    [
+     "Natalie Ai Kamauu"
+    ],
+    [
+     "Herb Ohta"
+    ],
+    [
+     "Eddie Kamae"
+    ],
+    [
+     "Sunday Manoa"
+    ],
+    [
+     "Willie K"
+    ],
+    [
+     "Bruddah Waltah"
+    ],
+    [
+     "Na Leo Pilimehana",
+     "Na Leo"
+    ],
+    [
+     "Hoku"
+    ],
+    [
+     "Paula Fuga"
+    ],
+    [
+     "Jasmine Trias"
+    ],
+    [
+     "Taimane"
+    ],
+    [
+     "Ekolu"
+    ],
+    [
+     "Kalani Pe'a",
+     "Kalani Pea"
+    ],
+    [
+     "Keola Beamer"
+    ],
+    [
+     "Kapono Beamer"
+    ],
+    [
+     "Keola and Kapono Beamer",
+     "The Beamer Brothers"
+    ],
+    [
+     "Society of Seven"
+    ],
+    [
+     "Maoli"
+    ],
+    [
+     "Mana'o Company",
+     "Manao Company"
+    ],
+    [
+     "Kamaka Fernandez"
+    ],
+    [
+     "Ten Feet"
+    ],
+    [
+     "Three Plus"
+    ],
+    [
+     "Mark Yamanaka"
+    ],
+    [
+     "Typical Hawaiians"
+    ],
+    [
+     "Nesian N.I.N.E."
+    ],
+    [
+     "Hawaiian Style Band"
+    ],
+    [
+     "Pandanus Club"
+    ],
+    [
+     "Kalani Pe'a"
+    ],
+    [
+     "Robi Kahakalau"
+    ],
+    [
+     "Kenneth Makuakane"
+    ],
+    [
+     "Dennis Pavao"
+    ],
+    [
+     "Genoa Keawe",
+     "Aunty Genoa Keawe"
+    ],
+    [
+     "Alfred Apaka"
+    ],
+    [
+     "Kui Lee"
+    ],
+    [
+     "Loyal Garner"
+    ],
+    [
+     "Jerry Santos"
+    ],
+    [
+     "Olomana"
+    ],
+    [
+     "Kahauanu Lake"
+    ],
+    [
+     "The Peter Moon Band",
+     "Peter Moon"
+    ],
+    [
+     "Del Beazley"
+    ],
+    [
+     "Kawika Kahiapo"
+    ],
+    [
+     "Weldon Kekauoha"
+    ],
+    [
+     "Tavana"
+    ],
+    [
+     "Jake Shimabukuro"
+    ]
+   ]
+  },
+  {
+   "id": "haw-mountain",
+   "cat": "places",
+   "text": "Name a mountain, volcano or crater in Hawaii.",
+   "answers": [
+    [
+     "Diamond Head",
+     "Leahi",
+     "Lē'ahi"
+    ],
+    [
+     "Mauna Kea"
+    ],
+    [
+     "Mauna Loa"
+    ],
+    [
+     "Kilauea",
+     "Kīlauea"
+    ],
+    [
+     "Haleakala",
+     "Haleakalā"
+    ],
+    [
+     "Koko Head"
+    ],
+    [
+     "Koko Crater"
+    ],
+    [
+     "Punchbowl",
+     "Puowaina",
+     "Punchbowl Crater"
+    ],
+    [
+     "Hualalai",
+     "Hualālai"
+    ],
+    [
+     "Kohala",
+     "Kohala Mountains"
+    ],
+    [
+     "Koolau Range",
+     "Ko'olau",
+     "Koolaus"
+    ],
+    [
+     "Waianae Range",
+     "Waianae Mountains"
+    ],
+    [
+     "Mount Kaala",
+     "Ka'ala",
+     "Kaala"
+    ],
+    [
+     "Olomana",
+     "Mount Olomana"
+    ],
+    [
+     "Tantalus",
+     "Puu Ohia",
+     "Pu'u 'Ohi'a"
+    ],
+    [
+     "Mount Waialeale",
+     "Waialeale",
+     "Wai'ale'ale"
+    ],
+    [
+     "Kawaikini"
+    ],
+    [
+     "West Maui Mountains",
+     "Mauna Kahalawai"
+    ],
+    [
+     "Puu Kukui",
+     "Pu'u Kukui"
+    ],
+    [
+     "Kamakou"
+    ],
+    [
+     "Lanaihale"
+    ],
+    [
+     "Kamaehuakanaloa",
+     "Loihi",
+     "Lō'ihi"
+    ],
+    [
+     "Konahuanui"
+    ],
+    [
+     "Lanihuli"
+    ],
+    [
+     "Kaimuki Hill",
+     "Puu o Kaimuki"
+    ],
+    [
+     "Round Top",
+     "Puu Ualakaa",
+     "Pu'u 'Ualaka'a"
+    ],
+    [
+     "Puu Pia"
+    ],
+    [
+     "Halemaumau",
+     "Halema'uma'u"
+    ],
+    [
+     "Kilauea Iki"
+    ],
+    [
+     "Puu Oo",
+     "Pu'u 'Ō'ō"
+    ],
+    [
+     "Sleeping Giant",
+     "Nounou"
+    ],
+    [
+     "Hanauma Bay crater"
+    ],
+    [
+     "Salt Lake crater",
+     "Aliamanu"
+    ],
+    [
+     "Mount Tantalus"
+    ],
+    [
+     "Molokini crater",
+     "Molokini"
+    ],
+    [
+     "Haleakala Crater"
+    ],
+    [
+     "Puu Waawaa"
+    ],
+    [
+     "Mauna Ulu"
+    ],
+    [
+     "Puu Huluhulu"
+    ]
+   ]
+  },
+  {
+   "id": "haw-mall",
+   "cat": "places",
+   "text": "Name a shopping center in Hawaii.",
+   "answers": [
+    [
+     "Ala Moana Center",
+     "Ala Moana",
+     "Ala Moana Shopping Center"
+    ],
+    [
+     "Pearlridge Center",
+     "Pearlridge"
+    ],
+    [
+     "Kahala Mall",
+     "Kahala"
+    ],
+    [
+     "Windward Mall"
+    ],
+    [
+     "Royal Hawaiian Center"
+    ],
+    [
+     "International Market Place"
+    ],
+    [
+     "Ward Village",
+     "Ward Centers",
+     "Ward Warehouse"
+    ],
+    [
+     "Kapolei Commons"
+    ],
+    [
+     "Ka Makana Alii",
+     "Ka Makana Ali'i"
+    ],
+    [
+     "Waikele Premium Outlets",
+     "Waikele Outlets",
+     "Waikele Center"
+    ],
+    [
+     "Mililani Town Center",
+     "Mililani Shopping Center"
+    ],
+    [
+     "Waikiki Shopping Plaza"
+    ],
+    [
+     "Koko Marina Center",
+     "Koko Marina"
+    ],
+    [
+     "SALT at Our Kakaako",
+     "SALT",
+     "Salt at Kakaako"
+    ],
+    [
+     "Queen Kaahumanu Center",
+     "Queen Ka'ahumanu Center",
+     "Kaahumanu Center"
+    ],
+    [
+     "Maui Mall"
+    ],
+    [
+     "Whalers Village"
+    ],
+    [
+     "The Shops at Wailea",
+     "Shops at Wailea"
+    ],
+    [
+     "Prince Kuhio Plaza"
+    ],
+    [
+     "Kukui Grove Center",
+     "Kukui Grove"
+    ],
+    [
+     "Kings' Shops"
+    ],
+    [
+     "Queens' MarketPlace"
+    ],
+    [
+     "Dole Cannery"
+    ],
+    [
+     "Aloha Stadium Swap Meet",
+     "Swap Meet"
+    ],
+    [
+     "Aloha Tower Marketplace",
+     "Aloha Tower"
+    ],
+    [
+     "Kaimuki Shopping Center"
+    ],
+    [
+     "Market City Shopping Center",
+     "Market City"
+    ],
+    [
+     "Kailua Town Center"
+    ],
+    [
+     "Kamehameha Shopping Center"
+    ],
+    [
+     "Moanalua Shopping Center"
+    ],
+    [
+     "Pearl Kai Shopping Center",
+     "Pearl Kai"
+    ],
+    [
+     "Pearl Highlands Center",
+     "Pearl Highlands"
+    ],
+    [
+     "Waipahu Town Center"
+    ],
+    [
+     "Kapolei Shopping Center"
+    ],
+    [
+     "Laie Shopping Center"
+    ],
+    [
+     "Hawaii Kai Towne Center"
+    ],
+    [
+     "Manoa Marketplace"
+    ],
+    [
+     "Kaneohe Bay Shopping Center"
+    ],
+    [
+     "Temple Valley Shopping Center"
+    ],
+    [
+     "Puck's Alley"
+    ],
+    [
+     "Victoria Ward Center"
+    ],
+    [
+     "Waikiki Beach Walk"
+    ],
+    [
+     "DFS Galleria"
+    ],
+    [
+     "Luxury Row"
+    ],
+    [
+     "Coconut Marketplace"
+    ],
+    [
+     "Lahaina Cannery Mall"
+    ],
+    [
+     "The Outlets of Maui"
+    ],
+    [
+     "Hilo Shopping Center"
+    ],
+    [
+     "Kona Commons"
+    ],
+    [
+     "Makalapua Center"
+    ],
+    [
+     "Puainako Town Center"
+    ]
+   ]
+  },
+  {
+   "id": "haw-athlete",
+   "cat": "everyday",
+   "text": "Name a famous athlete from Hawaii.",
+   "answers": [
+    [
+     "Marcus Mariota",
+     "Mariota"
+    ],
+    [
+     "Tua Tagovailoa",
+     "Tua"
+    ],
+    [
+     "Bethany Hamilton"
+    ],
+    [
+     "Duke Kahanamoku",
+     "Duke"
+    ],
+    [
+     "Max Holloway",
+     "Holloway"
+    ],
+    [
+     "BJ Penn",
+     "B.J. Penn"
+    ],
+    [
+     "Carissa Moore"
+    ],
+    [
+     "John John Florence"
+    ],
+    [
+     "Shane Victorino",
+     "Victorino"
+    ],
+    [
+     "Michelle Wie",
+     "Michelle Wie West"
+    ],
+    [
+     "Kolten Wong"
+    ],
+    [
+     "Kurt Suzuki"
+    ],
+    [
+     "Akebono"
+    ],
+    [
+     "Konishiki"
+    ],
+    [
+     "Musashimaru"
+    ],
+    [
+     "Eddie Aikau"
+    ],
+    [
+     "Manti Te'o",
+     "Manti Teo"
+    ],
+    [
+     "Bryan Clay"
+    ],
+    [
+     "Benny Agbayani"
+    ],
+    [
+     "Brian Ching"
+    ],
+    [
+     "Ron Darling"
+    ],
+    [
+     "Laird Hamilton"
+    ],
+    [
+     "Andy Irons"
+    ],
+    [
+     "Bruce Irons"
+    ],
+    [
+     "Rell Sunn"
+    ],
+    [
+     "DeForest Buckner"
+    ],
+    [
+     "Jordan Yamamoto"
+    ],
+    [
+     "Olin Kreutz"
+    ],
+    [
+     "Jesse Sapolu"
+    ],
+    [
+     "Herman Wedemeyer"
+    ],
+    [
+     "Timmy Chang"
+    ],
+    [
+     "Mike Lum"
+    ],
+    [
+     "Sid Fernandez"
+    ],
+    [
+     "Lenn Sakata"
+    ],
+    [
+     "Dean Wilson"
+    ],
+    [
+     "Kai Lenny"
+    ],
+    [
+     "Ian Walsh"
+    ],
+    [
+     "Billy Kemper"
+    ],
+    [
+     "Sunny Garcia"
+    ],
+    [
+     "Derek Ho"
+    ],
+    [
+     "Michael Ho"
+    ],
+    [
+     "Mason Ho"
+    ],
+    [
+     "Keala Kennelly"
+    ],
+    [
+     "Moana Jones Wong"
+    ],
+    [
+     "Seth Moniz"
+    ],
+    [
+     "Barron Mamiya"
+    ],
+    [
+     "Ford Konno"
+    ],
+    [
+     "Bill Woolsey"
+    ],
+    [
+     "Yoshinobu Oyakawa"
+    ],
+    [
+     "Tommy Kono"
+    ],
+    [
+     "Brian Viloria"
+    ]
+   ]
+  },
+  {
+   "id": "haw-brand",
+   "cat": "everyday",
+   "text": "Name a food or drink brand made in Hawaii.",
+   "answers": [
+    [
+     "Hawaiian Sun"
+    ],
+    [
+     "Hawaiian Host"
+    ],
+    [
+     "Mauna Loa Macadamia Nuts",
+     "Mauna Loa"
+    ],
+    [
+     "Kona coffee"
+    ],
+    [
+     "Big Island Candies"
+    ],
+    [
+     "Diamond Bakery",
+     "Saloon Pilot crackers",
+     "Saloon Pilot"
+    ],
+    [
+     "Aloha Shoyu"
+    ],
+    [
+     "Noh Foods",
+     "Noh"
+    ],
+    [
+     "Kona Brewing",
+     "Kona Brewing Company",
+     "Kona beer"
+    ],
+    [
+     "Maui Brewing Company",
+     "Maui Brewing"
+    ],
+    [
+     "Meadow Gold"
+    ],
+    [
+     "Love's Bakery",
+     "Love's"
+    ],
+    [
+     "Hawaiian Kettle Style Potato Chips",
+     "Hawaiian chips"
+    ],
+    [
+     "Kitch'n Cook'd Maui Potato Chips",
+     "Maui potato chips",
+     "Kitchn Cookd"
+    ],
+    [
+     "Lion Coffee"
+    ],
+    [
+     "Kauai Coffee"
+    ],
+    [
+     "Waiakea Water",
+     "Waiakea"
+    ],
+    [
+     "Hawaiian Springs"
+    ],
+    [
+     "Aloha Maid"
+    ],
+    [
+     "Diamond Head Soda",
+     "Diamond Head Strawberry Soda"
+    ],
+    [
+     "Maui Gold Pineapple",
+     "Maui Gold"
+    ],
+    [
+     "Dole"
+    ],
+    [
+     "Sun Noodle"
+    ],
+    [
+     "Honolulu Cookie Company"
+    ],
+    [
+     "Kauai Kookie",
+     "Kauai Kookie Kompany"
+    ],
+    [
+     "Hawaiian Chip Company"
+    ],
+    [
+     "Island Princess"
+    ],
+    [
+     "Hawaiian Vintage Chocolate"
+    ],
+    [
+     "Manoa Chocolate"
+    ],
+    [
+     "Madre Chocolate"
+    ],
+    [
+     "Ocean Vodka"
+    ],
+    [
+     "Koloa Rum"
+    ],
+    [
+     "Kuleana Rum"
+    ],
+    [
+     "Maui Wine"
+    ],
+    [
+     "Waialua Soda Works",
+     "Waialua Soda"
+    ],
+    [
+     "Enjoy Snacks",
+     "Enjoy brand",
+     "Enjoy"
+    ],
+    [
+     "Aloha Beer"
+    ],
+    [
+     "Honolulu Beerworks"
+    ],
+    [
+     "Coffees of Hawaii"
+    ],
+    [
+     "Primo beer",
+     "Primo"
+    ]
+   ]
+  },
+  {
+   "id": "haw-local-style-wear",
+   "cat": "local style",
+   "text": "Name something people wear as part of everyday local style in Hawaii.",
+   "answers": [
+    [
+     "Aloha shirt",
+     "Hawaiian shirt"
+    ],
+    [
+     "Slippers",
+     "slippahs",
+     "rubber slippers",
+     "flip flops"
+    ],
+    [
+     "Board shorts",
+     "boardshorts",
+     "surf shorts"
+    ],
+    [
+     "Lei"
+    ],
+    [
+     "Muumuu",
+     "mu'umu'u"
+    ],
+    [
+     "Puka shell necklace",
+     "puka shells"
+    ],
+    [
+     "Hawaiian heirloom bracelet",
+     "heirloom bracelet",
+     "heirloom jewelry"
+    ],
+    [
+     "Fishhook necklace",
+     "makau"
+    ],
+    [
+     "Rash guard"
+    ],
+    [
+     "Sarong",
+     "pareo",
+     "pareu"
+    ],
+    [
+     "Haku lei"
+    ],
+    [
+     "Flower behind the ear",
+     "flower in hair",
+     "plumeria"
+    ],
+    [
+     "Trucker hat"
+    ],
+    [
+     "Fitted cap",
+     "fitted hat"
+    ],
+    [
+     "Tank top"
+    ],
+    [
+     "Sunglasses"
+    ],
+    [
+     "Aloha print dress"
+    ],
+    [
+     "Bikini"
+    ],
+    [
+     "Locals slippers",
+     "Locals"
+    ],
+    [
+     "Olukai"
+    ],
+    [
+     "Island Slipper"
+    ],
+    [
+     "Reyn Spooner"
+    ],
+    [
+     "Crazy Shirts"
+    ],
+    [
+     "In4mation"
+    ],
+    [
+     "Local Motion"
+    ],
+    [
+     "Tori Richard"
+    ],
+    [
+     "Sig Zane"
+    ],
+    [
+     "Manuhealii",
+     "Manuheali'i"
+    ],
+    [
+     "Kahala"
+    ],
+    [
+     "Town & Country",
+     "T&C"
+    ],
+    [
+     "HIC",
+     "Hawaiian Island Creations"
+    ],
+    [
+     "FITTED Hawaii",
+     "Fitted"
+    ],
+    [
+     "Jams World"
+    ],
+    [
+     "Hilo Hattie"
+    ],
+    [
+     "Kukui nut lei"
+    ],
+    [
+     "Shell lei"
+    ],
+    [
+     "Ti leaf lei"
+    ],
+    [
+     "Maile lei"
+    ],
+    [
+     "Holoku"
+    ],
+    [
+     "Bucket hat"
+    ],
+    [
+     "Surf brand T-shirt",
+     "surf shirt"
+    ],
+    [
+     "Hoodie"
+    ],
+    [
+     "Basketball shorts"
+    ],
+    [
+     "Croc slippers",
+     "Crocs"
+    ],
+    [
+     "Reef slippers"
+    ],
+    [
+     "Lauhala hat"
+    ],
+    [
+     "Pearl jewelry",
+     "pearls"
+    ],
+    [
+     "Black pearl"
+    ],
+    [
+     "Hibiscus hair clip"
+    ],
+    [
+     "Swim trunks"
+    ],
+    [
+     "Visor"
+    ]
+   ]
+  },
+  {
+   "id": "haw-oahu-road",
+   "cat": "places",
+   "text": "Name a highway or major road on Oahu.",
+   "answers": [
+    [
+     "H-1",
+     "H1",
+     "H-1 Freeway",
+     "Interstate H-1"
+    ],
+    [
+     "H-3",
+     "H3",
+     "Interstate H-3"
+    ],
+    [
+     "H-2",
+     "H2",
+     "Interstate H-2"
+    ],
+    [
+     "Kamehameha Highway",
+     "Kam Highway",
+     "Kam Hwy"
+    ],
+    [
+     "Pali Highway",
+     "Pali"
+    ],
+    [
+     "Likelike Highway",
+     "Likelike"
+    ],
+    [
+     "Kalanianaole Highway",
+     "Kalaniana'ole",
+     "Kal Hwy"
+    ],
+    [
+     "Nimitz Highway",
+     "Nimitz"
+    ],
+    [
+     "Farrington Highway",
+     "Farrington"
+    ],
+    [
+     "Kalakaua Avenue",
+     "Kalakaua"
+    ],
+    [
+     "Ala Moana Boulevard",
+     "Ala Moana Blvd"
+    ],
+    [
+     "Kapiolani Boulevard",
+     "Kapiolani Blvd"
+    ],
+    [
+     "King Street"
+    ],
+    [
+     "Beretania Street",
+     "Beretania"
+    ],
+    [
+     "Kuhio Avenue",
+     "Kuhio"
+    ],
+    [
+     "Dillingham Boulevard",
+     "Dillingham"
+    ],
+    [
+     "Moanalua Freeway",
+     "Moanalua Road"
+    ],
+    [
+     "Kunia Road",
+     "Kunia"
+    ],
+    [
+     "Fort Weaver Road",
+     "Fort Weaver"
+    ],
+    [
+     "Kahekili Highway",
+     "Kahekili"
+    ],
+    [
+     "Kailua Road"
+    ],
+    [
+     "Waialae Avenue",
+     "Waialae"
+    ],
+    [
+     "Wilder Avenue",
+     "Wilder"
+    ],
+    [
+     "University Avenue"
+    ],
+    [
+     "Kapahulu Avenue",
+     "Kapahulu"
+    ],
+    [
+     "Ward Avenue"
+    ],
+    [
+     "Keeaumoku Street",
+     "Keeaumoku"
+    ],
+    [
+     "Punahou Street"
+    ],
+    [
+     "Pensacola Street"
+    ],
+    [
+     "School Street"
+    ],
+    [
+     "Vineyard Boulevard"
+    ],
+    [
+     "Lunalilo Freeway"
+    ],
+    [
+     "H-201"
+    ],
+    [
+     "Kualakai Parkway"
+    ],
+    [
+     "Kamokila Boulevard"
+    ],
+    [
+     "Kalihi Street"
+    ],
+    [
+     "Ala Wai Boulevard",
+     "Ala Wai Blvd"
+    ],
+    [
+     "Kaonohi Street"
+    ],
+    [
+     "Moanalua Road"
+    ],
+    [
+     "Kamehameha IV Road"
+    ],
+    [
+     "Middle Street"
+    ],
+    [
+     "Salt Lake Boulevard",
+     "Salt Lake Blvd"
+    ],
+    [
+     "Kaahumanu Street"
+    ],
+    [
+     "Kaukonahua Road"
+    ],
+    [
+     "Wilikina Drive"
+    ],
+    [
+     "California Avenue"
+    ],
+    [
+     "Meheula Parkway"
+    ],
+    [
+     "Lanikuhana Avenue"
+    ],
+    [
+     "Paiwa Street"
+    ],
+    [
+     "Waipahu Depot Road"
+    ],
+    [
+     "Fort Barrette Road"
+    ],
+    [
+     "Kalaeloa Boulevard"
+    ],
+    [
+     "Makakilo Drive"
+    ],
+    [
+     "Hawaii Kai Drive"
+    ],
+    [
+     "Lunalilo Home Road"
+    ],
+    [
+     "Keolu Drive"
+    ],
+    [
+     "Mokapu Boulevard"
+    ],
+    [
+     "Kaneohe Bay Drive"
+    ],
+    [
+     "Kawainui Street"
+    ],
+    [
+     "Round Top Drive"
+    ],
+    [
+     "Tantalus Drive"
+    ],
+    [
+     "Nuuanu Avenue"
+    ],
+    [
+     "Atkinson Drive"
+    ],
+    [
+     "Piikoi Street"
+    ],
+    [
+     "Kinau Street"
+    ],
+    [
+     "Young Street"
+    ],
+    [
+     "Date Street"
+    ],
+    [
+     "Kaimuki Avenue"
+    ],
+    [
+     "Diamond Head Road"
+    ],
+    [
+     "Monsarrat Avenue"
+    ],
+    [
+     "Kahala Avenue"
+    ]
+   ]
+  },
+  {
+   "id": "haw-fish",
+   "cat": "food",
+   "text": "Name a fish or seafood commonly eaten in Hawaii.",
+   "answers": [
+    [
+     "Ahi",
+     "tuna",
+     "yellowfin"
+    ],
+    [
+     "Mahi mahi",
+     "mahimahi",
+     "mahi"
+    ],
+    [
+     "Ono",
+     "wahoo"
+    ],
+    [
+     "Opakapaka",
+     "pink snapper"
+    ],
+    [
+     "Aku",
+     "skipjack"
+    ],
+    [
+     "Salmon"
+    ],
+    [
+     "Shrimp",
+     "Kahuku shrimp"
+    ],
+    [
+     "Tako",
+     "octopus",
+     "he'e"
+    ],
+    [
+     "Opihi",
+     "'opihi",
+     "limpet"
+    ],
+    [
+     "Onaga",
+     "red snapper"
+    ],
+    [
+     "Uku",
+     "gray snapper"
+    ],
+    [
+     "Ulua",
+     "giant trevally"
+    ],
+    [
+     "Papio"
+    ],
+    [
+     "Moi",
+     "Pacific threadfin"
+    ],
+    [
+     "Opah",
+     "moonfish"
+    ],
+    [
+     "Hapuupuu",
+     "hapu'upu'u",
+     "grouper"
+    ],
+    [
+     "Kajiki",
+     "marlin",
+     "blue marlin",
+     "a'u"
+    ],
+    [
+     "Butterfish",
+     "black cod"
+    ],
+    [
+     "Monchong"
+    ],
+    [
+     "Opelu",
+     "'opelu",
+     "mackerel scad"
+    ],
+    [
+     "Akule",
+     "bigeye scad"
+    ],
+    [
+     "Limu",
+     "seaweed"
+    ],
+    [
+     "Ogo"
+    ],
+    [
+     "Crab",
+     "Kona crab",
+     "Samoan crab"
+    ],
+    [
+     "Lobster",
+     "spiny lobster"
+    ],
+    [
+     "Clams"
+    ],
+    [
+     "Squid",
+     "calamari"
+    ],
+    [
+     "Aholehole"
+    ],
+    [
+     "Menpachi",
+     "u'u",
+     "soldierfish"
+    ],
+    [
+     "Weke",
+     "goatfish"
+    ],
+    [
+     "Kumu"
+    ],
+    [
+     "Mullet",
+     "ama'ama"
+    ],
+    [
+     "Milkfish",
+     "awa"
+    ],
+    [
+     "Nairagi",
+     "striped marlin"
+    ],
+    [
+     "Shutome",
+     "swordfish",
+     "broadbill"
+    ],
+    [
+     "Kampachi",
+     "kahala",
+     "amberjack"
+    ],
+    [
+     "Tilapia"
+    ],
+    [
+     "Sea urchin",
+     "wana",
+     "uni"
+    ],
+    [
+     "Bigeye tuna",
+     "bigeye"
+    ],
+    [
+     "Albacore",
+     "tombo"
+    ],
+    [
+     "Escolar"
+    ],
+    [
+     "Taape"
+    ],
+    [
+     "Toau"
+    ],
+    [
+     "Roi",
+     "peacock grouper"
+    ],
+    [
+     "Kole"
+    ],
+    [
+     "Manini"
+    ],
+    [
+     "Palani"
+    ],
+    [
+     "Uhu",
+     "parrotfish"
+    ],
+    [
+     "Nenue",
+     "rudderfish"
+    ],
+    [
+     "Lai",
+     "leatherback"
+    ],
+    [
+     "Opae",
+     "opae ula",
+     "shrimp opae"
+    ],
+    [
+     "Hihiwai"
+    ],
+    [
+     "Ina",
+     "sea urchin ina"
+    ]
+   ]
+  },
+  {
+   "id": "haw-fruit",
+   "cat": "food",
+   "text": "Name a fruit grown in Hawaii.",
+   "answers": [
+    "Pineapple",
+    "Papaya",
+    "Mango",
+    "Banana",
+    "Coconut",
+    "Guava",
+    [
+     "Lilikoi",
+     "liliko'i",
+     "passion fruit"
+    ],
+    "Lychee",
+    "Rambutan",
+    [
+     "Starfruit",
+     "carambola"
+    ],
+    [
+     "Dragon fruit",
+     "pitaya"
+    ],
+    "Avocado",
+    [
+     "Breadfruit",
+     "ulu",
+     "'ulu"
+    ],
+    [
+     "Mountain apple",
+     "ohia ai"
+    ],
+    "Longan",
+    "Soursop",
+    "Jackfruit",
+    "Noni",
+    "Calamansi",
+    [
+     "Surinam cherry"
+    ],
+    [
+     "Poha berry",
+     "poha",
+     "cape gooseberry"
+    ],
+    [
+     "Strawberry guava",
+     "waiawi",
+     "waiawī"
+    ],
+    "Macadamia nut",
+    [
+     "Coffee cherry",
+     "coffee"
+    ],
+    [
+     "Orange",
+     "Ka'u orange"
+    ],
+    "Tangerine",
+    "Pomelo",
+    "Mangosteen",
+    [
+     "Cacao"
+    ],
+    [
+     "Egg fruit",
+     "canistel"
+    ],
+    [
+     "White sapote"
+    ],
+    [
+     "Chico",
+     "sapodilla"
+    ],
+    "Atemoya",
+    "Cherimoya",
+    [
+     "Ohelo berry",
+     "ohelo"
+    ],
+    "Jaboticaba",
+    "Abiu",
+    "Acerola",
+    [
+     "Ice cream bean",
+     "inga"
+    ],
+    "Loquat",
+    "Fig",
+    "Tamarind",
+    "Persimmon",
+    "Grapes",
+    "Lime",
+    "Lemon",
+    "Watermelon",
+    "Durian",
+    "Strawberry",
+    "Kumquat",
+    "Pomegranate",
+    "Mulberry",
+    "Blackberry",
+    "Cantaloupe",
+    "Melon",
+    "Wi apple",
+    "Java plum",
+    "Apple banana",
+    "Ice cream banana",
+    "Bilimbi",
+    "Sugar apple",
+    "Miracle fruit",
+    "Pulasan",
+    "Langsat",
+    "Santol",
+    "Marang",
+    "Rollinia",
+    "Grumichama",
+    "Pitanga",
+    "Natal plum",
+    "Jamun",
+    "Cashew apple",
+    "Tahitian lime",
+    "Meyer lemon"
+   ]
+  },
+  {
+   "id": "haw-animal",
+   "cat": "everyday",
+   "text": "Name an animal you might see in Hawaii.",
+   "answers": [
+    [
+     "Green sea turtle",
+     "honu",
+     "sea turtle",
+     "turtle"
+    ],
+    [
+     "Nene",
+     "Hawaiian goose"
+    ],
+    [
+     "Hawaiian monk seal",
+     "monk seal",
+     "seal"
+    ],
+    [
+     "Humpback whale",
+     "whale"
+    ],
+    [
+     "Mongoose"
+    ],
+    [
+     "Gecko",
+     "mo'o"
+    ],
+    [
+     "Myna",
+     "mynah bird"
+    ],
+    [
+     "Chicken",
+     "wild chicken",
+     "rooster"
+    ],
+    [
+     "Spinner dolphin",
+     "dolphin"
+    ],
+    [
+     "Coqui frog",
+     "coqui"
+    ],
+    [
+     "Cardinal",
+     "red-crested cardinal"
+    ],
+    [
+     "Zebra dove",
+     "dove"
+    ],
+    [
+     "Pigeon"
+    ],
+    [
+     "Feral pig",
+     "wild pig",
+     "pua'a"
+    ],
+    [
+     "Goat"
+    ],
+    [
+     "Axis deer",
+     "deer"
+    ],
+    [
+     "Pueo",
+     "Hawaiian owl",
+     "owl"
+    ],
+    [
+     "Io",
+     "Hawaiian hawk",
+     "'io"
+    ],
+    [
+     "Albatross",
+     "Laysan albatross",
+     "moli"
+    ],
+    [
+     "Kolea",
+     "Pacific golden plover",
+     "plover"
+    ],
+    [
+     "Apapane",
+     "'apapane"
+    ],
+    [
+     "Iiwi",
+     "'i'iwi"
+    ],
+    [
+     "Amakihi",
+     "'amakihi"
+    ],
+    [
+     "Elepaio",
+     "'elepaio"
+    ],
+    [
+     "Manta ray",
+     "manta"
+    ],
+    [
+     "Tiger shark",
+     "shark"
+    ],
+    [
+     "Hawaiian hoary bat",
+     "ope'ape'a",
+     "bat"
+    ],
+    [
+     "Humuhumunukunukuapuaa",
+     "humuhumu",
+     "reef triggerfish"
+    ],
+    [
+     "Yellow tang"
+    ],
+    [
+     "Moorish idol"
+    ],
+    [
+     "Octopus",
+     "he'e"
+    ],
+    [
+     "Centipede"
+    ],
+    [
+     "Cockroach",
+     "B-52"
+    ],
+    [
+     "Cane toad",
+     "toad",
+     "bufo"
+    ],
+    [
+     "Anole"
+    ],
+    [
+     "Jackson's chameleon",
+     "chameleon"
+    ],
+    [
+     "Feral cat",
+     "cat"
+    ],
+    [
+     "Dog",
+     "poi dog"
+    ],
+    [
+     "Horse"
+    ],
+    [
+     "Cattle",
+     "cow"
+    ],
+    [
+     "Frigatebird",
+     "iwa"
+    ],
+    [
+     "White tern",
+     "manu-o-ku"
+    ],
+    [
+     "Red-footed booby",
+     "booby"
+    ],
+    [
+     "Shearwater",
+     "wedge-tailed shearwater",
+     "'ua'u kani"
+    ],
+    [
+     "Hawaiian stilt",
+     "ae'o"
+    ],
+    [
+     "Hawaiian coot",
+     "'alae ke'oke'o"
+    ],
+    [
+     "Cattle egret",
+     "egret"
+    ],
+    [
+     "Rat"
+    ],
+    [
+     "Spotted eagle ray",
+     "eagle ray"
+    ],
+    [
+     "Moray eel",
+     "puhi",
+     "eel"
+    ],
+    [
+     "Reef shark",
+     "whitetip reef shark",
+     "blacktip reef shark"
+    ],
+    [
+     "Box jellyfish",
+     "jellyfish"
+    ],
+    [
+     "Portuguese man o' war",
+     "man o war"
+    ],
+    [
+     "Sea urchin"
+    ],
+    [
+     "Hawaiian crow",
+     "'alala"
+    ],
+    [
+     "Hawaiian duck",
+     "koloa"
+    ],
+    [
+     "Java sparrow"
+    ],
+    [
+     "Common waxbill"
+    ],
+    [
+     "Bulbul",
+     "red-vented bulbul"
+    ],
+    [
+     "Mouflon sheep",
+     "mouflon"
+    ],
+    [
+     "Wallaby",
+     "brush-tailed rock-wallaby"
+    ],
+    [
+     "Parrotfish",
+     "uhu"
+    ],
+    [
+     "Butterflyfish"
+    ],
+    [
+     "Pufferfish",
+     "puffer"
+    ],
+    [
+     "Bottlenose dolphin"
+    ],
+    [
+     "Pilot whale"
+    ],
+    [
+     "False killer whale"
+    ],
+    [
+     "Hammerhead shark",
+     "hammerhead"
+    ],
+    [
+     "Kamehameha butterfly"
+    ],
+    [
+     "Happy face spider"
+    ]
+   ]
+  },
+  {
+   "id": "haw-flower-plant",
+   "cat": "everyday",
+   "text": "Name a flower, tree or plant common in Hawaii.",
+   "answers": [
+    "Hibiscus",
+    "Plumeria",
+    "Orchid",
+    "Bird of paradise",
+    "Anthurium",
+    [
+     "Ti leaf",
+     "ti",
+     "ki"
+    ],
+    "Protea",
+    [
+     "Ginger",
+     "red ginger",
+     "torch ginger",
+     "white ginger"
+    ],
+    "Heliconia",
+    [
+     "Pikake",
+     "jasmine"
+    ],
+    "Tuberose",
+    [
+     "Puakenikeni",
+     "pua kenikeni"
+    ],
+    [
+     "Ilima",
+     "'ilima"
+    ],
+    [
+     "Lehua",
+     "ohia lehua",
+     "ohia",
+     "'ohi'a lehua"
+    ],
+    [
+     "Naupaka"
+    ],
+    "Bougainvillea",
+    [
+     "Crown flower"
+    ],
+    [
+     "Kukui",
+     "candlenut"
+    ],
+    "Koa",
+    [
+     "Monkeypod tree",
+     "monkeypod"
+    ],
+    [
+     "Banyan tree",
+     "banyan"
+    ],
+    [
+     "Taro",
+     "kalo"
+    ],
+    [
+     "Palm tree",
+     "palm"
+    ],
+    [
+     "Coconut palm",
+     "coconut tree"
+    ],
+    "Ironwood",
+    "Kiawe",
+    [
+     "Silversword",
+     "Haleakala silversword",
+     "ahinahina"
+    ],
+    "Gardenia",
+    "Maile",
+    [
+     "Hala",
+     "pandanus"
+    ],
+    [
+     "Plumeria tree"
+    ],
+    [
+     "Shower tree",
+     "rainbow shower tree"
+    ],
+    [
+     "Jacaranda"
+    ],
+    [
+     "Royal poinciana",
+     "flame tree"
+    ],
+    [
+     "Lauae fern",
+     "laua'e"
+    ],
+    [
+     "Hapuu fern",
+     "hapu'u",
+     "tree fern"
+    ],
+    [
+     "Uluhe fern",
+     "uluhe"
+    ],
+    [
+     "Sugarcane",
+     "ko"
+    ],
+    [
+     "Pineapple plant"
+    ],
+    [
+     "Noni"
+    ],
+    [
+     "Mamane"
+    ],
+    [
+     "Wiliwili"
+    ],
+    [
+     "Akulikuli"
+    ],
+    [
+     "Spider lily"
+    ],
+    [
+     "Lantana"
+    ],
+    [
+     "Croton"
+    ],
+    [
+     "Mock orange"
+    ],
+    [
+     "Mango tree"
+    ],
+    [
+     "Breadfruit tree",
+     "ulu tree"
+    ],
+    [
+     "Pua aloalo"
+    ],
+    [
+     "Mai'a",
+     "banana plant"
+    ],
+    [
+     "Rainbow eucalyptus"
+    ],
+    [
+     "Norfolk pine"
+    ],
+    [
+     "Lehua mamo"
+    ],
+    [
+     "Akala"
+    ],
+    [
+     "Ohelo"
+    ],
+    [
+     "Plumbago"
+    ],
+    [
+     "Hinahina"
+    ],
+    [
+     "Mokihana"
+    ],
+    [
+     "Lokelani",
+     "rose"
+    ],
+    [
+     "Kaunaoa"
+    ],
+    [
+     "Pukiawe"
+    ],
+    [
+     "Ape"
+    ],
+    [
+     "Kalo"
+    ],
+    [
+     "Ti plant"
+    ],
+    [
+     "Haole koa"
+    ],
+    [
+     "Strawberry guava"
+    ]
+   ]
+  },
+  {
+   "id": "haw-screen",
+   "cat": "everyday",
+   "text": "Name a TV show or movie set in Hawaii.",
+   "answers": [
+    [
+     "Hawaii Five-0",
+     "Hawaii Five-O",
+     "Hawaii 5-0",
+     "Five-O"
+    ],
+    [
+     "Lilo & Stitch",
+     "Lilo and Stitch"
+    ],
+    [
+     "Magnum, P.I.",
+     "Magnum PI",
+     "Magnum"
+    ],
+    [
+     "50 First Dates",
+     "Fifty First Dates"
+    ],
+    [
+     "Blue Hawaii"
+    ],
+    [
+     "The Descendants"
+    ],
+    [
+     "Forgetting Sarah Marshall"
+    ],
+    [
+     "Blue Crush"
+    ],
+    [
+     "The White Lotus",
+     "White Lotus"
+    ],
+    [
+     "Pearl Harbor"
+    ],
+    [
+     "From Here to Eternity"
+    ],
+    [
+     "Soul Surfer"
+    ],
+    [
+     "Aloha"
+    ],
+    [
+     "Just Go with It"
+    ],
+    [
+     "Dog the Bounty Hunter"
+    ],
+    [
+     "Baywatch Hawaii",
+     "Baywatch: Hawaii"
+    ],
+    [
+     "North Shore"
+    ],
+    [
+     "Doogie Kamealoha, M.D.",
+     "Doogie Kamealoha"
+    ],
+    [
+     "Rescue: HI-Surf",
+     "Rescue HI-Surf"
+    ],
+    [
+     "Chief of War"
+    ],
+    [
+     "Battleship"
+    ],
+    [
+     "Tora! Tora! Tora!",
+     "Tora Tora Tora"
+    ],
+    [
+     "Hawaii"
+    ],
+    [
+     "Paradise, Hawaiian Style",
+     "Paradise Hawaiian Style"
+    ],
+    [
+     "Gidget Goes Hawaiian"
+    ],
+    [
+     "Hawaiian Eye"
+    ],
+    [
+     "One West Waikiki"
+    ],
+    [
+     "Lilo & Stitch: The Series",
+     "Lilo and Stitch The Series"
+    ],
+    [
+     "Stitch! The Movie"
+    ],
+    [
+     "Leroy & Stitch"
+    ],
+    [
+     "Diamond Head"
+    ],
+    [
+     "Honeymoon in Vegas"
+    ],
+    [
+     "Jake and the Fatman"
+    ],
+    [
+     "The Byrds of Paradise"
+    ],
+    [
+     "Punch-Drunk Love"
+    ],
+    [
+     "Elvis: Aloha from Hawaii"
+    ],
+    [
+     "In Harm's Way"
+    ],
+    [
+     "Waikiki Wedding"
+    ],
+    [
+     "Princess Kaiulani"
+    ],
+    [
+     "Picture Bride"
+    ],
+    [
+     "The Hawaiians"
+    ],
+    [
+     "NCIS: Hawaii",
+     "NCIS Hawaii"
+    ]
+   ]
+  },
+  {
+   "id": "haw-island-nickname",
+   "cat": "places",
+   "text": "Name a nickname of one of the Hawaiian islands (like \"The Valley Isle\").",
+   "answers": [
+    [
+     "The Big Island",
+     "Big Island"
+    ],
+    [
+     "The Gathering Place",
+     "Gathering Place"
+    ],
+    [
+     "The Valley Isle",
+     "Valley Isle"
+    ],
+    [
+     "The Garden Isle",
+     "Garden Isle"
+    ],
+    [
+     "The Friendly Isle",
+     "Friendly Isle"
+    ],
+    [
+     "The Pineapple Isle",
+     "Pineapple Isle",
+     "Pineapple Island"
+    ],
+    [
+     "The Forbidden Isle",
+     "Forbidden Isle",
+     "Forbidden Island"
+    ],
+    [
+     "The Orchid Isle",
+     "Orchid Isle"
+    ],
+    [
+     "The Volcano Isle",
+     "Volcano Isle"
+    ],
+    [
+     "The Private Isle",
+     "Private Isle"
+    ],
+    [
+     "The Target Isle",
+     "Target Isle"
+    ],
+    [
+     "The Heart of Hawaii"
+    ],
+    [
+     "The Most Hawaiian Island"
+    ],
+    [
+     "The Island of Hawaii"
+    ]
+   ]
+  },
+  {
+   "id": "haw-event",
+   "cat": "everyday",
+   "text": "Name a yearly event or holiday people in Hawaii look forward to.",
+   "answers": [
+    [
+     "Merrie Monarch Festival",
+     "Merrie Monarch"
+    ],
+    [
+     "Lei Day"
+    ],
+    [
+     "Aloha Festivals",
+     "Aloha Week"
+    ],
+    [
+     "Honolulu Marathon"
+    ],
+    [
+     "Prince Kuhio Day",
+     "Kuhio Day"
+    ],
+    [
+     "King Kamehameha Day",
+     "Kamehameha Day"
+    ],
+    [
+     "Statehood Day",
+     "Admission Day"
+    ],
+    [
+     "The Eddie",
+     "Eddie Aikau Invitational",
+     "Eddie Aikau Big Wave Invitational"
+    ],
+    [
+     "Pipe Masters",
+     "Billabong Pipe Masters"
+    ],
+    [
+     "Vans Triple Crown",
+     "Triple Crown of Surfing"
+    ],
+    [
+     "Ironman World Championship",
+     "Ironman",
+     "Kona Ironman"
+    ],
+    [
+     "Sony Open"
+    ],
+    [
+     "Hawaii Bowl"
+    ],
+    [
+     "Honolulu Festival"
+    ],
+    [
+     "Okinawan Festival"
+    ],
+    [
+     "Bon dance",
+     "Obon",
+     "Bon Odori"
+    ],
+    [
+     "Chinese New Year"
+    ],
+    [
+     "Punahou Carnival"
+    ],
+    [
+     "Hawaii State Farm Fair",
+     "State Farm Fair"
+    ],
+    [
+     "50th State Fair",
+     "State Fair"
+    ],
+    [
+     "Duke's OceanFest"
+    ],
+    [
+     "Kona Coffee Cultural Festival",
+     "Kona Coffee Festival"
+    ],
+    [
+     "Maui County Fair"
+    ],
+    [
+     "Molokai Hoe"
+    ],
+    [
+     "Na Wahine O Ke Kai"
+    ],
+    [
+     "Lantern Floating",
+     "Lantern Floating Hawaii"
+    ],
+    [
+     "Waikiki Spam Jam",
+     "Spam Jam"
+    ],
+    [
+     "Hawaii International Film Festival",
+     "HIFF"
+    ],
+    [
+     "The Sentry",
+     "Sentry Tournament of Champions"
+    ],
+    [
+     "Diamond Head Classic"
+    ],
+    [
+     "Great Aloha Run"
+    ],
+    [
+     "Pan-Pacific Festival"
+    ],
+    [
+     "Honolulu City Lights"
+    ],
+    [
+     "New Year's fireworks",
+     "New Year's Eve fireworks"
+    ],
+    [
+     "Fourth of July fireworks"
+    ],
+    [
+     "Kamehameha Day parade"
+    ],
+    [
+     "Aloha Festivals Floral Parade",
+     "Floral Parade"
+    ],
+    [
+     "Prince Lot Hula Festival"
+    ],
+    [
+     "Queen Liliuokalani Keiki Hula Competition"
+    ],
+    [
+     "Ukulele Festival",
+     "Ukulele Picnic"
+    ],
+    [
+     "Hawaii Food & Wine Festival"
+    ],
+    [
+     "Kauai Mokihana Festival"
+    ],
+    [
+     "Maui Film Festival"
+    ],
+    [
+     "Hilo Orchid Show"
+    ],
+    [
+     "Duke Kahanamoku Challenge"
+    ],
+    [
+     "Turtle Bay Triathlon"
+    ],
+    [
+     "Xterra"
+    ],
+    [
+     "Haleiwa Arts Festival"
+    ],
+    [
+     "Korean Festival"
+    ],
+    [
+     "Filipino Fiesta"
+    ],
+    [
+     "Easter Sunrise Service at Punchbowl"
+    ],
+    [
+     "Girls' Day"
+    ],
+    [
+     "Boys' Day"
+    ],
+    [
+     "May Day"
+    ],
+    [
+     "Kaimuki Christmas Parade"
+    ],
+    [
+     "Waikiki Holiday Parade"
+    ],
+    [
+     "Honolulu Pride",
+     "Pride Parade"
+    ]
+   ]
+  },
+  {
+   "id": "haw-oahu-landmark",
+   "cat": "places",
+   "text": "Name a landmark or attraction on Oahu.",
+   "answers": [
+    [
+     "Diamond Head",
+     "Leahi"
+    ],
+    [
+     "Pearl Harbor",
+     "USS Arizona Memorial",
+     "Arizona Memorial"
+    ],
+    [
+     "Hanauma Bay"
+    ],
+    [
+     "Iolani Palace",
+     "'Iolani Palace"
+    ],
+    [
+     "Aloha Tower"
+    ],
+    [
+     "Waikiki"
+    ],
+    [
+     "Dole Plantation"
+    ],
+    [
+     "Polynesian Cultural Center",
+     "PCC"
+    ],
+    [
+     "Koko Head stairs",
+     "Koko Head",
+     "Koko Crater Trail"
+    ],
+    [
+     "Makapuu Lighthouse",
+     "Makapuu Point Lighthouse"
+    ],
+    [
+     "Pali Lookout",
+     "Nuuanu Pali Lookout"
+    ],
+    [
+     "Byodo-In Temple",
+     "Byodo In"
+    ],
+    [
+     "Kualoa Ranch"
+    ],
+    [
+     "Manoa Falls"
+    ],
+    [
+     "Halona Blowhole",
+     "Blowhole"
+    ],
+    [
+     "Lanikai Pillbox",
+     "Pillbox",
+     "Lanikai Pillboxes"
+    ],
+    [
+     "Haiku Stairs",
+     "Stairway to Heaven"
+    ],
+    [
+     "Bishop Museum"
+    ],
+    [
+     "Honolulu Zoo"
+    ],
+    [
+     "Waikiki Aquarium"
+    ],
+    [
+     "Sea Life Park"
+    ],
+    [
+     "Wet'n'Wild Hawaii",
+     "Wet n Wild"
+    ],
+    [
+     "Punchbowl Cemetery",
+     "Punchbowl",
+     "National Memorial Cemetery of the Pacific"
+    ],
+    [
+     "Chinatown"
+    ],
+    [
+     "Kakaako murals",
+     "Pow Wow murals"
+    ],
+    [
+     "Foster Botanical Garden"
+    ],
+    [
+     "Waimea Valley"
+    ],
+    [
+     "Turtle Bay"
+    ],
+    [
+     "Laie Hawaii Temple",
+     "Laie Temple"
+    ],
+    [
+     "Ko Olina"
+    ],
+    [
+     "Aulani"
+    ],
+    [
+     "Hawaii Convention Center"
+    ],
+    [
+     "Aloha Stadium"
+    ],
+    [
+     "Neal Blaisdell Center",
+     "Blaisdell",
+     "Blaisdell Center"
+    ],
+    [
+     "Kapiolani Park"
+    ],
+    [
+     "Waikiki Shell"
+    ],
+    [
+     "Royal Hawaiian Hotel",
+     "Pink Palace"
+    ],
+    [
+     "Duke Kahanamoku statue",
+     "Duke statue"
+    ],
+    [
+     "Magic Island"
+    ],
+    [
+     "Tantalus Lookout",
+     "Puu Ualakaa"
+    ],
+    [
+     "Mokulua Islands",
+     "Mokes",
+     "Mokuluas"
+    ],
+    [
+     "Chinaman's Hat",
+     "Mokolii"
+    ],
+    [
+     "Hoomaluhia Botanical Garden",
+     "Ho'omaluhia"
+    ],
+    [
+     "Kaena Point"
+    ],
+    [
+     "Shark's Cove"
+    ],
+    [
+     "Waimea Bay"
+    ],
+    [
+     "Hawaii State Capitol",
+     "State Capitol"
+    ],
+    [
+     "Washington Place"
+    ],
+    [
+     "Kawaiahao Church"
+    ],
+    [
+     "King Kamehameha Statue",
+     "Kamehameha statue"
+    ],
+    [
+     "Battleship Missouri",
+     "USS Missouri",
+     "Mighty Mo"
+    ],
+    [
+     "USS Bowfin"
+    ],
+    [
+     "Pearl Harbor Aviation Museum"
+    ],
+    [
+     "Ala Moana Center"
+    ],
+    [
+     "International Market Place"
+    ],
+    [
+     "Honolulu Museum of Art",
+     "HoMA"
+    ],
+    [
+     "Lyon Arboretum"
+    ],
+    [
+     "Spitting Cave"
+    ],
+    [
+     "China Walls"
+    ],
+    [
+     "Olomana"
+    ],
+    [
+     "Kailua Beach"
+    ],
+    [
+     "Haleiwa town"
+    ],
+    [
+     "Matsumoto Shave Ice"
+    ],
+    [
+     "Dole Cannery"
+    ],
+    [
+     "Hawaii Theatre"
+    ],
+    [
+     "Doris Duke's Shangri La",
+     "Shangri La"
+    ],
+    [
+     "Queen Emma Summer Palace"
+    ],
+    [
+     "Moana Surfrider"
+    ],
+    [
+     "Hilton Hawaiian Village"
+    ],
+    [
+     "Waikiki Natatorium",
+     "Natatorium"
+    ],
+    [
+     "Ala Wai Canal"
+    ],
+    [
+     "Aloha Stadium Swap Meet"
+    ],
+    [
+     "Hawaii Plantation Village"
+    ],
+    [
+     "Kaneohe Sandbar",
+     "Sandbar",
+     "Ahu o Laka"
+    ],
+    [
+     "Kualoa Regional Park"
+    ],
+    [
+     "Waimanalo Bay"
+    ],
+    [
+     "Pearlridge"
+    ],
+    [
+     "Pu'u o Mahuka Heiau"
+    ]
+   ]
+  },
+  {
+   "id": "haw-surf-spot",
+   "cat": "places",
+   "text": "Name a surf spot in Hawaii.",
+   "answers": [
+    [
+     "Pipeline",
+     "Banzai Pipeline",
+     "Pipe"
+    ],
+    [
+     "Sunset Beach",
+     "Sunset"
+    ],
+    [
+     "Waimea Bay",
+     "Waimea"
+    ],
+    [
+     "Jaws",
+     "Peahi",
+     "Pe'ahi"
+    ],
+    [
+     "Haleiwa",
+     "Hale'iwa"
+    ],
+    [
+     "Makaha"
+    ],
+    [
+     "Queens",
+     "Queen's"
+    ],
+    [
+     "Canoes"
+    ],
+    [
+     "Ala Moana Bowls",
+     "Bowls"
+    ],
+    [
+     "Diamond Head",
+     "Cliffs"
+    ],
+    [
+     "Sandy Beach",
+     "Sandys",
+     "Sandy's"
+    ],
+    [
+     "Velzyland",
+     "V-Land"
+    ],
+    [
+     "Rocky Point"
+    ],
+    [
+     "Off the Wall"
+    ],
+    [
+     "Backdoor"
+    ],
+    [
+     "Laniakea",
+     "Lani's"
+    ],
+    [
+     "Chun's Reef",
+     "Chuns"
+    ],
+    [
+     "Honolua Bay",
+     "Honolua"
+    ],
+    [
+     "Hookipa",
+     "Ho'okipa"
+    ],
+    [
+     "Tonggs"
+    ],
+    [
+     "Kewalos",
+     "Kewalo Basin"
+    ],
+    [
+     "Point Panic"
+    ],
+    [
+     "Makapuu",
+     "Makapu'u"
+    ],
+    [
+     "Publics"
+    ],
+    [
+     "Threes",
+     "Number Threes"
+    ],
+    [
+     "Kaisers"
+    ],
+    [
+     "Concessions"
+    ],
+    [
+     "Pops",
+     "Populars"
+    ],
+    [
+     "Rockpiles"
+    ],
+    [
+     "Log Cabins"
+    ],
+    [
+     "Gas Chambers"
+    ],
+    [
+     "Ehukai"
+    ],
+    [
+     "Hanalei Bay",
+     "Hanalei"
+    ],
+    [
+     "Pine Trees"
+    ],
+    [
+     "Lahaina Harbor",
+     "Lahaina Breakwall",
+     "Breakwall"
+    ],
+    [
+     "Waikiki"
+    ],
+    [
+     "Leftovers"
+    ],
+    [
+     "Phantoms"
+    ],
+    [
+     "Outside Log Cabins"
+    ],
+    [
+     "Himalayas"
+    ],
+    [
+     "Avalanche"
+    ],
+    [
+     "Pupukea"
+    ],
+    [
+     "Puaena Point"
+    ],
+    [
+     "Turtle Bay"
+    ],
+    [
+     "Kammieland",
+     "Kammie's"
+    ],
+    [
+     "Mokuleia"
+    ],
+    [
+     "Yokohama",
+     "Yokes"
+    ],
+    [
+     "Maili Point"
+    ],
+    [
+     "Tracks"
+    ],
+    [
+     "Kahe Point",
+     "Electric Beach"
+    ],
+    [
+     "Ewa Beach"
+    ],
+    [
+     "White Plains"
+    ],
+    [
+     "Barbers Point"
+    ],
+    [
+     "Suis",
+     "Suicides"
+    ],
+    [
+     "Castles"
+    ],
+    [
+     "Pounders"
+    ],
+    [
+     "Kanaha"
+    ],
+    [
+     "Pavilions",
+     "Pavils"
+    ],
+    [
+     "Tunnels"
+    ],
+    [
+     "PK's",
+     "PKs"
+    ],
+    [
+     "Polihale"
+    ],
+    [
+     "Majors Bay",
+     "Majors"
+    ],
+    [
+     "Kahului Harbor"
+    ],
+    [
+     "Honolii",
+     "Honoli'i"
+    ],
+    [
+     "Banyans"
+    ],
+    [
+     "Kua Bay"
+    ],
+    [
+     "Hapuna"
+    ]
+   ]
+  },
+  {
+   "id": "haw-airport",
+   "cat": "places",
+   "text": "Name an airport in Hawaii.",
+   "answers": [
+    [
+     "Daniel K. Inouye International Airport",
+     "Honolulu International Airport",
+     "Honolulu Airport",
+     "HNL",
+     "Inouye Airport"
+    ],
+    [
+     "Kahului Airport",
+     "OGG",
+     "Kahului"
+    ],
+    [
+     "Kona International Airport",
+     "Kona Airport",
+     "KOA",
+     "Ellison Onizuka Kona International Airport"
+    ],
+    [
+     "Lihue Airport",
+     "LIH",
+     "Lihue"
+    ],
+    [
+     "Hilo International Airport",
+     "Hilo Airport",
+     "ITO"
+    ],
+    [
+     "Molokai Airport",
+     "MKK",
+     "Hoolehua Airport"
+    ],
+    [
+     "Lanai Airport",
+     "LNY"
+    ],
+    [
+     "Kapalua Airport",
+     "JHM",
+     "West Maui Airport"
+    ],
+    [
+     "Dillingham Airfield",
+     "Dillingham"
+    ],
+    [
+     "Kalaeloa Airport",
+     "John Rodgers Field",
+     "Kalaeloa"
+    ],
+    [
+     "Hana Airport",
+     "HNM"
+    ],
+    [
+     "Waimea-Kohala Airport",
+     "Kamuela Airport",
+     "MUE"
+    ],
+    [
+     "Kalaupapa Airport",
+     "LUP"
+    ],
+    [
+     "Wheeler Army Airfield",
+     "Wheeler"
+    ],
+    [
+     "Hickam Field",
+     "Hickam",
+     "Joint Base Pearl Harbor-Hickam"
+    ],
+    [
+     "Marine Corps Air Station Kaneohe Bay",
+     "MCAS Kaneohe"
+    ],
+    [
+     "Port Allen Airport"
+    ],
+    [
+     "Upolu Airport"
+    ],
+    [
+     "Barking Sands",
+     "Pacific Missile Range Facility"
+    ],
+    [
+     "Bradshaw Army Airfield"
+    ],
+    [
+     "Princeville Airport"
+    ]
+   ]
+  },
+  {
+   "id": "haw-college",
+   "cat": "schools",
+   "text": "Name a college or university in Hawaii.",
+   "answers": [
+    [
+     "University of Hawaii at Manoa",
+     "UH Manoa",
+     "UH",
+     "University of Hawaii",
+     "Manoa"
+    ],
+    [
+     "Hawaii Pacific University",
+     "HPU"
+    ],
+    [
+     "Chaminade University",
+     "Chaminade"
+    ],
+    [
+     "BYU-Hawaii",
+     "BYU Hawaii",
+     "Brigham Young University-Hawaii"
+    ],
+    [
+     "University of Hawaii at Hilo",
+     "UH Hilo"
+    ],
+    [
+     "University of Hawaii - West Oahu",
+     "UH West Oahu",
+     "UHWO"
+    ],
+    [
+     "Kapiolani Community College",
+     "KCC",
+     "Kapiolani CC"
+    ],
+    [
+     "Leeward Community College",
+     "Leeward CC",
+     "Leeward"
+    ],
+    [
+     "Windward Community College",
+     "Windward CC",
+     "WCC"
+    ],
+    [
+     "Honolulu Community College",
+     "Honolulu CC",
+     "HCC"
+    ],
+    [
+     "Kauai Community College",
+     "Kauai CC"
+    ],
+    [
+     "Hawaii Community College",
+     "Hawaii CC"
+    ],
+    [
+     "University of Hawaii Maui College",
+     "UH Maui College",
+     "Maui College",
+     "Maui Community College"
+    ],
+    [
+     "Hawaii Tokai International College",
+     "Hawaii Tokai"
+    ],
+    [
+     "Pacific Rim Christian University"
+    ],
+    [
+     "University of the Nations"
+    ],
+    [
+     "John A. Burns School of Medicine",
+     "JABSOM"
+    ],
+    [
+     "William S. Richardson School of Law",
+     "UH Law School"
+    ],
+    [
+     "Shidler College of Business",
+     "Shidler"
+    ],
+    [
+     "Travel Industry Management School",
+     "TIM School"
+    ]
+   ]
+  }
+ ]
+}

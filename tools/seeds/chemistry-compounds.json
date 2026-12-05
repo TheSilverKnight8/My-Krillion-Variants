@@ -1,0 +1,910 @@
+{
+ "note": "Hand-written compound and molecule prompts. Answers listed most-guessed first (model-estimated). wikiAuto: the answer name is taken as its Wikipedia title unless 'wiki' is given.",
+ "vocab": [
+  "Water",
+  "Salt",
+  "Table salt",
+  "Glucose",
+  "Ethanol",
+  "Methane",
+  "Carbon dioxide",
+  "Ammonia",
+  "Benzene",
+  "Ozone",
+  "Hydrogen peroxide",
+  "Caffeine",
+  "Aspirin",
+  "Nicotine",
+  "Morphine",
+  "Penicillin",
+  "DNA",
+  "RNA",
+  "ATP",
+  "Chlorophyll",
+  "Hemoglobin",
+  "Insulin",
+  "Cholesterol",
+  "Urea",
+  "Sodium chloride"
+ ],
+ "prompts": [
+  {
+   "id": "chem-acid",
+   "cat": "compounds",
+   "text": "Name an acid.",
+   "wikiAuto": true,
+   "answers": [
+    "Hydrochloric acid",
+    "Sulfuric acid",
+    "Citric acid",
+    "Acetic acid",
+    "Nitric acid",
+    "Lactic acid",
+    "Carbonic acid",
+    "Ascorbic acid",
+    "Phosphoric acid",
+    "Hydrofluoric acid",
+    "Formic acid",
+    [
+     "Deoxyribonucleic acid",
+     "DNA"
+    ],
+    [
+     "Ribonucleic acid",
+     "RNA"
+    ],
+    "Amino acid",
+    [
+     "Acetylsalicylic acid",
+     "aspirin"
+    ],
+    "Folic acid",
+    "Boric acid",
+    "Salicylic acid",
+    "Uric acid",
+    "Oxalic acid",
+    "Hydrobromic acid",
+    "Hydroiodic acid",
+    "Perchloric acid",
+    "Benzoic acid",
+    "Malic acid",
+    "Tartaric acid",
+    "Hyaluronic acid",
+    "Glycolic acid",
+    "Butyric acid",
+    "Stearic acid",
+    "Oleic acid",
+    "Palmitic acid",
+    "Sulfurous acid",
+    "Nitrous acid",
+    "Hypochlorous acid",
+    [
+     "Hydrogen cyanide",
+     "Hydrocyanic acid",
+     "prussic acid"
+    ],
+    "Chromic acid",
+    "Fumaric acid",
+    "Succinic acid",
+    "Pyruvic acid",
+    "Glutamic acid",
+    "Aspartic acid",
+    "Fluoroantimonic acid",
+    "Triflic acid",
+    "Picric acid",
+    "Linoleic acid",
+    "Valproic acid",
+    "Tannic acid",
+    "Gamma-Aminobutyric acid",
+    "Arachidonic acid",
+    "Retinoic acid",
+    "Phosphorous acid",
+    [
+     "Hydrogen sulfide",
+     "Hydrosulfuric acid"
+    ],
+    "Silicic acid",
+    "Fluorosulfuric acid",
+    "Chloroacetic acid",
+    "Propionic acid",
+    "Caproic acid",
+    "Lauric acid",
+    "Mandelic acid",
+    "Gallic acid",
+    "Kojic acid",
+    "Lipoic acid",
+    "Abscisic acid",
+    "Gibberellic acid",
+    "Cyanuric acid",
+    "Carboxylic acid",
+    "Fatty acid",
+    "Nucleic acid"
+   ]
+  },
+  {
+   "id": "chem-hydrocarbon",
+   "cat": "compounds",
+   "text": "Name a hydrocarbon.",
+   "wikiAuto": true,
+   "answers": [
+    "Methane",
+    "Propane",
+    "Butane",
+    "Ethane",
+    "Octane",
+    "Benzene",
+    "Hexane",
+    "Pentane",
+    [
+     "Ethylene",
+     "ethene"
+    ],
+    [
+     "Acetylene",
+     "ethyne"
+    ],
+    "Heptane",
+    "Toluene",
+    "Decane",
+    "Nonane",
+    [
+     "Propylene",
+     "propene"
+    ],
+    "Xylene",
+    "Naphthalene",
+    "Cyclohexane",
+    "Isobutane",
+    "Isooctane",
+    "Styrene",
+    [
+     "1,3-Butadiene",
+     "butadiene"
+    ],
+    "Isoprene",
+    "Anthracene",
+    "Cyclopropane",
+    [
+     "Propyne",
+     "methylacetylene"
+    ],
+    [
+     "Butene",
+     "butylene"
+    ],
+    "Limonene",
+    "Squalene",
+    "Pentene",
+    "Hexene",
+    "Cyclobutane",
+    "Cyclopentane",
+    "Cubane",
+    "Neopentane",
+    "Pinene",
+    "Azulene",
+    "Pyrene",
+    "Phenanthrene",
+    "Biphenyl",
+    "Dodecane",
+    "Undecane",
+    "Eicosane",
+    "Cyclooctatetraene",
+    "Adamantane",
+    "Prismane",
+    "Dodecahedrane",
+    "Lycopene",
+    "Beta-Carotene",
+    "Mesitylene",
+    "Cumene",
+    "Ethylbenzene",
+    "Tetracene",
+    "Coronene",
+    "Hexatriacontane"
+   ]
+  },
+  {
+   "id": "chem-alcohol",
+   "cat": "compounds",
+   "text": "Name an alcohol (the chemical kind).",
+   "wikiAuto": true,
+   "answers": [
+    "Ethanol",
+    "Methanol",
+    [
+     "Isopropyl alcohol",
+     "isopropanol",
+     "rubbing alcohol",
+     "2-propanol"
+    ],
+    [
+     "Propanol",
+     "1-propanol",
+     "n-propanol"
+    ],
+    [
+     "Glycerol",
+     "glycerin",
+     "glycerine"
+    ],
+    [
+     "Ethylene glycol",
+     "antifreeze"
+    ],
+    [
+     "Butanol",
+     "butyl alcohol",
+     "1-butanol"
+    ],
+    "Menthol",
+    "Cholesterol",
+    "Sorbitol",
+    "Xylitol",
+    "Propylene glycol",
+    "Mannitol",
+    "Erythritol",
+    [
+     "Benzyl alcohol"
+    ],
+    "Pentanol",
+    "Hexanol",
+    "Octanol",
+    [
+     "Tert-Butyl alcohol",
+     "tert-butanol"
+    ],
+    "Cetyl alcohol",
+    "Retinol",
+    "Geraniol",
+    "Linalool",
+    "Terpineol",
+    "Borneol",
+    "Inositol",
+    "Phytol",
+    "Ethchlorvynol",
+    "Cyclohexanol",
+    "Allyl alcohol",
+    "Lanosterol",
+    "Stearyl alcohol",
+    "Cinnamyl alcohol",
+    "Furfuryl alcohol",
+    "Ergosterol",
+    "Isoamyl alcohol",
+    "Fusel alcohol",
+    "Lauryl alcohol",
+    "Maltitol",
+    "Lactitol",
+    "Arabitol",
+    "Ribitol",
+    "Pentaerythritol",
+    "Calciferol",
+    "Heptanol"
+   ]
+  },
+  {
+   "id": "chem-sugar",
+   "cat": "compounds",
+   "text": "Name a sugar (a specific carbohydrate).",
+   "wikiAuto": true,
+   "answers": [
+    "Glucose",
+    "Fructose",
+    "Sucrose",
+    "Lactose",
+    "Maltose",
+    "Galactose",
+    "Ribose",
+    [
+     "Dextrose"
+    ],
+    "Deoxyribose",
+    "Mannose",
+    "Xylose",
+    "Trehalose",
+    "Arabinose",
+    "Raffinose",
+    "Cellobiose",
+    "Sorbose",
+    "Tagatose",
+    "Allulose",
+    "Isomaltose",
+    "Stachyose",
+    "Erythrose",
+    "Threose",
+    "Ribulose",
+    "Xylulose",
+    "Glyceraldehyde",
+    "Dihydroxyacetone",
+    "Sedoheptulose",
+    "Fucose",
+    "Rhamnose",
+    "Lactulose",
+    "Melibiose",
+    "Turanose",
+    "Kestose",
+    "Isomaltulose",
+    "Altrose",
+    "Gulose",
+    "Idose",
+    "Talose",
+    "Allose",
+    "Lyxose",
+    "Psicose"
+   ]
+  },
+  {
+   "id": "chem-carbon-allotrope",
+   "cat": "compounds",
+   "text": "Name a form (allotrope) of carbon.",
+   "wikiAuto": true,
+   "answers": [
+    "Diamond",
+    "Graphite",
+    "Graphene",
+    [
+     "Fullerene",
+     "buckyball",
+     "buckminsterfullerene",
+     "C60"
+    ],
+    [
+     "Carbon nanotube",
+     "nanotube"
+    ],
+    [
+     "Amorphous carbon"
+    ],
+    "Charcoal",
+    "Lonsdaleite",
+    "Glassy carbon",
+    "Carbon nanofoam",
+    "Q-carbon",
+    "Graphyne",
+    "Cyclocarbon",
+    "Linear acetylenic carbon",
+    "Carbon fiber",
+    "Soot",
+    "Coke (fuel)",
+    "Activated carbon",
+    "Diamond-like carbon",
+    "Carbon nanobud",
+    "Carbon black",
+    "Fullerite",
+    "Schwarzite",
+    "Penta-graphene"
+   ]
+  },
+  {
+   "id": "chem-polymer",
+   "cat": "compounds",
+   "text": "Name a polymer.",
+   "wikiAuto": true,
+   "answers": [
+    [
+     "Polyethylene",
+     "polythene",
+     "HDPE",
+     "LDPE"
+    ],
+    "Nylon",
+    [
+     "Polyvinyl chloride",
+     "PVC"
+    ],
+    "Polystyrene",
+    [
+     "Polypropylene"
+    ],
+    "Polyester",
+    [
+     "Polytetrafluoroethylene",
+     "Teflon",
+     "PTFE"
+    ],
+    [
+     "Polyethylene terephthalate",
+     "PET",
+     "PETE"
+    ],
+    "Kevlar",
+    [
+     "Natural rubber",
+     "rubber",
+     "latex"
+    ],
+    "Silicone",
+    "Polyurethane",
+    [
+     "Poly(methyl methacrylate)",
+     "PMMA",
+     "acrylic",
+     "plexiglass",
+     "Plexiglas",
+     "Lucite"
+    ],
+    "Cellulose",
+    "Starch",
+    [
+     "DNA"
+    ],
+    [
+     "Protein"
+    ],
+    "Polycarbonate",
+    "Bakelite",
+    "Neoprene",
+    [
+     "Acrylonitrile butadiene styrene",
+     "ABS"
+    ],
+    "Chitin",
+    "Lignin",
+    "Spandex",
+    "Rayon",
+    "Epoxy",
+    [
+     "Polylactic acid",
+     "PLA"
+    ],
+    "Glycogen",
+    "Collagen",
+    "Keratin",
+    "Polyacrylamide",
+    "Polyvinyl alcohol",
+    "Polyvinyl acetate",
+    "Polyimide",
+    "Nomex",
+    "Melamine resin",
+    "Polyoxymethylene",
+    "Polysulfone",
+    "Polyisoprene",
+    "Polybutadiene",
+    "Styrene-butadiene",
+    "Gutta-percha",
+    "Silk",
+    "Wool",
+    "Pectin",
+    "Agarose",
+    "Polyglycolic acid",
+    "Dextran",
+    "Inulin",
+    "Polyaniline",
+    "Polyacetylene",
+    "Polyetheretherketone",
+    "Parylene",
+    "Saran (plastic)"
+   ]
+  },
+  {
+   "id": "chem-ionic",
+   "cat": "compounds",
+   "text": "Name an ionic compound (a salt) by its chemical name.",
+   "wikiAuto": true,
+   "answers": [
+    "Sodium chloride",
+    "Potassium chloride",
+    "Calcium carbonate",
+    [
+     "Sodium bicarbonate",
+     "sodium hydrogen carbonate"
+    ],
+    "Calcium chloride",
+    "Magnesium sulfate",
+    "Sodium hydroxide",
+    "Potassium iodide",
+    "Sodium fluoride",
+    "Ammonium nitrate",
+    [
+     "Copper(II) sulfate",
+     "copper sulfate"
+    ],
+    "Silver nitrate",
+    "Potassium nitrate",
+    "Sodium carbonate",
+    "Calcium sulfate",
+    "Lithium carbonate",
+    "Magnesium oxide",
+    "Potassium hydroxide",
+    "Calcium hydroxide",
+    "Sodium nitrate",
+    "Barium sulfate",
+    [
+     "Iron(III) oxide",
+     "iron oxide",
+     "ferric oxide",
+     "rust"
+    ],
+    "Zinc oxide",
+    [
+     "Aluminium oxide",
+     "aluminum oxide",
+     "alumina"
+    ],
+    "Lithium chloride",
+    "Magnesium chloride",
+    "Calcium phosphate",
+    "Sodium sulfate",
+    "Potassium permanganate",
+    "Ammonium chloride",
+    "Sodium hypochlorite",
+    "Calcium oxide",
+    "Potassium chlorate",
+    "Sodium nitrite",
+    "Silver chloride",
+    "Lead(II) nitrate",
+    "Potassium dichromate",
+    "Sodium phosphate",
+    "Calcium fluoride",
+    "Barium chloride",
+    "Strontium chloride",
+    "Cobalt(II) chloride",
+    "Sodium iodide",
+    "Potassium bromide",
+    "Sodium sulfide",
+    "Magnesium hydroxide",
+    "Potassium carbonate",
+    "Ammonium sulfate",
+    "Sodium acetate",
+    "Calcium nitrate",
+    "Iron(II) sulfate",
+    "Zinc sulfate",
+    "Sodium thiosulfate",
+    "Potassium cyanide",
+    "Sodium azide",
+    "Lithium fluoride",
+    "Cesium chloride",
+    "Silver bromide",
+    "Lithium hydroxide",
+    "Sodium borate",
+    "Potassium sulfate",
+    "Copper(II) chloride",
+    "Nickel(II) chloride",
+    "Tin(II) fluoride"
+   ]
+  },
+  {
+   "id": "chem-gas-compound",
+   "cat": "compounds",
+   "text": "Name a compound (not an element) that is a gas at room temperature.",
+   "wikiAuto": true,
+   "answers": [
+    "Carbon dioxide",
+    "Methane",
+    "Carbon monoxide",
+    "Ammonia",
+    [
+     "Nitrous oxide",
+     "laughing gas"
+    ],
+    "Propane",
+    "Butane",
+    [
+     "Hydrogen sulfide"
+    ],
+    "Sulfur dioxide",
+    "Nitrogen dioxide",
+    [
+     "Hydrogen chloride"
+    ],
+    [
+     "Ethylene",
+     "ethene"
+    ],
+    [
+     "Acetylene",
+     "ethyne"
+    ],
+    "Ethane",
+    "Nitric oxide",
+    [
+     "Hydrogen cyanide"
+    ],
+    "Sulfur hexafluoride",
+    "Chlorofluorocarbon",
+    [
+     "Hydrogen fluoride"
+    ],
+    "Phosgene",
+    "Formaldehyde",
+    "Chlorine dioxide",
+    "Phosphine",
+    "Arsine",
+    "Silane",
+    "Diborane",
+    "Dimethyl ether",
+    "Chloromethane",
+    "Hydrogen bromide",
+    "Hydrogen iodide",
+    "Nitrogen trifluoride",
+    "Carbonyl sulfide",
+    "Tetrafluoromethane",
+    "Propylene",
+    "Isobutane",
+    "Vinyl chloride",
+    "Ethylene oxide",
+    "Hydrogen selenide",
+    "Stibine",
+    "Germane",
+    "Boron trifluoride",
+    "Dichlorodifluoromethane",
+    "Fluoromethane",
+    "Methylamine",
+    "Cyanogen",
+    "Dinitrogen tetroxide",
+    "Sulfur trioxide",
+    "Ketene",
+    "Chlorodifluoromethane",
+    "Tungsten hexafluoride",
+    "Uranium hexafluoride"
+   ]
+  },
+  {
+   "id": "chem-common-name",
+   "cat": "compounds",
+   "text": "Name a chemical compound you would find at home (by its common name).",
+   "wikiAuto": false,
+   "answers": [
+    "Water",
+    [
+     "Table salt",
+     "salt"
+    ],
+    [
+     "Baking soda"
+    ],
+    [
+     "Bleach"
+    ],
+    [
+     "Vinegar"
+    ],
+    [
+     "Sugar",
+     "table sugar"
+    ],
+    [
+     "Rubbing alcohol"
+    ],
+    [
+     "Hydrogen peroxide"
+    ],
+    [
+     "Ammonia"
+    ],
+    [
+     "Baking powder"
+    ],
+    [
+     "Epsom salt"
+    ],
+    [
+     "Chalk"
+    ],
+    [
+     "Rust"
+    ],
+    [
+     "Lye",
+     "drain cleaner"
+    ],
+    [
+     "Washing soda"
+    ],
+    [
+     "Borax"
+    ],
+    [
+     "Caffeine"
+    ],
+    [
+     "Aspirin"
+    ],
+    [
+     "Acetone",
+     "nail polish remover"
+    ],
+    [
+     "Antifreeze"
+    ],
+    [
+     "Ibuprofen"
+    ],
+    [
+     "Acetaminophen",
+     "paracetamol",
+     "Tylenol"
+    ],
+    [
+     "Fluoride",
+     "sodium fluoride"
+    ],
+    [
+     "MSG",
+     "monosodium glutamate"
+    ],
+    [
+     "Cream of tartar"
+    ],
+    [
+     "Citric acid"
+    ],
+    [
+     "Glycerin",
+     "glycerol"
+    ],
+    [
+     "Propane"
+    ],
+    [
+     "Butane"
+    ],
+    [
+     "Isopropyl alcohol",
+     "isopropanol"
+    ],
+    [
+     "Milk of magnesia"
+    ],
+    [
+     "Plaster of Paris"
+    ],
+    [
+     "Gypsum"
+    ],
+    [
+     "Saltpeter",
+     "potassium nitrate"
+    ],
+    [
+     "Dry ice"
+    ],
+    [
+     "Muriatic acid"
+    ],
+    [
+     "Mothballs",
+     "naphthalene"
+    ],
+    [
+     "Menthol"
+    ],
+    [
+     "Sucralose"
+    ],
+    [
+     "Aspartame"
+    ],
+    [
+     "Quicklime"
+    ],
+    [
+     "Slaked lime"
+    ],
+    [
+     "Silica gel"
+    ],
+    [
+     "Calcium carbonate"
+    ],
+    [
+     "Sodium bicarbonate"
+    ],
+    [
+     "Sodium chloride"
+    ],
+    [
+     "Ethanol"
+    ],
+    [
+     "Petroleum jelly",
+     "vaseline"
+    ],
+    [
+     "Mineral oil"
+    ],
+    [
+     "Charcoal"
+    ],
+    [
+     "Trisodium phosphate",
+     "TSP"
+    ]
+   ]
+  },
+  {
+   "id": "chem-drug-molecule",
+   "cat": "compounds",
+   "text": "Name a drug or medicine by the name of its molecule.",
+   "wikiAuto": true,
+   "answers": [
+    [
+     "Aspirin",
+     "acetylsalicylic acid"
+    ],
+    "Ibuprofen",
+    [
+     "Paracetamol",
+     "acetaminophen"
+    ],
+    "Caffeine",
+    "Penicillin",
+    "Morphine",
+    "Insulin",
+    "Nicotine",
+    "Amoxicillin",
+    "Naproxen",
+    "Metformin",
+    "Codeine",
+    "Fentanyl",
+    "Adrenaline",
+    "Diphenhydramine",
+    "Lidocaine",
+    "Atorvastatin",
+    "Sertraline",
+    "Fluoxetine",
+    "Omeprazole",
+    "Cetirizine",
+    "Loratadine",
+    "Melatonin",
+    "Dopamine",
+    "Serotonin",
+    "Testosterone",
+    "Estrogen",
+    "Cortisol",
+    "Prednisone",
+    "Warfarin",
+    "Heparin",
+    "Digoxin",
+    "Quinine",
+    "Chloroquine",
+    "Hydroxychloroquine",
+    "Ivermectin",
+    "Remdesivir",
+    "Oseltamivir",
+    "Lisinopril",
+    "Amlodipine",
+    "Levothyroxine",
+    "Albuterol",
+    "Diazepam",
+    "Alprazolam",
+    "Methylphenidate",
+    "Amphetamine",
+    "Ketamine",
+    "Propofol",
+    "Oxycodone",
+    "Hydrocodone",
+    "Tramadol",
+    "Methadone",
+    "Naloxone",
+    "Sildenafil",
+    "Finasteride",
+    "Minoxidil",
+    "Doxycycline",
+    "Ciprofloxacin",
+    "Azithromycin",
+    "Vancomycin",
+    "Streptomycin",
+    "Tetracycline",
+    "Atropine",
+    "Epinephrine",
+    "Nitroglycerin",
+    "Semaglutide",
+    "Tirzepatide",
+    "Gabapentin",
+    "Pregabalin",
+    "Lithium carbonate",
+    "Valproic acid",
+    "Clozapine",
+    "Haloperidol",
+    "Risperidone",
+    "Pseudoephedrine",
+    "Dextromethorphan",
+    "Guaifenesin",
+    "Loperamide",
+    "Bismuth subsalicylate",
+    "Ranitidine",
+    "Famotidine",
+    "Montelukast"
+   ]
+  }
+ ]
+}

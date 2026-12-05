@@ -1,0 +1,4631 @@
+{
+ "game": "chemistry",
+ "proxyWeight": 0.5,
+ "vocab": [
+  [
+   "Hydrogen"
+  ],
+  [
+   "Helium"
+  ],
+  [
+   "Lithium"
+  ],
+  [
+   "Beryllium"
+  ],
+  [
+   "Boron"
+  ],
+  [
+   "Carbon"
+  ],
+  [
+   "Nitrogen"
+  ],
+  [
+   "Oxygen"
+  ],
+  [
+   "Fluorine"
+  ],
+  [
+   "Neon"
+  ],
+  [
+   "Sodium"
+  ],
+  [
+   "Magnesium"
+  ],
+  [
+   "Aluminium",
+   "Aluminum"
+  ],
+  [
+   "Silicon"
+  ],
+  [
+   "Phosphorus"
+  ],
+  [
+   "Sulfur",
+   "Sulphur"
+  ],
+  [
+   "Chlorine"
+  ],
+  [
+   "Argon"
+  ],
+  [
+   "Potassium"
+  ],
+  [
+   "Calcium"
+  ],
+  [
+   "Scandium"
+  ],
+  [
+   "Titanium"
+  ],
+  [
+   "Vanadium"
+  ],
+  [
+   "Chromium"
+  ],
+  [
+   "Manganese"
+  ],
+  [
+   "Iron"
+  ],
+  [
+   "Cobalt"
+  ],
+  [
+   "Nickel"
+  ],
+  [
+   "Copper"
+  ],
+  [
+   "Zinc"
+  ],
+  [
+   "Gallium"
+  ],
+  [
+   "Germanium"
+  ],
+  [
+   "Arsenic"
+  ],
+  [
+   "Selenium"
+  ],
+  [
+   "Bromine"
+  ],
+  [
+   "Krypton"
+  ],
+  [
+   "Rubidium"
+  ],
+  [
+   "Strontium"
+  ],
+  [
+   "Yttrium"
+  ],
+  [
+   "Zirconium"
+  ],
+  [
+   "Niobium"
+  ],
+  [
+   "Molybdenum"
+  ],
+  [
+   "Technetium"
+  ],
+  [
+   "Ruthenium"
+  ],
+  [
+   "Rhodium"
+  ],
+  [
+   "Palladium"
+  ],
+  [
+   "Silver"
+  ],
+  [
+   "Cadmium"
+  ],
+  [
+   "Indium"
+  ],
+  [
+   "Tin"
+  ],
+  [
+   "Antimony"
+  ],
+  [
+   "Tellurium"
+  ],
+  [
+   "Iodine"
+  ],
+  [
+   "Xenon"
+  ],
+  [
+   "Caesium",
+   "Cesium"
+  ],
+  [
+   "Barium"
+  ],
+  [
+   "Lanthanum"
+  ],
+  [
+   "Cerium"
+  ],
+  [
+   "Praseodymium"
+  ],
+  [
+   "Neodymium"
+  ],
+  [
+   "Promethium"
+  ],
+  [
+   "Samarium"
+  ],
+  [
+   "Europium"
+  ],
+  [
+   "Gadolinium"
+  ],
+  [
+   "Terbium"
+  ],
+  [
+   "Dysprosium"
+  ],
+  [
+   "Holmium"
+  ],
+  [
+   "Erbium"
+  ],
+  [
+   "Thulium"
+  ],
+  [
+   "Ytterbium"
+  ],
+  [
+   "Lutetium"
+  ],
+  [
+   "Hafnium"
+  ],
+  [
+   "Tantalum"
+  ],
+  [
+   "Tungsten"
+  ],
+  [
+   "Rhenium"
+  ],
+  [
+   "Osmium"
+  ],
+  [
+   "Iridium"
+  ],
+  [
+   "Platinum"
+  ],
+  [
+   "Gold"
+  ],
+  [
+   "Mercury"
+  ],
+  [
+   "Thallium"
+  ],
+  [
+   "Lead"
+  ],
+  [
+   "Bismuth"
+  ],
+  [
+   "Polonium"
+  ],
+  [
+   "Astatine"
+  ],
+  [
+   "Radon"
+  ],
+  [
+   "Francium"
+  ],
+  [
+   "Radium"
+  ],
+  [
+   "Actinium"
+  ],
+  [
+   "Thorium"
+  ],
+  [
+   "Protactinium"
+  ],
+  [
+   "Uranium"
+  ],
+  [
+   "Neptunium"
+  ],
+  [
+   "Plutonium"
+  ],
+  [
+   "Americium"
+  ],
+  [
+   "Curium"
+  ],
+  [
+   "Berkelium"
+  ],
+  [
+   "Californium"
+  ],
+  [
+   "Einsteinium"
+  ],
+  [
+   "Fermium"
+  ],
+  [
+   "Mendelevium"
+  ],
+  [
+   "Nobelium"
+  ],
+  [
+   "Lawrencium"
+  ],
+  [
+   "Rutherfordium"
+  ],
+  [
+   "Dubnium"
+  ],
+  [
+   "Seaborgium"
+  ],
+  [
+   "Bohrium"
+  ],
+  [
+   "Hassium"
+  ],
+  [
+   "Meitnerium"
+  ],
+  [
+   "Darmstadtium"
+  ],
+  [
+   "Roentgenium",
+   "Rontgenium"
+  ],
+  [
+   "Copernicium"
+  ],
+  [
+   "Nihonium"
+  ],
+  [
+   "Flerovium"
+  ],
+  [
+   "Moscovium"
+  ],
+  [
+   "Livermorium"
+  ],
+  [
+   "Tennessine"
+  ],
+  [
+   "Oganesson"
+  ],
+  "Water",
+  "Salt",
+  "Table salt",
+  "Glucose",
+  "Ethanol",
+  "Methane",
+  "Carbon dioxide",
+  "Ammonia",
+  "Benzene",
+  "Ozone",
+  "Hydrogen peroxide",
+  "Caffeine",
+  "Aspirin",
+  "Nicotine",
+  "Morphine",
+  "Penicillin",
+  "DNA",
+  "RNA",
+  "ATP",
+  "Chlorophyll",
+  "Hemoglobin",
+  "Insulin",
+  "Cholesterol",
+  "Urea",
+  "Sodium chloride"
+ ],
+ "prompts": [
+  {
+   "id": "chem-noble",
+   "cat": "elements",
+   "text": "Name a noble gas.",
+   "answers": [
+    {
+     "name": "Helium",
+     "aliases": [
+      "He"
+     ],
+     "wiki": "Helium"
+    },
+    {
+     "name": "Neon",
+     "aliases": [
+      "Ne"
+     ],
+     "wiki": "Neon"
+    },
+    {
+     "name": "Argon",
+     "aliases": [
+      "Ar"
+     ],
+     "wiki": "Argon"
+    },
+    {
+     "name": "Krypton",
+     "aliases": [
+      "Kr"
+     ],
+     "wiki": "Krypton"
+    },
+    {
+     "name": "Xenon",
+     "aliases": [
+      "Xe"
+     ],
+     "wiki": "Xenon"
+    },
+    {
+     "name": "Radon",
+     "aliases": [
+      "Rn"
+     ],
+     "wiki": "Radon"
+    },
+    {
+     "name": "Oganesson",
+     "aliases": [
+      "Og"
+     ],
+     "wiki": "Oganesson"
+    }
+   ]
+  },
+  {
+   "id": "chem-halogen",
+   "cat": "elements",
+   "text": "Name a halogen.",
+   "answers": [
+    {
+     "name": "Fluorine",
+     "aliases": [
+      "F"
+     ],
+     "wiki": "Fluorine"
+    },
+    {
+     "name": "Chlorine",
+     "aliases": [
+      "Cl"
+     ],
+     "wiki": "Chlorine"
+    },
+    {
+     "name": "Bromine",
+     "aliases": [
+      "Br"
+     ],
+     "wiki": "Bromine"
+    },
+    {
+     "name": "Iodine",
+     "aliases": [
+      "I"
+     ],
+     "wiki": "Iodine"
+    },
+    {
+     "name": "Astatine",
+     "aliases": [
+      "At"
+     ],
+     "wiki": "Astatine"
+    },
+    {
+     "name": "Tennessine",
+     "aliases": [
+      "Ts"
+     ],
+     "wiki": "Tennessine"
+    }
+   ]
+  },
+  {
+   "id": "chem-alkali",
+   "cat": "elements",
+   "text": "Name an alkali metal.",
+   "answers": [
+    {
+     "name": "Lithium",
+     "aliases": [
+      "Li"
+     ],
+     "wiki": "Lithium"
+    },
+    {
+     "name": "Sodium",
+     "aliases": [
+      "Na"
+     ],
+     "wiki": "Sodium"
+    },
+    {
+     "name": "Potassium",
+     "aliases": [
+      "K"
+     ],
+     "wiki": "Potassium"
+    },
+    {
+     "name": "Rubidium",
+     "aliases": [
+      "Rb"
+     ],
+     "wiki": "Rubidium"
+    },
+    {
+     "name": "Caesium",
+     "aliases": [
+      "Cs",
+      "Cesium"
+     ],
+     "wiki": "Caesium"
+    },
+    {
+     "name": "Francium",
+     "aliases": [
+      "Fr"
+     ],
+     "wiki": "Francium"
+    }
+   ]
+  },
+  {
+   "id": "chem-alkaline",
+   "cat": "elements",
+   "text": "Name an alkaline earth metal.",
+   "answers": [
+    {
+     "name": "Beryllium",
+     "aliases": [
+      "Be"
+     ],
+     "wiki": "Beryllium"
+    },
+    {
+     "name": "Magnesium",
+     "aliases": [
+      "Mg"
+     ],
+     "wiki": "Magnesium"
+    },
+    {
+     "name": "Calcium",
+     "aliases": [
+      "Ca"
+     ],
+     "wiki": "Calcium"
+    },
+    {
+     "name": "Strontium",
+     "aliases": [
+      "Sr"
+     ],
+     "wiki": "Strontium"
+    },
+    {
+     "name": "Barium",
+     "aliases": [
+      "Ba"
+     ],
+     "wiki": "Barium"
+    },
+    {
+     "name": "Radium",
+     "aliases": [
+      "Ra"
+     ],
+     "wiki": "Radium"
+    }
+   ]
+  },
+  {
+   "id": "chem-lanthanide",
+   "cat": "elements",
+   "text": "Name a lanthanide.",
+   "answers": [
+    {
+     "name": "Lanthanum",
+     "aliases": [
+      "La"
+     ],
+     "wiki": "Lanthanum"
+    },
+    {
+     "name": "Cerium",
+     "aliases": [
+      "Ce"
+     ],
+     "wiki": "Cerium"
+    },
+    {
+     "name": "Praseodymium",
+     "aliases": [
+      "Pr"
+     ],
+     "wiki": "Praseodymium"
+    },
+    {
+     "name": "Neodymium",
+     "aliases": [
+      "Nd"
+     ],
+     "wiki": "Neodymium"
+    },
+    {
+     "name": "Promethium",
+     "aliases": [
+      "Pm"
+     ],
+     "wiki": "Promethium"
+    },
+    {
+     "name": "Samarium",
+     "aliases": [
+      "Sm"
+     ],
+     "wiki": "Samarium"
+    },
+    {
+     "name": "Europium",
+     "aliases": [
+      "Eu"
+     ],
+     "wiki": "Europium"
+    },
+    {
+     "name": "Gadolinium",
+     "aliases": [
+      "Gd"
+     ],
+     "wiki": "Gadolinium"
+    },
+    {
+     "name": "Terbium",
+     "aliases": [
+      "Tb"
+     ],
+     "wiki": "Terbium"
+    },
+    {
+     "name": "Dysprosium",
+     "aliases": [
+      "Dy"
+     ],
+     "wiki": "Dysprosium"
+    },
+    {
+     "name": "Holmium",
+     "aliases": [
+      "Ho"
+     ],
+     "wiki": "Holmium"
+    },
+    {
+     "name": "Erbium",
+     "aliases": [
+      "Er"
+     ],
+     "wiki": "Erbium"
+    },
+    {
+     "name": "Thulium",
+     "aliases": [
+      "Tm"
+     ],
+     "wiki": "Thulium"
+    },
+    {
+     "name": "Ytterbium",
+     "aliases": [
+      "Yb"
+     ],
+     "wiki": "Ytterbium"
+    },
+    {
+     "name": "Lutetium",
+     "aliases": [
+      "Lu"
+     ],
+     "wiki": "Lutetium"
+    }
+   ]
+  },
+  {
+   "id": "chem-actinide",
+   "cat": "elements",
+   "text": "Name an actinide.",
+   "answers": [
+    {
+     "name": "Actinium",
+     "aliases": [
+      "Ac"
+     ],
+     "wiki": "Actinium"
+    },
+    {
+     "name": "Thorium",
+     "aliases": [
+      "Th"
+     ],
+     "wiki": "Thorium"
+    },
+    {
+     "name": "Protactinium",
+     "aliases": [
+      "Pa"
+     ],
+     "wiki": "Protactinium"
+    },
+    {
+     "name": "Uranium",
+     "aliases": [
+      "U"
+     ],
+     "wiki": "Uranium"
+    },
+    {
+     "name": "Neptunium",
+     "aliases": [
+      "Np"
+     ],
+     "wiki": "Neptunium"
+    },
+    {
+     "name": "Plutonium",
+     "aliases": [
+      "Pu"
+     ],
+     "wiki": "Plutonium"
+    },
+    {
+     "name": "Americium",
+     "aliases": [
+      "Am"
+     ],
+     "wiki": "Americium"
+    },
+    {
+     "name": "Curium",
+     "aliases": [
+      "Cm"
+     ],
+     "wiki": "Curium"
+    },
+    {
+     "name": "Berkelium",
+     "aliases": [
+      "Bk"
+     ],
+     "wiki": "Berkelium"
+    },
+    {
+     "name": "Californium",
+     "aliases": [
+      "Cf"
+     ],
+     "wiki": "Californium"
+    },
+    {
+     "name": "Einsteinium",
+     "aliases": [
+      "Es"
+     ],
+     "wiki": "Einsteinium"
+    },
+    {
+     "name": "Fermium",
+     "aliases": [
+      "Fm"
+     ],
+     "wiki": "Fermium"
+    },
+    {
+     "name": "Mendelevium",
+     "aliases": [
+      "Md"
+     ],
+     "wiki": "Mendelevium"
+    },
+    {
+     "name": "Nobelium",
+     "aliases": [
+      "No"
+     ],
+     "wiki": "Nobelium"
+    },
+    {
+     "name": "Lawrencium",
+     "aliases": [
+      "Lr"
+     ],
+     "wiki": "Lawrencium"
+    }
+   ]
+  },
+  {
+   "id": "chem-metalloid",
+   "cat": "elements",
+   "text": "Name a metalloid.",
+   "answers": [
+    {
+     "name": "Boron",
+     "aliases": [
+      "B"
+     ],
+     "wiki": "Boron"
+    },
+    {
+     "name": "Silicon",
+     "aliases": [
+      "Si"
+     ],
+     "wiki": "Silicon"
+    },
+    {
+     "name": "Germanium",
+     "aliases": [
+      "Ge"
+     ],
+     "wiki": "Germanium"
+    },
+    {
+     "name": "Arsenic",
+     "aliases": [
+      "As"
+     ],
+     "wiki": "Arsenic"
+    },
+    {
+     "name": "Antimony",
+     "aliases": [
+      "Sb"
+     ],
+     "wiki": "Antimony"
+    },
+    {
+     "name": "Tellurium",
+     "aliases": [
+      "Te"
+     ],
+     "wiki": "Tellurium"
+    }
+   ]
+  },
+  {
+   "id": "chem-transition",
+   "cat": "elements",
+   "text": "Name a transition metal.",
+   "answers": [
+    {
+     "name": "Scandium",
+     "aliases": [
+      "Sc"
+     ],
+     "wiki": "Scandium"
+    },
+    {
+     "name": "Titanium",
+     "aliases": [
+      "Ti"
+     ],
+     "wiki": "Titanium"
+    },
+    {
+     "name": "Vanadium",
+     "aliases": [
+      "V"
+     ],
+     "wiki": "Vanadium"
+    },
+    {
+     "name": "Chromium",
+     "aliases": [
+      "Cr"
+     ],
+     "wiki": "Chromium"
+    },
+    {
+     "name": "Manganese",
+     "aliases": [
+      "Mn"
+     ],
+     "wiki": "Manganese"
+    },
+    {
+     "name": "Iron",
+     "aliases": [
+      "Fe"
+     ],
+     "wiki": "Iron"
+    },
+    {
+     "name": "Cobalt",
+     "aliases": [
+      "Co"
+     ],
+     "wiki": "Cobalt"
+    },
+    {
+     "name": "Nickel",
+     "aliases": [
+      "Ni"
+     ],
+     "wiki": "Nickel"
+    },
+    {
+     "name": "Copper",
+     "aliases": [
+      "Cu"
+     ],
+     "wiki": "Copper"
+    },
+    {
+     "name": "Zinc",
+     "aliases": [
+      "Zn"
+     ],
+     "wiki": "Zinc"
+    },
+    {
+     "name": "Yttrium",
+     "aliases": [
+      "Y"
+     ],
+     "wiki": "Yttrium"
+    },
+    {
+     "name": "Zirconium",
+     "aliases": [
+      "Zr"
+     ],
+     "wiki": "Zirconium"
+    },
+    {
+     "name": "Niobium",
+     "aliases": [
+      "Nb"
+     ],
+     "wiki": "Niobium"
+    },
+    {
+     "name": "Molybdenum",
+     "aliases": [
+      "Mo"
+     ],
+     "wiki": "Molybdenum"
+    },
+    {
+     "name": "Technetium",
+     "aliases": [
+      "Tc"
+     ],
+     "wiki": "Technetium"
+    },
+    {
+     "name": "Ruthenium",
+     "aliases": [
+      "Ru"
+     ],
+     "wiki": "Ruthenium"
+    },
+    {
+     "name": "Rhodium",
+     "aliases": [
+      "Rh"
+     ],
+     "wiki": "Rhodium"
+    },
+    {
+     "name": "Palladium",
+     "aliases": [
+      "Pd"
+     ],
+     "wiki": "Palladium"
+    },
+    {
+     "name": "Silver",
+     "aliases": [
+      "Ag"
+     ],
+     "wiki": "Silver"
+    },
+    {
+     "name": "Cadmium",
+     "aliases": [
+      "Cd"
+     ],
+     "wiki": "Cadmium"
+    },
+    {
+     "name": "Hafnium",
+     "aliases": [
+      "Hf"
+     ],
+     "wiki": "Hafnium"
+    },
+    {
+     "name": "Tantalum",
+     "aliases": [
+      "Ta"
+     ],
+     "wiki": "Tantalum"
+    },
+    {
+     "name": "Tungsten",
+     "aliases": [
+      "W"
+     ],
+     "wiki": "Tungsten"
+    },
+    {
+     "name": "Rhenium",
+     "aliases": [
+      "Re"
+     ],
+     "wiki": "Rhenium"
+    },
+    {
+     "name": "Osmium",
+     "aliases": [
+      "Os"
+     ],
+     "wiki": "Osmium"
+    },
+    {
+     "name": "Iridium",
+     "aliases": [
+      "Ir"
+     ],
+     "wiki": "Iridium"
+    },
+    {
+     "name": "Platinum",
+     "aliases": [
+      "Pt"
+     ],
+     "wiki": "Platinum"
+    },
+    {
+     "name": "Gold",
+     "aliases": [
+      "Au"
+     ],
+     "wiki": "Gold"
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Hg"
+     ],
+     "wiki": "Mercury (element)"
+    },
+    {
+     "name": "Rutherfordium",
+     "aliases": [
+      "Rf"
+     ],
+     "wiki": "Rutherfordium"
+    },
+    {
+     "name": "Dubnium",
+     "aliases": [
+      "Db"
+     ],
+     "wiki": "Dubnium"
+    },
+    {
+     "name": "Seaborgium",
+     "aliases": [
+      "Sg"
+     ],
+     "wiki": "Seaborgium"
+    },
+    {
+     "name": "Bohrium",
+     "aliases": [
+      "Bh"
+     ],
+     "wiki": "Bohrium"
+    },
+    {
+     "name": "Hassium",
+     "aliases": [
+      "Hs"
+     ],
+     "wiki": "Hassium"
+    },
+    {
+     "name": "Meitnerium",
+     "aliases": [
+      "Mt"
+     ],
+     "wiki": "Meitnerium"
+    },
+    {
+     "name": "Darmstadtium",
+     "aliases": [
+      "Ds"
+     ],
+     "wiki": "Darmstadtium"
+    },
+    {
+     "name": "Roentgenium",
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ],
+     "wiki": "Roentgenium"
+    },
+    {
+     "name": "Copernicium",
+     "aliases": [
+      "Cn"
+     ],
+     "wiki": "Copernicium"
+    }
+   ]
+  },
+  {
+   "id": "chem-gas",
+   "cat": "elements",
+   "text": "Name an element that is a gas at room temperature.",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "aliases": [
+      "H"
+     ],
+     "wiki": "Hydrogen"
+    },
+    {
+     "name": "Helium",
+     "aliases": [
+      "He"
+     ],
+     "wiki": "Helium"
+    },
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Oxygen",
+     "aliases": [
+      "O"
+     ],
+     "wiki": "Oxygen"
+    },
+    {
+     "name": "Fluorine",
+     "aliases": [
+      "F"
+     ],
+     "wiki": "Fluorine"
+    },
+    {
+     "name": "Neon",
+     "aliases": [
+      "Ne"
+     ],
+     "wiki": "Neon"
+    },
+    {
+     "name": "Chlorine",
+     "aliases": [
+      "Cl"
+     ],
+     "wiki": "Chlorine"
+    },
+    {
+     "name": "Argon",
+     "aliases": [
+      "Ar"
+     ],
+     "wiki": "Argon"
+    },
+    {
+     "name": "Krypton",
+     "aliases": [
+      "Kr"
+     ],
+     "wiki": "Krypton"
+    },
+    {
+     "name": "Xenon",
+     "aliases": [
+      "Xe"
+     ],
+     "wiki": "Xenon"
+    },
+    {
+     "name": "Radon",
+     "aliases": [
+      "Rn"
+     ],
+     "wiki": "Radon"
+    }
+   ]
+  },
+  {
+   "id": "chem-diatomic",
+   "cat": "elements",
+   "text": "Name an element that exists as diatomic molecules (like O₂).",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "aliases": [
+      "H"
+     ],
+     "wiki": "Hydrogen"
+    },
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Oxygen",
+     "aliases": [
+      "O"
+     ],
+     "wiki": "Oxygen"
+    },
+    {
+     "name": "Fluorine",
+     "aliases": [
+      "F"
+     ],
+     "wiki": "Fluorine"
+    },
+    {
+     "name": "Chlorine",
+     "aliases": [
+      "Cl"
+     ],
+     "wiki": "Chlorine"
+    },
+    {
+     "name": "Bromine",
+     "aliases": [
+      "Br"
+     ],
+     "wiki": "Bromine"
+    },
+    {
+     "name": "Iodine",
+     "aliases": [
+      "I"
+     ],
+     "wiki": "Iodine"
+    }
+   ]
+  },
+  {
+   "id": "chem-first20",
+   "cat": "elements",
+   "text": "Name one of the first 20 elements (atomic numbers 1–20).",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "aliases": [
+      "H"
+     ],
+     "wiki": "Hydrogen"
+    },
+    {
+     "name": "Helium",
+     "aliases": [
+      "He"
+     ],
+     "wiki": "Helium"
+    },
+    {
+     "name": "Lithium",
+     "aliases": [
+      "Li"
+     ],
+     "wiki": "Lithium"
+    },
+    {
+     "name": "Beryllium",
+     "aliases": [
+      "Be"
+     ],
+     "wiki": "Beryllium"
+    },
+    {
+     "name": "Boron",
+     "aliases": [
+      "B"
+     ],
+     "wiki": "Boron"
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "C"
+     ],
+     "wiki": "Carbon"
+    },
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Oxygen",
+     "aliases": [
+      "O"
+     ],
+     "wiki": "Oxygen"
+    },
+    {
+     "name": "Fluorine",
+     "aliases": [
+      "F"
+     ],
+     "wiki": "Fluorine"
+    },
+    {
+     "name": "Neon",
+     "aliases": [
+      "Ne"
+     ],
+     "wiki": "Neon"
+    },
+    {
+     "name": "Sodium",
+     "aliases": [
+      "Na"
+     ],
+     "wiki": "Sodium"
+    },
+    {
+     "name": "Magnesium",
+     "aliases": [
+      "Mg"
+     ],
+     "wiki": "Magnesium"
+    },
+    {
+     "name": "Aluminium",
+     "aliases": [
+      "Al",
+      "Aluminum"
+     ],
+     "wiki": "Aluminium"
+    },
+    {
+     "name": "Silicon",
+     "aliases": [
+      "Si"
+     ],
+     "wiki": "Silicon"
+    },
+    {
+     "name": "Phosphorus",
+     "aliases": [
+      "P"
+     ],
+     "wiki": "Phosphorus"
+    },
+    {
+     "name": "Sulfur",
+     "aliases": [
+      "S",
+      "Sulphur"
+     ],
+     "wiki": "Sulfur"
+    },
+    {
+     "name": "Chlorine",
+     "aliases": [
+      "Cl"
+     ],
+     "wiki": "Chlorine"
+    },
+    {
+     "name": "Argon",
+     "aliases": [
+      "Ar"
+     ],
+     "wiki": "Argon"
+    },
+    {
+     "name": "Potassium",
+     "aliases": [
+      "K"
+     ],
+     "wiki": "Potassium"
+    },
+    {
+     "name": "Calcium",
+     "aliases": [
+      "Ca"
+     ],
+     "wiki": "Calcium"
+    }
+   ]
+  },
+  {
+   "id": "chem-period2",
+   "cat": "elements",
+   "text": "Name an element in period 2 of the periodic table.",
+   "answers": [
+    {
+     "name": "Lithium",
+     "aliases": [
+      "Li"
+     ],
+     "wiki": "Lithium"
+    },
+    {
+     "name": "Beryllium",
+     "aliases": [
+      "Be"
+     ],
+     "wiki": "Beryllium"
+    },
+    {
+     "name": "Boron",
+     "aliases": [
+      "B"
+     ],
+     "wiki": "Boron"
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "C"
+     ],
+     "wiki": "Carbon"
+    },
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Oxygen",
+     "aliases": [
+      "O"
+     ],
+     "wiki": "Oxygen"
+    },
+    {
+     "name": "Fluorine",
+     "aliases": [
+      "F"
+     ],
+     "wiki": "Fluorine"
+    },
+    {
+     "name": "Neon",
+     "aliases": [
+      "Ne"
+     ],
+     "wiki": "Neon"
+    }
+   ]
+  },
+  {
+   "id": "chem-group14",
+   "cat": "elements",
+   "text": "Name an element in group 14 (the carbon group).",
+   "answers": [
+    {
+     "name": "Carbon",
+     "aliases": [
+      "C"
+     ],
+     "wiki": "Carbon"
+    },
+    {
+     "name": "Silicon",
+     "aliases": [
+      "Si"
+     ],
+     "wiki": "Silicon"
+    },
+    {
+     "name": "Germanium",
+     "aliases": [
+      "Ge"
+     ],
+     "wiki": "Germanium"
+    },
+    {
+     "name": "Tin",
+     "aliases": [
+      "Sn"
+     ],
+     "wiki": "Tin"
+    },
+    {
+     "name": "Lead",
+     "aliases": [
+      "Pb"
+     ],
+     "wiki": "Lead"
+    },
+    {
+     "name": "Flerovium",
+     "aliases": [
+      "Fl"
+     ],
+     "wiki": "Flerovium"
+    }
+   ]
+  },
+  {
+   "id": "chem-group15",
+   "cat": "elements",
+   "text": "Name an element in group 15 (the nitrogen group).",
+   "answers": [
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Phosphorus",
+     "aliases": [
+      "P"
+     ],
+     "wiki": "Phosphorus"
+    },
+    {
+     "name": "Arsenic",
+     "aliases": [
+      "As"
+     ],
+     "wiki": "Arsenic"
+    },
+    {
+     "name": "Antimony",
+     "aliases": [
+      "Sb"
+     ],
+     "wiki": "Antimony"
+    },
+    {
+     "name": "Bismuth",
+     "aliases": [
+      "Bi"
+     ],
+     "wiki": "Bismuth"
+    },
+    {
+     "name": "Moscovium",
+     "aliases": [
+      "Mc"
+     ],
+     "wiki": "Moscovium"
+    }
+   ]
+  },
+  {
+   "id": "chem-group16",
+   "cat": "elements",
+   "text": "Name an element in group 16 (the chalcogens).",
+   "answers": [
+    {
+     "name": "Oxygen",
+     "aliases": [
+      "O"
+     ],
+     "wiki": "Oxygen"
+    },
+    {
+     "name": "Sulfur",
+     "aliases": [
+      "S",
+      "Sulphur"
+     ],
+     "wiki": "Sulfur"
+    },
+    {
+     "name": "Selenium",
+     "aliases": [
+      "Se"
+     ],
+     "wiki": "Selenium"
+    },
+    {
+     "name": "Tellurium",
+     "aliases": [
+      "Te"
+     ],
+     "wiki": "Tellurium"
+    },
+    {
+     "name": "Polonium",
+     "aliases": [
+      "Po"
+     ],
+     "wiki": "Polonium"
+    },
+    {
+     "name": "Livermorium",
+     "aliases": [
+      "Lv"
+     ],
+     "wiki": "Livermorium"
+    }
+   ]
+  },
+  {
+   "id": "chem-coinage",
+   "cat": "elements",
+   "text": "Name an element in the copper group (group 11).",
+   "answers": [
+    {
+     "name": "Copper",
+     "aliases": [
+      "Cu"
+     ],
+     "wiki": "Copper"
+    },
+    {
+     "name": "Silver",
+     "aliases": [
+      "Ag"
+     ],
+     "wiki": "Silver"
+    },
+    {
+     "name": "Gold",
+     "aliases": [
+      "Au"
+     ],
+     "wiki": "Gold"
+    },
+    {
+     "name": "Roentgenium",
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ],
+     "wiki": "Roentgenium"
+    }
+   ]
+  },
+  {
+   "id": "chem-pgm",
+   "cat": "elements",
+   "text": "Name a platinum-group metal.",
+   "answers": [
+    {
+     "name": "Ruthenium",
+     "aliases": [
+      "Ru"
+     ],
+     "wiki": "Ruthenium"
+    },
+    {
+     "name": "Rhodium",
+     "aliases": [
+      "Rh"
+     ],
+     "wiki": "Rhodium"
+    },
+    {
+     "name": "Palladium",
+     "aliases": [
+      "Pd"
+     ],
+     "wiki": "Palladium"
+    },
+    {
+     "name": "Osmium",
+     "aliases": [
+      "Os"
+     ],
+     "wiki": "Osmium"
+    },
+    {
+     "name": "Iridium",
+     "aliases": [
+      "Ir"
+     ],
+     "wiki": "Iridium"
+    },
+    {
+     "name": "Platinum",
+     "aliases": [
+      "Pt"
+     ],
+     "wiki": "Platinum"
+    }
+   ]
+  },
+  {
+   "id": "chem-single-letter",
+   "cat": "elements",
+   "text": "Name an element whose symbol is a single letter.",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "aliases": [
+      "H"
+     ],
+     "wiki": "Hydrogen"
+    },
+    {
+     "name": "Boron",
+     "aliases": [
+      "B"
+     ],
+     "wiki": "Boron"
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "C"
+     ],
+     "wiki": "Carbon"
+    },
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Oxygen",
+     "aliases": [
+      "O"
+     ],
+     "wiki": "Oxygen"
+    },
+    {
+     "name": "Fluorine",
+     "aliases": [
+      "F"
+     ],
+     "wiki": "Fluorine"
+    },
+    {
+     "name": "Phosphorus",
+     "aliases": [
+      "P"
+     ],
+     "wiki": "Phosphorus"
+    },
+    {
+     "name": "Sulfur",
+     "aliases": [
+      "S",
+      "Sulphur"
+     ],
+     "wiki": "Sulfur"
+    },
+    {
+     "name": "Potassium",
+     "aliases": [
+      "K"
+     ],
+     "wiki": "Potassium"
+    },
+    {
+     "name": "Vanadium",
+     "aliases": [
+      "V"
+     ],
+     "wiki": "Vanadium"
+    },
+    {
+     "name": "Yttrium",
+     "aliases": [
+      "Y"
+     ],
+     "wiki": "Yttrium"
+    },
+    {
+     "name": "Iodine",
+     "aliases": [
+      "I"
+     ],
+     "wiki": "Iodine"
+    },
+    {
+     "name": "Tungsten",
+     "aliases": [
+      "W"
+     ],
+     "wiki": "Tungsten"
+    },
+    {
+     "name": "Uranium",
+     "aliases": [
+      "U"
+     ],
+     "wiki": "Uranium"
+    }
+   ]
+  },
+  {
+   "id": "chem-latin",
+   "cat": "elements",
+   "text": "Name an element whose symbol does not come from its English name (like Fe for iron).",
+   "answers": [
+    {
+     "name": "Sodium",
+     "aliases": [
+      "Na"
+     ],
+     "wiki": "Sodium"
+    },
+    {
+     "name": "Potassium",
+     "aliases": [
+      "K"
+     ],
+     "wiki": "Potassium"
+    },
+    {
+     "name": "Iron",
+     "aliases": [
+      "Fe"
+     ],
+     "wiki": "Iron"
+    },
+    {
+     "name": "Copper",
+     "aliases": [
+      "Cu"
+     ],
+     "wiki": "Copper"
+    },
+    {
+     "name": "Silver",
+     "aliases": [
+      "Ag"
+     ],
+     "wiki": "Silver"
+    },
+    {
+     "name": "Tin",
+     "aliases": [
+      "Sn"
+     ],
+     "wiki": "Tin"
+    },
+    {
+     "name": "Antimony",
+     "aliases": [
+      "Sb"
+     ],
+     "wiki": "Antimony"
+    },
+    {
+     "name": "Tungsten",
+     "aliases": [
+      "W"
+     ],
+     "wiki": "Tungsten"
+    },
+    {
+     "name": "Gold",
+     "aliases": [
+      "Au"
+     ],
+     "wiki": "Gold"
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Hg"
+     ],
+     "wiki": "Mercury (element)"
+    },
+    {
+     "name": "Lead",
+     "aliases": [
+      "Pb"
+     ],
+     "wiki": "Lead"
+    }
+   ]
+  },
+  {
+   "id": "chem-place",
+   "cat": "elements",
+   "text": "Name an element named after a place.",
+   "answers": [
+    {
+     "name": "Magnesium",
+     "aliases": [
+      "Mg"
+     ],
+     "wiki": "Magnesium"
+    },
+    {
+     "name": "Scandium",
+     "aliases": [
+      "Sc"
+     ],
+     "wiki": "Scandium"
+    },
+    {
+     "name": "Manganese",
+     "aliases": [
+      "Mn"
+     ],
+     "wiki": "Manganese"
+    },
+    {
+     "name": "Copper",
+     "aliases": [
+      "Cu"
+     ],
+     "wiki": "Copper"
+    },
+    {
+     "name": "Gallium",
+     "aliases": [
+      "Ga"
+     ],
+     "wiki": "Gallium"
+    },
+    {
+     "name": "Germanium",
+     "aliases": [
+      "Ge"
+     ],
+     "wiki": "Germanium"
+    },
+    {
+     "name": "Strontium",
+     "aliases": [
+      "Sr"
+     ],
+     "wiki": "Strontium"
+    },
+    {
+     "name": "Yttrium",
+     "aliases": [
+      "Y"
+     ],
+     "wiki": "Yttrium"
+    },
+    {
+     "name": "Ruthenium",
+     "aliases": [
+      "Ru"
+     ],
+     "wiki": "Ruthenium"
+    },
+    {
+     "name": "Europium",
+     "aliases": [
+      "Eu"
+     ],
+     "wiki": "Europium"
+    },
+    {
+     "name": "Terbium",
+     "aliases": [
+      "Tb"
+     ],
+     "wiki": "Terbium"
+    },
+    {
+     "name": "Holmium",
+     "aliases": [
+      "Ho"
+     ],
+     "wiki": "Holmium"
+    },
+    {
+     "name": "Erbium",
+     "aliases": [
+      "Er"
+     ],
+     "wiki": "Erbium"
+    },
+    {
+     "name": "Thulium",
+     "aliases": [
+      "Tm"
+     ],
+     "wiki": "Thulium"
+    },
+    {
+     "name": "Ytterbium",
+     "aliases": [
+      "Yb"
+     ],
+     "wiki": "Ytterbium"
+    },
+    {
+     "name": "Lutetium",
+     "aliases": [
+      "Lu"
+     ],
+     "wiki": "Lutetium"
+    },
+    {
+     "name": "Hafnium",
+     "aliases": [
+      "Hf"
+     ],
+     "wiki": "Hafnium"
+    },
+    {
+     "name": "Rhenium",
+     "aliases": [
+      "Re"
+     ],
+     "wiki": "Rhenium"
+    },
+    {
+     "name": "Polonium",
+     "aliases": [
+      "Po"
+     ],
+     "wiki": "Polonium"
+    },
+    {
+     "name": "Francium",
+     "aliases": [
+      "Fr"
+     ],
+     "wiki": "Francium"
+    },
+    {
+     "name": "Americium",
+     "aliases": [
+      "Am"
+     ],
+     "wiki": "Americium"
+    },
+    {
+     "name": "Berkelium",
+     "aliases": [
+      "Bk"
+     ],
+     "wiki": "Berkelium"
+    },
+    {
+     "name": "Californium",
+     "aliases": [
+      "Cf"
+     ],
+     "wiki": "Californium"
+    },
+    {
+     "name": "Dubnium",
+     "aliases": [
+      "Db"
+     ],
+     "wiki": "Dubnium"
+    },
+    {
+     "name": "Hassium",
+     "aliases": [
+      "Hs"
+     ],
+     "wiki": "Hassium"
+    },
+    {
+     "name": "Darmstadtium",
+     "aliases": [
+      "Ds"
+     ],
+     "wiki": "Darmstadtium"
+    },
+    {
+     "name": "Nihonium",
+     "aliases": [
+      "Nh"
+     ],
+     "wiki": "Nihonium"
+    },
+    {
+     "name": "Moscovium",
+     "aliases": [
+      "Mc"
+     ],
+     "wiki": "Moscovium"
+    },
+    {
+     "name": "Livermorium",
+     "aliases": [
+      "Lv"
+     ],
+     "wiki": "Livermorium"
+    },
+    {
+     "name": "Tennessine",
+     "aliases": [
+      "Ts"
+     ],
+     "wiki": "Tennessine"
+    }
+   ]
+  },
+  {
+   "id": "chem-person",
+   "cat": "elements",
+   "text": "Name an element named after a person.",
+   "answers": [
+    {
+     "name": "Samarium",
+     "aliases": [
+      "Sm"
+     ],
+     "wiki": "Samarium"
+    },
+    {
+     "name": "Gadolinium",
+     "aliases": [
+      "Gd"
+     ],
+     "wiki": "Gadolinium"
+    },
+    {
+     "name": "Curium",
+     "aliases": [
+      "Cm"
+     ],
+     "wiki": "Curium"
+    },
+    {
+     "name": "Einsteinium",
+     "aliases": [
+      "Es"
+     ],
+     "wiki": "Einsteinium"
+    },
+    {
+     "name": "Fermium",
+     "aliases": [
+      "Fm"
+     ],
+     "wiki": "Fermium"
+    },
+    {
+     "name": "Mendelevium",
+     "aliases": [
+      "Md"
+     ],
+     "wiki": "Mendelevium"
+    },
+    {
+     "name": "Nobelium",
+     "aliases": [
+      "No"
+     ],
+     "wiki": "Nobelium"
+    },
+    {
+     "name": "Lawrencium",
+     "aliases": [
+      "Lr"
+     ],
+     "wiki": "Lawrencium"
+    },
+    {
+     "name": "Rutherfordium",
+     "aliases": [
+      "Rf"
+     ],
+     "wiki": "Rutherfordium"
+    },
+    {
+     "name": "Seaborgium",
+     "aliases": [
+      "Sg"
+     ],
+     "wiki": "Seaborgium"
+    },
+    {
+     "name": "Bohrium",
+     "aliases": [
+      "Bh"
+     ],
+     "wiki": "Bohrium"
+    },
+    {
+     "name": "Meitnerium",
+     "aliases": [
+      "Mt"
+     ],
+     "wiki": "Meitnerium"
+    },
+    {
+     "name": "Roentgenium",
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ],
+     "wiki": "Roentgenium"
+    },
+    {
+     "name": "Copernicium",
+     "aliases": [
+      "Cn"
+     ],
+     "wiki": "Copernicium"
+    },
+    {
+     "name": "Flerovium",
+     "aliases": [
+      "Fl"
+     ],
+     "wiki": "Flerovium"
+    },
+    {
+     "name": "Oganesson",
+     "aliases": [
+      "Og"
+     ],
+     "wiki": "Oganesson"
+    }
+   ]
+  },
+  {
+   "id": "chem-sky",
+   "cat": "elements",
+   "text": "Name an element named after a planet, moon, star or other body in space.",
+   "answers": [
+    {
+     "name": "Helium",
+     "aliases": [
+      "He"
+     ],
+     "wiki": "Helium"
+    },
+    {
+     "name": "Selenium",
+     "aliases": [
+      "Se"
+     ],
+     "wiki": "Selenium"
+    },
+    {
+     "name": "Palladium",
+     "aliases": [
+      "Pd"
+     ],
+     "wiki": "Palladium"
+    },
+    {
+     "name": "Tellurium",
+     "aliases": [
+      "Te"
+     ],
+     "wiki": "Tellurium"
+    },
+    {
+     "name": "Cerium",
+     "aliases": [
+      "Ce"
+     ],
+     "wiki": "Cerium"
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Hg"
+     ],
+     "wiki": "Mercury (element)"
+    },
+    {
+     "name": "Uranium",
+     "aliases": [
+      "U"
+     ],
+     "wiki": "Uranium"
+    },
+    {
+     "name": "Neptunium",
+     "aliases": [
+      "Np"
+     ],
+     "wiki": "Neptunium"
+    },
+    {
+     "name": "Plutonium",
+     "aliases": [
+      "Pu"
+     ],
+     "wiki": "Plutonium"
+    }
+   ]
+  },
+  {
+   "id": "chem-myth",
+   "cat": "elements",
+   "text": "Name an element named after a figure from mythology.",
+   "answers": [
+    {
+     "name": "Titanium",
+     "aliases": [
+      "Ti"
+     ],
+     "wiki": "Titanium"
+    },
+    {
+     "name": "Vanadium",
+     "aliases": [
+      "V"
+     ],
+     "wiki": "Vanadium"
+    },
+    {
+     "name": "Niobium",
+     "aliases": [
+      "Nb"
+     ],
+     "wiki": "Niobium"
+    },
+    {
+     "name": "Promethium",
+     "aliases": [
+      "Pm"
+     ],
+     "wiki": "Promethium"
+    },
+    {
+     "name": "Tantalum",
+     "aliases": [
+      "Ta"
+     ],
+     "wiki": "Tantalum"
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Hg"
+     ],
+     "wiki": "Mercury (element)"
+    },
+    {
+     "name": "Thorium",
+     "aliases": [
+      "Th"
+     ],
+     "wiki": "Thorium"
+    }
+   ]
+  },
+  {
+   "id": "chem-noium",
+   "cat": "elements",
+   "text": "Name an element whose name does not end in \"-ium\".",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "aliases": [
+      "H"
+     ],
+     "wiki": "Hydrogen"
+    },
+    {
+     "name": "Boron",
+     "aliases": [
+      "B"
+     ],
+     "wiki": "Boron"
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "C"
+     ],
+     "wiki": "Carbon"
+    },
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Oxygen",
+     "aliases": [
+      "O"
+     ],
+     "wiki": "Oxygen"
+    },
+    {
+     "name": "Fluorine",
+     "aliases": [
+      "F"
+     ],
+     "wiki": "Fluorine"
+    },
+    {
+     "name": "Neon",
+     "aliases": [
+      "Ne"
+     ],
+     "wiki": "Neon"
+    },
+    {
+     "name": "Silicon",
+     "aliases": [
+      "Si"
+     ],
+     "wiki": "Silicon"
+    },
+    {
+     "name": "Phosphorus",
+     "aliases": [
+      "P"
+     ],
+     "wiki": "Phosphorus"
+    },
+    {
+     "name": "Sulfur",
+     "aliases": [
+      "S",
+      "Sulphur"
+     ],
+     "wiki": "Sulfur"
+    },
+    {
+     "name": "Chlorine",
+     "aliases": [
+      "Cl"
+     ],
+     "wiki": "Chlorine"
+    },
+    {
+     "name": "Argon",
+     "aliases": [
+      "Ar"
+     ],
+     "wiki": "Argon"
+    },
+    {
+     "name": "Manganese",
+     "aliases": [
+      "Mn"
+     ],
+     "wiki": "Manganese"
+    },
+    {
+     "name": "Iron",
+     "aliases": [
+      "Fe"
+     ],
+     "wiki": "Iron"
+    },
+    {
+     "name": "Cobalt",
+     "aliases": [
+      "Co"
+     ],
+     "wiki": "Cobalt"
+    },
+    {
+     "name": "Nickel",
+     "aliases": [
+      "Ni"
+     ],
+     "wiki": "Nickel"
+    },
+    {
+     "name": "Copper",
+     "aliases": [
+      "Cu"
+     ],
+     "wiki": "Copper"
+    },
+    {
+     "name": "Zinc",
+     "aliases": [
+      "Zn"
+     ],
+     "wiki": "Zinc"
+    },
+    {
+     "name": "Arsenic",
+     "aliases": [
+      "As"
+     ],
+     "wiki": "Arsenic"
+    },
+    {
+     "name": "Bromine",
+     "aliases": [
+      "Br"
+     ],
+     "wiki": "Bromine"
+    },
+    {
+     "name": "Krypton",
+     "aliases": [
+      "Kr"
+     ],
+     "wiki": "Krypton"
+    },
+    {
+     "name": "Molybdenum",
+     "aliases": [
+      "Mo"
+     ],
+     "wiki": "Molybdenum"
+    },
+    {
+     "name": "Silver",
+     "aliases": [
+      "Ag"
+     ],
+     "wiki": "Silver"
+    },
+    {
+     "name": "Tin",
+     "aliases": [
+      "Sn"
+     ],
+     "wiki": "Tin"
+    },
+    {
+     "name": "Antimony",
+     "aliases": [
+      "Sb"
+     ],
+     "wiki": "Antimony"
+    },
+    {
+     "name": "Iodine",
+     "aliases": [
+      "I"
+     ],
+     "wiki": "Iodine"
+    },
+    {
+     "name": "Xenon",
+     "aliases": [
+      "Xe"
+     ],
+     "wiki": "Xenon"
+    },
+    {
+     "name": "Lanthanum",
+     "aliases": [
+      "La"
+     ],
+     "wiki": "Lanthanum"
+    },
+    {
+     "name": "Tantalum",
+     "aliases": [
+      "Ta"
+     ],
+     "wiki": "Tantalum"
+    },
+    {
+     "name": "Tungsten",
+     "aliases": [
+      "W"
+     ],
+     "wiki": "Tungsten"
+    },
+    {
+     "name": "Platinum",
+     "aliases": [
+      "Pt"
+     ],
+     "wiki": "Platinum"
+    },
+    {
+     "name": "Gold",
+     "aliases": [
+      "Au"
+     ],
+     "wiki": "Gold"
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Hg"
+     ],
+     "wiki": "Mercury (element)"
+    },
+    {
+     "name": "Lead",
+     "aliases": [
+      "Pb"
+     ],
+     "wiki": "Lead"
+    },
+    {
+     "name": "Bismuth",
+     "aliases": [
+      "Bi"
+     ],
+     "wiki": "Bismuth"
+    },
+    {
+     "name": "Astatine",
+     "aliases": [
+      "At"
+     ],
+     "wiki": "Astatine"
+    },
+    {
+     "name": "Radon",
+     "aliases": [
+      "Rn"
+     ],
+     "wiki": "Radon"
+    },
+    {
+     "name": "Tennessine",
+     "aliases": [
+      "Ts"
+     ],
+     "wiki": "Tennessine"
+    },
+    {
+     "name": "Oganesson",
+     "aliases": [
+      "Og"
+     ],
+     "wiki": "Oganesson"
+    }
+   ]
+  },
+  {
+   "id": "chem-radioactive",
+   "cat": "elements",
+   "text": "Name an element with no stable isotopes.",
+   "answers": [
+    {
+     "name": "Technetium",
+     "aliases": [
+      "Tc"
+     ],
+     "wiki": "Technetium"
+    },
+    {
+     "name": "Promethium",
+     "aliases": [
+      "Pm"
+     ],
+     "wiki": "Promethium"
+    },
+    {
+     "name": "Bismuth",
+     "aliases": [
+      "Bi"
+     ],
+     "wiki": "Bismuth"
+    },
+    {
+     "name": "Polonium",
+     "aliases": [
+      "Po"
+     ],
+     "wiki": "Polonium"
+    },
+    {
+     "name": "Astatine",
+     "aliases": [
+      "At"
+     ],
+     "wiki": "Astatine"
+    },
+    {
+     "name": "Radon",
+     "aliases": [
+      "Rn"
+     ],
+     "wiki": "Radon"
+    },
+    {
+     "name": "Francium",
+     "aliases": [
+      "Fr"
+     ],
+     "wiki": "Francium"
+    },
+    {
+     "name": "Radium",
+     "aliases": [
+      "Ra"
+     ],
+     "wiki": "Radium"
+    },
+    {
+     "name": "Actinium",
+     "aliases": [
+      "Ac"
+     ],
+     "wiki": "Actinium"
+    },
+    {
+     "name": "Thorium",
+     "aliases": [
+      "Th"
+     ],
+     "wiki": "Thorium"
+    },
+    {
+     "name": "Protactinium",
+     "aliases": [
+      "Pa"
+     ],
+     "wiki": "Protactinium"
+    },
+    {
+     "name": "Uranium",
+     "aliases": [
+      "U"
+     ],
+     "wiki": "Uranium"
+    },
+    {
+     "name": "Neptunium",
+     "aliases": [
+      "Np"
+     ],
+     "wiki": "Neptunium"
+    },
+    {
+     "name": "Plutonium",
+     "aliases": [
+      "Pu"
+     ],
+     "wiki": "Plutonium"
+    },
+    {
+     "name": "Americium",
+     "aliases": [
+      "Am"
+     ],
+     "wiki": "Americium"
+    },
+    {
+     "name": "Curium",
+     "aliases": [
+      "Cm"
+     ],
+     "wiki": "Curium"
+    },
+    {
+     "name": "Berkelium",
+     "aliases": [
+      "Bk"
+     ],
+     "wiki": "Berkelium"
+    },
+    {
+     "name": "Californium",
+     "aliases": [
+      "Cf"
+     ],
+     "wiki": "Californium"
+    },
+    {
+     "name": "Einsteinium",
+     "aliases": [
+      "Es"
+     ],
+     "wiki": "Einsteinium"
+    },
+    {
+     "name": "Fermium",
+     "aliases": [
+      "Fm"
+     ],
+     "wiki": "Fermium"
+    },
+    {
+     "name": "Mendelevium",
+     "aliases": [
+      "Md"
+     ],
+     "wiki": "Mendelevium"
+    },
+    {
+     "name": "Nobelium",
+     "aliases": [
+      "No"
+     ],
+     "wiki": "Nobelium"
+    },
+    {
+     "name": "Lawrencium",
+     "aliases": [
+      "Lr"
+     ],
+     "wiki": "Lawrencium"
+    },
+    {
+     "name": "Rutherfordium",
+     "aliases": [
+      "Rf"
+     ],
+     "wiki": "Rutherfordium"
+    },
+    {
+     "name": "Dubnium",
+     "aliases": [
+      "Db"
+     ],
+     "wiki": "Dubnium"
+    },
+    {
+     "name": "Seaborgium",
+     "aliases": [
+      "Sg"
+     ],
+     "wiki": "Seaborgium"
+    },
+    {
+     "name": "Bohrium",
+     "aliases": [
+      "Bh"
+     ],
+     "wiki": "Bohrium"
+    },
+    {
+     "name": "Hassium",
+     "aliases": [
+      "Hs"
+     ],
+     "wiki": "Hassium"
+    },
+    {
+     "name": "Meitnerium",
+     "aliases": [
+      "Mt"
+     ],
+     "wiki": "Meitnerium"
+    },
+    {
+     "name": "Darmstadtium",
+     "aliases": [
+      "Ds"
+     ],
+     "wiki": "Darmstadtium"
+    },
+    {
+     "name": "Roentgenium",
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ],
+     "wiki": "Roentgenium"
+    },
+    {
+     "name": "Copernicium",
+     "aliases": [
+      "Cn"
+     ],
+     "wiki": "Copernicium"
+    },
+    {
+     "name": "Nihonium",
+     "aliases": [
+      "Nh"
+     ],
+     "wiki": "Nihonium"
+    },
+    {
+     "name": "Flerovium",
+     "aliases": [
+      "Fl"
+     ],
+     "wiki": "Flerovium"
+    },
+    {
+     "name": "Moscovium",
+     "aliases": [
+      "Mc"
+     ],
+     "wiki": "Moscovium"
+    },
+    {
+     "name": "Livermorium",
+     "aliases": [
+      "Lv"
+     ],
+     "wiki": "Livermorium"
+    },
+    {
+     "name": "Tennessine",
+     "aliases": [
+      "Ts"
+     ],
+     "wiki": "Tennessine"
+    },
+    {
+     "name": "Oganesson",
+     "aliases": [
+      "Og"
+     ],
+     "wiki": "Oganesson"
+    }
+   ]
+  },
+  {
+   "id": "chem-superheavy",
+   "cat": "elements",
+   "text": "Name an element with an atomic number above 100.",
+   "answers": [
+    {
+     "name": "Mendelevium",
+     "aliases": [
+      "Md"
+     ],
+     "wiki": "Mendelevium"
+    },
+    {
+     "name": "Nobelium",
+     "aliases": [
+      "No"
+     ],
+     "wiki": "Nobelium"
+    },
+    {
+     "name": "Lawrencium",
+     "aliases": [
+      "Lr"
+     ],
+     "wiki": "Lawrencium"
+    },
+    {
+     "name": "Rutherfordium",
+     "aliases": [
+      "Rf"
+     ],
+     "wiki": "Rutherfordium"
+    },
+    {
+     "name": "Dubnium",
+     "aliases": [
+      "Db"
+     ],
+     "wiki": "Dubnium"
+    },
+    {
+     "name": "Seaborgium",
+     "aliases": [
+      "Sg"
+     ],
+     "wiki": "Seaborgium"
+    },
+    {
+     "name": "Bohrium",
+     "aliases": [
+      "Bh"
+     ],
+     "wiki": "Bohrium"
+    },
+    {
+     "name": "Hassium",
+     "aliases": [
+      "Hs"
+     ],
+     "wiki": "Hassium"
+    },
+    {
+     "name": "Meitnerium",
+     "aliases": [
+      "Mt"
+     ],
+     "wiki": "Meitnerium"
+    },
+    {
+     "name": "Darmstadtium",
+     "aliases": [
+      "Ds"
+     ],
+     "wiki": "Darmstadtium"
+    },
+    {
+     "name": "Roentgenium",
+     "aliases": [
+      "Rg",
+      "Rontgenium"
+     ],
+     "wiki": "Roentgenium"
+    },
+    {
+     "name": "Copernicium",
+     "aliases": [
+      "Cn"
+     ],
+     "wiki": "Copernicium"
+    },
+    {
+     "name": "Nihonium",
+     "aliases": [
+      "Nh"
+     ],
+     "wiki": "Nihonium"
+    },
+    {
+     "name": "Flerovium",
+     "aliases": [
+      "Fl"
+     ],
+     "wiki": "Flerovium"
+    },
+    {
+     "name": "Moscovium",
+     "aliases": [
+      "Mc"
+     ],
+     "wiki": "Moscovium"
+    },
+    {
+     "name": "Livermorium",
+     "aliases": [
+      "Lv"
+     ],
+     "wiki": "Livermorium"
+    },
+    {
+     "name": "Tennessine",
+     "aliases": [
+      "Ts"
+     ],
+     "wiki": "Tennessine"
+    },
+    {
+     "name": "Oganesson",
+     "aliases": [
+      "Og"
+     ],
+     "wiki": "Oganesson"
+    }
+   ]
+  },
+  {
+   "id": "chem-body",
+   "cat": "elements",
+   "text": "Name one of the six most common elements in the human body by mass.",
+   "answers": [
+    {
+     "name": "Hydrogen",
+     "aliases": [
+      "H"
+     ],
+     "wiki": "Hydrogen"
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "C"
+     ],
+     "wiki": "Carbon"
+    },
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Oxygen",
+     "aliases": [
+      "O"
+     ],
+     "wiki": "Oxygen"
+    },
+    {
+     "name": "Phosphorus",
+     "aliases": [
+      "P"
+     ],
+     "wiki": "Phosphorus"
+    },
+    {
+     "name": "Calcium",
+     "aliases": [
+      "Ca"
+     ],
+     "wiki": "Calcium"
+    }
+   ]
+  },
+  {
+   "id": "chem-liquid",
+   "cat": "elements",
+   "text": "Name an element that is liquid at room temperature or melts in your hand.",
+   "answers": [
+    {
+     "name": "Gallium",
+     "aliases": [
+      "Ga"
+     ],
+     "wiki": "Gallium"
+    },
+    {
+     "name": "Bromine",
+     "aliases": [
+      "Br"
+     ],
+     "wiki": "Bromine"
+    },
+    {
+     "name": "Caesium",
+     "aliases": [
+      "Cs",
+      "Cesium"
+     ],
+     "wiki": "Caesium"
+    },
+    {
+     "name": "Mercury",
+     "aliases": [
+      "Hg"
+     ],
+     "wiki": "Mercury (element)"
+    }
+   ]
+  },
+  {
+   "id": "chem-starts-B",
+   "cat": "elements",
+   "text": "Name an element whose name starts with B.",
+   "answers": [
+    {
+     "name": "Beryllium",
+     "aliases": [
+      "Be"
+     ],
+     "wiki": "Beryllium"
+    },
+    {
+     "name": "Boron",
+     "aliases": [
+      "B"
+     ],
+     "wiki": "Boron"
+    },
+    {
+     "name": "Bromine",
+     "aliases": [
+      "Br"
+     ],
+     "wiki": "Bromine"
+    },
+    {
+     "name": "Barium",
+     "aliases": [
+      "Ba"
+     ],
+     "wiki": "Barium"
+    },
+    {
+     "name": "Bismuth",
+     "aliases": [
+      "Bi"
+     ],
+     "wiki": "Bismuth"
+    },
+    {
+     "name": "Berkelium",
+     "aliases": [
+      "Bk"
+     ],
+     "wiki": "Berkelium"
+    },
+    {
+     "name": "Bohrium",
+     "aliases": [
+      "Bh"
+     ],
+     "wiki": "Bohrium"
+    }
+   ]
+  },
+  {
+   "id": "chem-starts-C",
+   "cat": "elements",
+   "text": "Name an element whose name starts with C.",
+   "answers": [
+    {
+     "name": "Carbon",
+     "aliases": [
+      "C"
+     ],
+     "wiki": "Carbon"
+    },
+    {
+     "name": "Chlorine",
+     "aliases": [
+      "Cl"
+     ],
+     "wiki": "Chlorine"
+    },
+    {
+     "name": "Calcium",
+     "aliases": [
+      "Ca"
+     ],
+     "wiki": "Calcium"
+    },
+    {
+     "name": "Chromium",
+     "aliases": [
+      "Cr"
+     ],
+     "wiki": "Chromium"
+    },
+    {
+     "name": "Cobalt",
+     "aliases": [
+      "Co"
+     ],
+     "wiki": "Cobalt"
+    },
+    {
+     "name": "Copper",
+     "aliases": [
+      "Cu"
+     ],
+     "wiki": "Copper"
+    },
+    {
+     "name": "Cadmium",
+     "aliases": [
+      "Cd"
+     ],
+     "wiki": "Cadmium"
+    },
+    {
+     "name": "Caesium",
+     "aliases": [
+      "Cs",
+      "Cesium"
+     ],
+     "wiki": "Caesium"
+    },
+    {
+     "name": "Cerium",
+     "aliases": [
+      "Ce"
+     ],
+     "wiki": "Cerium"
+    },
+    {
+     "name": "Curium",
+     "aliases": [
+      "Cm"
+     ],
+     "wiki": "Curium"
+    },
+    {
+     "name": "Californium",
+     "aliases": [
+      "Cf"
+     ],
+     "wiki": "Californium"
+    },
+    {
+     "name": "Copernicium",
+     "aliases": [
+      "Cn"
+     ],
+     "wiki": "Copernicium"
+    }
+   ]
+  },
+  {
+   "id": "chem-starts-N",
+   "cat": "elements",
+   "text": "Name an element whose name starts with N.",
+   "answers": [
+    {
+     "name": "Nitrogen",
+     "aliases": [
+      "N"
+     ],
+     "wiki": "Nitrogen"
+    },
+    {
+     "name": "Neon",
+     "aliases": [
+      "Ne"
+     ],
+     "wiki": "Neon"
+    },
+    {
+     "name": "Nickel",
+     "aliases": [
+      "Ni"
+     ],
+     "wiki": "Nickel"
+    },
+    {
+     "name": "Niobium",
+     "aliases": [
+      "Nb"
+     ],
+     "wiki": "Niobium"
+    },
+    {
+     "name": "Neodymium",
+     "aliases": [
+      "Nd"
+     ],
+     "wiki": "Neodymium"
+    },
+    {
+     "name": "Neptunium",
+     "aliases": [
+      "Np"
+     ],
+     "wiki": "Neptunium"
+    },
+    {
+     "name": "Nobelium",
+     "aliases": [
+      "No"
+     ],
+     "wiki": "Nobelium"
+    },
+    {
+     "name": "Nihonium",
+     "aliases": [
+      "Nh"
+     ],
+     "wiki": "Nihonium"
+    }
+   ]
+  },
+  {
+   "id": "chem-starts-P",
+   "cat": "elements",
+   "text": "Name an element whose name starts with P.",
+   "answers": [
+    {
+     "name": "Phosphorus",
+     "aliases": [
+      "P"
+     ],
+     "wiki": "Phosphorus"
+    },
+    {
+     "name": "Potassium",
+     "aliases": [
+      "K"
+     ],
+     "wiki": "Potassium"
+    },
+    {
+     "name": "Palladium",
+     "aliases": [
+      "Pd"
+     ],
+     "wiki": "Palladium"
+    },
+    {
+     "name": "Praseodymium",
+     "aliases": [
+      "Pr"
+     ],
+     "wiki": "Praseodymium"
+    },
+    {
+     "name": "Promethium",
+     "aliases": [
+      "Pm"
+     ],
+     "wiki": "Promethium"
+    },
+    {
+     "name": "Platinum",
+     "aliases": [
+      "Pt"
+     ],
+     "wiki": "Platinum"
+    },
+    {
+     "name": "Polonium",
+     "aliases": [
+      "Po"
+     ],
+     "wiki": "Polonium"
+    },
+    {
+     "name": "Protactinium",
+     "aliases": [
+      "Pa"
+     ],
+     "wiki": "Protactinium"
+    },
+    {
+     "name": "Plutonium",
+     "aliases": [
+      "Pu"
+     ],
+     "wiki": "Plutonium"
+    }
+   ]
+  },
+  {
+   "id": "chem-starts-S",
+   "cat": "elements",
+   "text": "Name an element whose name starts with S.",
+   "answers": [
+    {
+     "name": "Sodium",
+     "aliases": [
+      "Na"
+     ],
+     "wiki": "Sodium"
+    },
+    {
+     "name": "Silicon",
+     "aliases": [
+      "Si"
+     ],
+     "wiki": "Silicon"
+    },
+    {
+     "name": "Sulfur",
+     "aliases": [
+      "S",
+      "Sulphur"
+     ],
+     "wiki": "Sulfur"
+    },
+    {
+     "name": "Scandium",
+     "aliases": [
+      "Sc"
+     ],
+     "wiki": "Scandium"
+    },
+    {
+     "name": "Selenium",
+     "aliases": [
+      "Se"
+     ],
+     "wiki": "Selenium"
+    },
+    {
+     "name": "Strontium",
+     "aliases": [
+      "Sr"
+     ],
+     "wiki": "Strontium"
+    },
+    {
+     "name": "Silver",
+     "aliases": [
+      "Ag"
+     ],
+     "wiki": "Silver"
+    },
+    {
+     "name": "Samarium",
+     "aliases": [
+      "Sm"
+     ],
+     "wiki": "Samarium"
+    },
+    {
+     "name": "Seaborgium",
+     "aliases": [
+      "Sg"
+     ],
+     "wiki": "Seaborgium"
+    }
+   ]
+  },
+  {
+   "id": "chem-starts-T",
+   "cat": "elements",
+   "text": "Name an element whose name starts with T.",
+   "answers": [
+    {
+     "name": "Titanium",
+     "aliases": [
+      "Ti"
+     ],
+     "wiki": "Titanium"
+    },
+    {
+     "name": "Technetium",
+     "aliases": [
+      "Tc"
+     ],
+     "wiki": "Technetium"
+    },
+    {
+     "name": "Tin",
+     "aliases": [
+      "Sn"
+     ],
+     "wiki": "Tin"
+    },
+    {
+     "name": "Tellurium",
+     "aliases": [
+      "Te"
+     ],
+     "wiki": "Tellurium"
+    },
+    {
+     "name": "Terbium",
+     "aliases": [
+      "Tb"
+     ],
+     "wiki": "Terbium"
+    },
+    {
+     "name": "Thulium",
+     "aliases": [
+      "Tm"
+     ],
+     "wiki": "Thulium"
+    },
+    {
+     "name": "Tantalum",
+     "aliases": [
+      "Ta"
+     ],
+     "wiki": "Tantalum"
+    },
+    {
+     "name": "Tungsten",
+     "aliases": [
+      "W"
+     ],
+     "wiki": "Tungsten"
+    },
+    {
+     "name": "Thallium",
+     "aliases": [
+      "Tl"
+     ],
+     "wiki": "Thallium"
+    },
+    {
+     "name": "Thorium",
+     "aliases": [
+      "Th"
+     ],
+     "wiki": "Thorium"
+    },
+    {
+     "name": "Tennessine",
+     "aliases": [
+      "Ts"
+     ],
+     "wiki": "Tennessine"
+    }
+   ]
+  },
+  {
+   "id": "chem-sym-C",
+   "cat": "elements",
+   "text": "Name an element whose symbol starts with C.",
+   "answers": [
+    {
+     "name": "Carbon",
+     "aliases": [
+      "C"
+     ],
+     "wiki": "Carbon"
+    },
+    {
+     "name": "Chlorine",
+     "aliases": [
+      "Cl"
+     ],
+     "wiki": "Chlorine"
+    },
+    {
+     "name": "Calcium",
+     "aliases": [
+      "Ca"
+     ],
+     "wiki": "Calcium"
+    },
+    {
+     "name": "Chromium",
+     "aliases": [
+      "Cr"
+     ],
+     "wiki": "Chromium"
+    },
+    {
+     "name": "Cobalt",
+     "aliases": [
+      "Co"
+     ],
+     "wiki": "Cobalt"
+    },
+    {
+     "name": "Copper",
+     "aliases": [
+      "Cu"
+     ],
+     "wiki": "Copper"
+    },
+    {
+     "name": "Cadmium",
+     "aliases": [
+      "Cd"
+     ],
+     "wiki": "Cadmium"
+    },
+    {
+     "name": "Caesium",
+     "aliases": [
+      "Cs",
+      "Cesium"
+     ],
+     "wiki": "Caesium"
+    },
+    {
+     "name": "Cerium",
+     "aliases": [
+      "Ce"
+     ],
+     "wiki": "Cerium"
+    },
+    {
+     "name": "Curium",
+     "aliases": [
+      "Cm"
+     ],
+     "wiki": "Curium"
+    },
+    {
+     "name": "Californium",
+     "aliases": [
+      "Cf"
+     ],
+     "wiki": "Californium"
+    },
+    {
+     "name": "Copernicium",
+     "aliases": [
+      "Cn"
+     ],
+     "wiki": "Copernicium"
+    }
+   ]
+  },
+  {
+   "id": "chem-sym-S",
+   "cat": "elements",
+   "text": "Name an element whose symbol starts with S.",
+   "answers": [
+    {
+     "name": "Silicon",
+     "aliases": [
+      "Si"
+     ],
+     "wiki": "Silicon"
+    },
+    {
+     "name": "Sulfur",
+     "aliases": [
+      "S",
+      "Sulphur"
+     ],
+     "wiki": "Sulfur"
+    },
+    {
+     "name": "Scandium",
+     "aliases": [
+      "Sc"
+     ],
+     "wiki": "Scandium"
+    },
+    {
+     "name": "Selenium",
+     "aliases": [
+      "Se"
+     ],
+     "wiki": "Selenium"
+    },
+    {
+     "name": "Strontium",
+     "aliases": [
+      "Sr"
+     ],
+     "wiki": "Strontium"
+    },
+    {
+     "name": "Tin",
+     "aliases": [
+      "Sn"
+     ],
+     "wiki": "Tin"
+    },
+    {
+     "name": "Antimony",
+     "aliases": [
+      "Sb"
+     ],
+     "wiki": "Antimony"
+    },
+    {
+     "name": "Samarium",
+     "aliases": [
+      "Sm"
+     ],
+     "wiki": "Samarium"
+    },
+    {
+     "name": "Seaborgium",
+     "aliases": [
+      "Sg"
+     ],
+     "wiki": "Seaborgium"
+    }
+   ]
+  },
+  {
+   "id": "chem-acid",
+   "cat": "compounds",
+   "text": "Name an acid.",
+   "wikiAuto": true,
+   "answers": [
+    "Hydrochloric acid",
+    "Sulfuric acid",
+    "Citric acid",
+    "Acetic acid",
+    "Nitric acid",
+    "Lactic acid",
+    "Carbonic acid",
+    "Ascorbic acid",
+    "Phosphoric acid",
+    "Hydrofluoric acid",
+    "Formic acid",
+    [
+     "Deoxyribonucleic acid",
+     "DNA"
+    ],
+    [
+     "Ribonucleic acid",
+     "RNA"
+    ],
+    "Amino acid",
+    [
+     "Acetylsalicylic acid",
+     "aspirin"
+    ],
+    "Folic acid",
+    "Boric acid",
+    "Salicylic acid",
+    "Uric acid",
+    "Oxalic acid",
+    "Hydrobromic acid",
+    "Hydroiodic acid",
+    "Perchloric acid",
+    "Benzoic acid",
+    "Malic acid",
+    "Tartaric acid",
+    "Hyaluronic acid",
+    "Glycolic acid",
+    "Butyric acid",
+    "Stearic acid",
+    "Oleic acid",
+    "Palmitic acid",
+    "Sulfurous acid",
+    "Nitrous acid",
+    "Hypochlorous acid",
+    [
+     "Hydrogen cyanide",
+     "Hydrocyanic acid",
+     "prussic acid"
+    ],
+    "Chromic acid",
+    "Fumaric acid",
+    "Succinic acid",
+    "Pyruvic acid",
+    "Glutamic acid",
+    "Aspartic acid",
+    "Fluoroantimonic acid",
+    "Triflic acid",
+    "Picric acid",
+    "Linoleic acid",
+    "Valproic acid",
+    "Tannic acid",
+    "Gamma-Aminobutyric acid",
+    "Arachidonic acid",
+    "Retinoic acid",
+    "Phosphorous acid",
+    [
+     "Hydrogen sulfide",
+     "Hydrosulfuric acid"
+    ],
+    "Silicic acid",
+    "Fluorosulfuric acid",
+    "Chloroacetic acid",
+    "Propionic acid",
+    "Caproic acid",
+    "Lauric acid",
+    "Mandelic acid",
+    "Gallic acid",
+    "Kojic acid",
+    "Lipoic acid",
+    "Abscisic acid",
+    "Gibberellic acid",
+    "Cyanuric acid",
+    "Carboxylic acid",
+    "Fatty acid",
+    "Nucleic acid"
+   ]
+  },
+  {
+   "id": "chem-hydrocarbon",
+   "cat": "compounds",
+   "text": "Name a hydrocarbon.",
+   "wikiAuto": true,
+   "answers": [
+    "Methane",
+    "Propane",
+    "Butane",
+    "Ethane",
+    "Octane",
+    "Benzene",
+    "Hexane",
+    "Pentane",
+    [
+     "Ethylene",
+     "ethene"
+    ],
+    [
+     "Acetylene",
+     "ethyne"
+    ],
+    "Heptane",
+    "Toluene",
+    "Decane",
+    "Nonane",
+    [
+     "Propylene",
+     "propene"
+    ],
+    "Xylene",
+    "Naphthalene",
+    "Cyclohexane",
+    "Isobutane",
+    "Isooctane",
+    "Styrene",
+    [
+     "1,3-Butadiene",
+     "butadiene"
+    ],
+    "Isoprene",
+    "Anthracene",
+    "Cyclopropane",
+    [
+     "Propyne",
+     "methylacetylene"
+    ],
+    [
+     "Butene",
+     "butylene"
+    ],
+    "Limonene",
+    "Squalene",
+    "Pentene",
+    "Hexene",
+    "Cyclobutane",
+    "Cyclopentane",
+    "Cubane",
+    "Neopentane",
+    "Pinene",
+    "Azulene",
+    "Pyrene",
+    "Phenanthrene",
+    "Biphenyl",
+    "Dodecane",
+    "Undecane",
+    "Eicosane",
+    "Cyclooctatetraene",
+    "Adamantane",
+    "Prismane",
+    "Dodecahedrane",
+    "Lycopene",
+    "Beta-Carotene",
+    "Mesitylene",
+    "Cumene",
+    "Ethylbenzene",
+    "Tetracene",
+    "Coronene",
+    "Hexatriacontane"
+   ]
+  },
+  {
+   "id": "chem-alcohol",
+   "cat": "compounds",
+   "text": "Name an alcohol (the chemical kind).",
+   "wikiAuto": true,
+   "answers": [
+    "Ethanol",
+    "Methanol",
+    [
+     "Isopropyl alcohol",
+     "isopropanol",
+     "rubbing alcohol",
+     "2-propanol"
+    ],
+    [
+     "Propanol",
+     "1-propanol",
+     "n-propanol"
+    ],
+    [
+     "Glycerol",
+     "glycerin",
+     "glycerine"
+    ],
+    [
+     "Ethylene glycol",
+     "antifreeze"
+    ],
+    [
+     "Butanol",
+     "butyl alcohol",
+     "1-butanol"
+    ],
+    "Menthol",
+    "Cholesterol",
+    "Sorbitol",
+    "Xylitol",
+    "Propylene glycol",
+    "Mannitol",
+    "Erythritol",
+    [
+     "Benzyl alcohol"
+    ],
+    "Pentanol",
+    "Hexanol",
+    "Octanol",
+    [
+     "Tert-Butyl alcohol",
+     "tert-butanol"
+    ],
+    "Cetyl alcohol",
+    "Retinol",
+    "Geraniol",
+    "Linalool",
+    "Terpineol",
+    "Borneol",
+    "Inositol",
+    "Phytol",
+    "Ethchlorvynol",
+    "Cyclohexanol",
+    "Allyl alcohol",
+    "Lanosterol",
+    "Stearyl alcohol",
+    "Cinnamyl alcohol",
+    "Furfuryl alcohol",
+    "Ergosterol",
+    "Isoamyl alcohol",
+    "Fusel alcohol",
+    "Lauryl alcohol",
+    "Maltitol",
+    "Lactitol",
+    "Arabitol",
+    "Ribitol",
+    "Pentaerythritol",
+    "Calciferol",
+    "Heptanol"
+   ]
+  },
+  {
+   "id": "chem-sugar",
+   "cat": "compounds",
+   "text": "Name a sugar (a specific carbohydrate).",
+   "wikiAuto": true,
+   "answers": [
+    "Glucose",
+    "Fructose",
+    "Sucrose",
+    "Lactose",
+    "Maltose",
+    "Galactose",
+    "Ribose",
+    [
+     "Dextrose"
+    ],
+    "Deoxyribose",
+    "Mannose",
+    "Xylose",
+    "Trehalose",
+    "Arabinose",
+    "Raffinose",
+    "Cellobiose",
+    "Sorbose",
+    "Tagatose",
+    "Allulose",
+    "Isomaltose",
+    "Stachyose",
+    "Erythrose",
+    "Threose",
+    "Ribulose",
+    "Xylulose",
+    "Glyceraldehyde",
+    "Dihydroxyacetone",
+    "Sedoheptulose",
+    "Fucose",
+    "Rhamnose",
+    "Lactulose",
+    "Melibiose",
+    "Turanose",
+    "Kestose",
+    "Isomaltulose",
+    "Altrose",
+    "Gulose",
+    "Idose",
+    "Talose",
+    "Allose",
+    "Lyxose",
+    "Psicose"
+   ]
+  },
+  {
+   "id": "chem-carbon-allotrope",
+   "cat": "compounds",
+   "text": "Name a form (allotrope) of carbon.",
+   "wikiAuto": true,
+   "answers": [
+    "Diamond",
+    "Graphite",
+    "Graphene",
+    [
+     "Fullerene",
+     "buckyball",
+     "buckminsterfullerene",
+     "C60"
+    ],
+    [
+     "Carbon nanotube",
+     "nanotube"
+    ],
+    [
+     "Amorphous carbon"
+    ],
+    "Charcoal",
+    "Lonsdaleite",
+    "Glassy carbon",
+    "Carbon nanofoam",
+    "Q-carbon",
+    "Graphyne",
+    "Cyclocarbon",
+    "Linear acetylenic carbon",
+    "Carbon fiber",
+    "Soot",
+    "Coke (fuel)",
+    "Activated carbon",
+    "Diamond-like carbon",
+    "Carbon nanobud",
+    "Carbon black",
+    "Fullerite",
+    "Schwarzite",
+    "Penta-graphene"
+   ]
+  },
+  {
+   "id": "chem-polymer",
+   "cat": "compounds",
+   "text": "Name a polymer.",
+   "wikiAuto": true,
+   "answers": [
+    [
+     "Polyethylene",
+     "polythene",
+     "HDPE",
+     "LDPE"
+    ],
+    "Nylon",
+    [
+     "Polyvinyl chloride",
+     "PVC"
+    ],
+    "Polystyrene",
+    [
+     "Polypropylene"
+    ],
+    "Polyester",
+    [
+     "Polytetrafluoroethylene",
+     "Teflon",
+     "PTFE"
+    ],
+    [
+     "Polyethylene terephthalate",
+     "PET",
+     "PETE"
+    ],
+    "Kevlar",
+    [
+     "Natural rubber",
+     "rubber",
+     "latex"
+    ],
+    "Silicone",
+    "Polyurethane",
+    [
+     "Poly(methyl methacrylate)",
+     "PMMA",
+     "acrylic",
+     "plexiglass",
+     "Plexiglas",
+     "Lucite"
+    ],
+    "Cellulose",
+    "Starch",
+    [
+     "DNA"
+    ],
+    [
+     "Protein"
+    ],
+    "Polycarbonate",
+    "Bakelite",
+    "Neoprene",
+    [
+     "Acrylonitrile butadiene styrene",
+     "ABS"
+    ],
+    "Chitin",
+    "Lignin",
+    "Spandex",
+    "Rayon",
+    "Epoxy",
+    [
+     "Polylactic acid",
+     "PLA"
+    ],
+    "Glycogen",
+    "Collagen",
+    "Keratin",
+    "Polyacrylamide",
+    "Polyvinyl alcohol",
+    "Polyvinyl acetate",
+    "Polyimide",
+    "Nomex",
+    "Melamine resin",
+    "Polyoxymethylene",
+    "Polysulfone",
+    "Polyisoprene",
+    "Polybutadiene",
+    "Styrene-butadiene",
+    "Gutta-percha",
+    "Silk",
+    "Wool",
+    "Pectin",
+    "Agarose",
+    "Polyglycolic acid",
+    "Dextran",
+    "Inulin",
+    "Polyaniline",
+    "Polyacetylene",
+    "Polyetheretherketone",
+    "Parylene",
+    "Saran (plastic)"
+   ]
+  },
+  {
+   "id": "chem-ionic",
+   "cat": "compounds",
+   "text": "Name an ionic compound (a salt) by its chemical name.",
+   "wikiAuto": true,
+   "answers": [
+    "Sodium chloride",
+    "Potassium chloride",
+    "Calcium carbonate",
+    [
+     "Sodium bicarbonate",
+     "sodium hydrogen carbonate"
+    ],
+    "Calcium chloride",
+    "Magnesium sulfate",
+    "Sodium hydroxide",
+    "Potassium iodide",
+    "Sodium fluoride",
+    "Ammonium nitrate",
+    [
+     "Copper(II) sulfate",
+     "copper sulfate"
+    ],
+    "Silver nitrate",
+    "Potassium nitrate",
+    "Sodium carbonate",
+    "Calcium sulfate",
+    "Lithium carbonate",
+    "Magnesium oxide",
+    "Potassium hydroxide",
+    "Calcium hydroxide",
+    "Sodium nitrate",
+    "Barium sulfate",
+    [
+     "Iron(III) oxide",
+     "iron oxide",
+     "ferric oxide",
+     "rust"
+    ],
+    "Zinc oxide",
+    [
+     "Aluminium oxide",
+     "aluminum oxide",
+     "alumina"
+    ],
+    "Lithium chloride",
+    "Magnesium chloride",
+    "Calcium phosphate",
+    "Sodium sulfate",
+    "Potassium permanganate",
+    "Ammonium chloride",
+    "Sodium hypochlorite",
+    "Calcium oxide",
+    "Potassium chlorate",
+    "Sodium nitrite",
+    "Silver chloride",
+    "Lead(II) nitrate",
+    "Potassium dichromate",
+    "Sodium phosphate",
+    "Calcium fluoride",
+    "Barium chloride",
+    "Strontium chloride",
+    "Cobalt(II) chloride",
+    "Sodium iodide",
+    "Potassium bromide",
+    "Sodium sulfide",
+    "Magnesium hydroxide",
+    "Potassium carbonate",
+    "Ammonium sulfate",
+    "Sodium acetate",
+    "Calcium nitrate",
+    "Iron(II) sulfate",
+    "Zinc sulfate",
+    "Sodium thiosulfate",
+    "Potassium cyanide",
+    "Sodium azide",
+    "Lithium fluoride",
+    "Cesium chloride",
+    "Silver bromide",
+    "Lithium hydroxide",
+    "Sodium borate",
+    "Potassium sulfate",
+    "Copper(II) chloride",
+    "Nickel(II) chloride",
+    "Tin(II) fluoride"
+   ]
+  },
+  {
+   "id": "chem-gas-compound",
+   "cat": "compounds",
+   "text": "Name a compound (not an element) that is a gas at room temperature.",
+   "wikiAuto": true,
+   "answers": [
+    "Carbon dioxide",
+    "Methane",
+    "Carbon monoxide",
+    "Ammonia",
+    [
+     "Nitrous oxide",
+     "laughing gas"
+    ],
+    "Propane",
+    "Butane",
+    [
+     "Hydrogen sulfide"
+    ],
+    "Sulfur dioxide",
+    "Nitrogen dioxide",
+    [
+     "Hydrogen chloride"
+    ],
+    [
+     "Ethylene",
+     "ethene"
+    ],
+    [
+     "Acetylene",
+     "ethyne"
+    ],
+    "Ethane",
+    "Nitric oxide",
+    [
+     "Hydrogen cyanide"
+    ],
+    "Sulfur hexafluoride",
+    "Chlorofluorocarbon",
+    [
+     "Hydrogen fluoride"
+    ],
+    "Phosgene",
+    "Formaldehyde",
+    "Chlorine dioxide",
+    "Phosphine",
+    "Arsine",
+    "Silane",
+    "Diborane",
+    "Dimethyl ether",
+    "Chloromethane",
+    "Hydrogen bromide",
+    "Hydrogen iodide",
+    "Nitrogen trifluoride",
+    "Carbonyl sulfide",
+    "Tetrafluoromethane",
+    "Propylene",
+    "Isobutane",
+    "Vinyl chloride",
+    "Ethylene oxide",
+    "Hydrogen selenide",
+    "Stibine",
+    "Germane",
+    "Boron trifluoride",
+    "Dichlorodifluoromethane",
+    "Fluoromethane",
+    "Methylamine",
+    "Cyanogen",
+    "Dinitrogen tetroxide",
+    "Sulfur trioxide",
+    "Ketene",
+    "Chlorodifluoromethane",
+    "Tungsten hexafluoride",
+    "Uranium hexafluoride"
+   ]
+  },
+  {
+   "id": "chem-common-name",
+   "cat": "compounds",
+   "text": "Name a chemical compound you would find at home (by its common name).",
+   "wikiAuto": false,
+   "answers": [
+    "Water",
+    [
+     "Table salt",
+     "salt"
+    ],
+    [
+     "Baking soda"
+    ],
+    [
+     "Bleach"
+    ],
+    [
+     "Vinegar"
+    ],
+    [
+     "Sugar",
+     "table sugar"
+    ],
+    [
+     "Rubbing alcohol"
+    ],
+    [
+     "Hydrogen peroxide"
+    ],
+    [
+     "Ammonia"
+    ],
+    [
+     "Baking powder"
+    ],
+    [
+     "Epsom salt"
+    ],
+    [
+     "Chalk"
+    ],
+    [
+     "Rust"
+    ],
+    [
+     "Lye",
+     "drain cleaner"
+    ],
+    [
+     "Washing soda"
+    ],
+    [
+     "Borax"
+    ],
+    [
+     "Caffeine"
+    ],
+    [
+     "Aspirin"
+    ],
+    [
+     "Acetone",
+     "nail polish remover"
+    ],
+    [
+     "Antifreeze"
+    ],
+    [
+     "Ibuprofen"
+    ],
+    [
+     "Acetaminophen",
+     "paracetamol",
+     "Tylenol"
+    ],
+    [
+     "Fluoride",
+     "sodium fluoride"
+    ],
+    [
+     "MSG",
+     "monosodium glutamate"
+    ],
+    [
+     "Cream of tartar"
+    ],
+    [
+     "Citric acid"
+    ],
+    [
+     "Glycerin",
+     "glycerol"
+    ],
+    [
+     "Propane"
+    ],
+    [
+     "Butane"
+    ],
+    [
+     "Isopropyl alcohol",
+     "isopropanol"
+    ],
+    [
+     "Milk of magnesia"
+    ],
+    [
+     "Plaster of Paris"
+    ],
+    [
+     "Gypsum"
+    ],
+    [
+     "Saltpeter",
+     "potassium nitrate"
+    ],
+    [
+     "Dry ice"
+    ],
+    [
+     "Muriatic acid"
+    ],
+    [
+     "Mothballs",
+     "naphthalene"
+    ],
+    [
+     "Menthol"
+    ],
+    [
+     "Sucralose"
+    ],
+    [
+     "Aspartame"
+    ],
+    [
+     "Quicklime"
+    ],
+    [
+     "Slaked lime"
+    ],
+    [
+     "Silica gel"
+    ],
+    [
+     "Calcium carbonate"
+    ],
+    [
+     "Sodium bicarbonate"
+    ],
+    [
+     "Sodium chloride"
+    ],
+    [
+     "Ethanol"
+    ],
+    [
+     "Petroleum jelly",
+     "vaseline"
+    ],
+    [
+     "Mineral oil"
+    ],
+    [
+     "Charcoal"
+    ],
+    [
+     "Trisodium phosphate",
+     "TSP"
+    ]
+   ]
+  },
+  {
+   "id": "chem-drug-molecule",
+   "cat": "compounds",
+   "text": "Name a drug or medicine by the name of its molecule.",
+   "wikiAuto": true,
+   "answers": [
+    [
+     "Aspirin",
+     "acetylsalicylic acid"
+    ],
+    "Ibuprofen",
+    [
+     "Paracetamol",
+     "acetaminophen"
+    ],
+    "Caffeine",
+    "Penicillin",
+    "Morphine",
+    "Insulin",
+    "Nicotine",
+    "Amoxicillin",
+    "Naproxen",
+    "Metformin",
+    "Codeine",
+    "Fentanyl",
+    "Adrenaline",
+    "Diphenhydramine",
+    "Lidocaine",
+    "Atorvastatin",
+    "Sertraline",
+    "Fluoxetine",
+    "Omeprazole",
+    "Cetirizine",
+    "Loratadine",
+    "Melatonin",
+    "Dopamine",
+    "Serotonin",
+    "Testosterone",
+    "Estrogen",
+    "Cortisol",
+    "Prednisone",
+    "Warfarin",
+    "Heparin",
+    "Digoxin",
+    "Quinine",
+    "Chloroquine",
+    "Hydroxychloroquine",
+    "Ivermectin",
+    "Remdesivir",
+    "Oseltamivir",
+    "Lisinopril",
+    "Amlodipine",
+    "Levothyroxine",
+    "Albuterol",
+    "Diazepam",
+    "Alprazolam",
+    "Methylphenidate",
+    "Amphetamine",
+    "Ketamine",
+    "Propofol",
+    "Oxycodone",
+    "Hydrocodone",
+    "Tramadol",
+    "Methadone",
+    "Naloxone",
+    "Sildenafil",
+    "Finasteride",
+    "Minoxidil",
+    "Doxycycline",
+    "Ciprofloxacin",
+    "Azithromycin",
+    "Vancomycin",
+    "Streptomycin",
+    "Tetracycline",
+    "Atropine",
+    "Epinephrine",
+    "Nitroglycerin",
+    "Semaglutide",
+    "Tirzepatide",
+    "Gabapentin",
+    "Pregabalin",
+    "Lithium carbonate",
+    "Valproic acid",
+    "Clozapine",
+    "Haloperidol",
+    "Risperidone",
+    "Pseudoephedrine",
+    "Dextromethorphan",
+    "Guaifenesin",
+    "Loperamide",
+    "Bismuth subsalicylate",
+    "Ranitidine",
+    "Famotidine",
+    "Montelukast"
+   ]
+  }
+ ]
+}

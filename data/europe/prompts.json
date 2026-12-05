@@ -1,0 +1,2972 @@
+{
+ "game": "europe",
+ "vocab": [
+  "Australia",
+  "Georgia",
+  "Armenia",
+  "Azerbaijan",
+  "Kazakhstan",
+  "Kosovo",
+  "Israel",
+  "Lebanon",
+  "Syria",
+  "Iraq",
+  "Iran",
+  "Morocco",
+  "Algeria",
+  "Tunisia",
+  "Libya",
+  "Egypt",
+  "United States",
+  "Canada",
+  "Mexico",
+  "Brazil",
+  "Argentina",
+  "Chile",
+  "Peru",
+  "Colombia",
+  "China",
+  "Japan",
+  "India",
+  "Pakistan",
+  "Mongolia",
+  "North Korea",
+  "South Korea",
+  "Greenland",
+  "Faroe Islands",
+  "Gibraltar",
+  "England",
+  "Scotland",
+  "Wales",
+  "Northern Ireland",
+  "Transnistria",
+  "Northern Cyprus",
+  "Yugoslavia",
+  "Soviet Union",
+  "Czechoslovakia",
+  "Prussia",
+  "Malaysia",
+  "Mali",
+  "Somalia",
+  "Serbia and Montenegro",
+  "Macau",
+  "Malawi",
+  "Oman",
+  "Yemen",
+  "Jordan",
+  "Kuwait",
+  "Qatar",
+  "Bahrain",
+  "Cuba",
+  "Chad",
+  "Niger",
+  "Nigeria",
+  "Uganda",
+  "Rwanda",
+  "Burundi",
+  "Gambia",
+  "Guinea",
+  "Ghana",
+  "Benin",
+  "Togo",
+  "Gabon",
+  "Kenya",
+  "Laos",
+  "Nepal",
+  "Bhutan",
+  "Tonga",
+  "Samoa",
+  "Fiji",
+  "Haiti",
+  "Panama",
+  "Belize",
+  "Bolivia",
+  "Ecuador",
+  "Uruguay",
+  "Paraguay",
+  "Venezuela",
+  "Guyana",
+  "Suriname",
+  "Vietnam",
+  "Thailand",
+  "Cambodia",
+  "Myanmar",
+  "Indonesia",
+  "Philippines",
+  "Singapore",
+  "Brunei",
+  "Taiwan",
+  "Afghanistan",
+  "Turkmenistan",
+  "Uzbekistan",
+  "Tajikistan",
+  "Kyrgyzstan",
+  "Saudi Arabia",
+  "Sudan",
+  "Ethiopia",
+  "Eritrea",
+  "Tanzania",
+  "Zambia",
+  "Zimbabwe",
+  "Botswana",
+  "Namibia",
+  "Angola",
+  "Mozambique",
+  "Madagascar",
+  "Mauritius",
+  "South Africa",
+  "Lesotho",
+  "Eswatini",
+  "Senegal",
+  "Liberia",
+  "Sierra Leone",
+  "New Zealand",
+  "Papua New Guinea",
+  "Sri Lanka",
+  "Bangladesh",
+  "Maldives",
+  "Jamaica",
+  "Bahamas",
+  "Barbados",
+  "Grenada",
+  "Dominica",
+  "Honduras",
+  "Guatemala",
+  "Nicaragua",
+  "El Salvador",
+  "Costa Rica"
+ ],
+ "prompts": [
+  {
+   "id": "eu-eu",
+   "text": "Name a member of the European Union.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "France",
+     "tier": 0
+    },
+    {
+     "name": "Spain",
+     "tier": 0
+    },
+    {
+     "name": "Italy",
+     "tier": 1
+    },
+    {
+     "name": "Poland",
+     "tier": 1
+    },
+    {
+     "name": "Netherlands",
+     "tier": 1,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Czech Republic",
+     "tier": 2,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Portugal",
+     "tier": 2
+    },
+    {
+     "name": "Sweden",
+     "tier": 2
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Romania",
+     "tier": 2
+    },
+    {
+     "name": "Greece",
+     "tier": 2
+    },
+    {
+     "name": "Hungary",
+     "tier": 3
+    },
+    {
+     "name": "Denmark",
+     "tier": 3
+    },
+    {
+     "name": "Austria",
+     "tier": 3
+    },
+    {
+     "name": "Croatia",
+     "tier": 3
+    },
+    {
+     "name": "Cyprus",
+     "tier": 3
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 3
+    },
+    {
+     "name": "Finland",
+     "tier": 4
+    },
+    {
+     "name": "Malta",
+     "tier": 4
+    },
+    {
+     "name": "Ireland",
+     "tier": 4,
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ]
+    },
+    {
+     "name": "Lithuania",
+     "tier": 4
+    },
+    {
+     "name": "Slovakia",
+     "tier": 4
+    },
+    {
+     "name": "Slovenia",
+     "tier": 4
+    },
+    {
+     "name": "Latvia",
+     "tier": 5
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 5
+    },
+    {
+     "name": "Estonia",
+     "tier": 5
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-euro",
+   "text": "Name a country where the euro is the everyday currency.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "France",
+     "tier": 0
+    },
+    {
+     "name": "Spain",
+     "tier": 0
+    },
+    {
+     "name": "Italy",
+     "tier": 1
+    },
+    {
+     "name": "Netherlands",
+     "tier": 1,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Portugal",
+     "tier": 1
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Greece",
+     "tier": 2
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Croatia",
+     "tier": 2
+    },
+    {
+     "name": "Finland",
+     "tier": 2
+    },
+    {
+     "name": "Cyprus",
+     "tier": 3
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 3
+    },
+    {
+     "name": "Ireland",
+     "tier": 3,
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ]
+    },
+    {
+     "name": "Malta",
+     "tier": 3
+    },
+    {
+     "name": "Monaco",
+     "tier": 3
+    },
+    {
+     "name": "Lithuania",
+     "tier": 3
+    },
+    {
+     "name": "Slovakia",
+     "tier": 4
+    },
+    {
+     "name": "Slovenia",
+     "tier": 4
+    },
+    {
+     "name": "Montenegro",
+     "tier": 4
+    },
+    {
+     "name": "Latvia",
+     "tier": 4
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 4
+    },
+    {
+     "name": "Estonia",
+     "tier": 4
+    },
+    {
+     "name": "Andorra",
+     "tier": 5
+    },
+    {
+     "name": "Vatican City",
+     "tier": 5,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 5
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-euro-nonEU",
+   "text": "Name a country that uses the euro but is not in the EU.",
+   "answers": [
+    {
+     "name": "Montenegro",
+     "tier": 0
+    },
+    {
+     "name": "Monaco",
+     "tier": 1
+    },
+    {
+     "name": "Andorra",
+     "tier": 1
+    },
+    {
+     "name": "Vatican City",
+     "tier": 2,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-eu-noeuro",
+   "text": "Name an EU member that does not use the euro.",
+   "answers": [
+    {
+     "name": "Poland",
+     "tier": 0
+    },
+    {
+     "name": "Czech Republic",
+     "tier": 1,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Sweden",
+     "tier": 1
+    },
+    {
+     "name": "Romania",
+     "tier": 2
+    },
+    {
+     "name": "Denmark",
+     "tier": 2
+    },
+    {
+     "name": "Hungary",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-nato",
+   "text": "Name a European member of NATO.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "Turkey",
+     "tier": 0,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "United Kingdom",
+     "tier": 0,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "France",
+     "tier": 1
+    },
+    {
+     "name": "Spain",
+     "tier": 1
+    },
+    {
+     "name": "Italy",
+     "tier": 1
+    },
+    {
+     "name": "Netherlands",
+     "tier": 1,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Poland",
+     "tier": 2
+    },
+    {
+     "name": "Czech Republic",
+     "tier": 2,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Portugal",
+     "tier": 2
+    },
+    {
+     "name": "Sweden",
+     "tier": 2
+    },
+    {
+     "name": "Romania",
+     "tier": 2
+    },
+    {
+     "name": "Norway",
+     "tier": 3
+    },
+    {
+     "name": "Denmark",
+     "tier": 3
+    },
+    {
+     "name": "Greece",
+     "tier": 3
+    },
+    {
+     "name": "Hungary",
+     "tier": 3
+    },
+    {
+     "name": "Croatia",
+     "tier": 3
+    },
+    {
+     "name": "Albania",
+     "tier": 3
+    },
+    {
+     "name": "Finland",
+     "tier": 3
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 4
+    },
+    {
+     "name": "Lithuania",
+     "tier": 4
+    },
+    {
+     "name": "Iceland",
+     "tier": 4
+    },
+    {
+     "name": "Slovakia",
+     "tier": 4
+    },
+    {
+     "name": "Slovenia",
+     "tier": 4
+    },
+    {
+     "name": "Montenegro",
+     "tier": 4
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 5,
+     "aliases": [
+      "Macedonia"
+     ]
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 5
+    },
+    {
+     "name": "Latvia",
+     "tier": 5
+    },
+    {
+     "name": "Estonia",
+     "tier": 5
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-nato-nonEU",
+   "text": "Name a NATO member that is not in the EU.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "tier": 0,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "United Kingdom",
+     "tier": 1,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "Norway",
+     "tier": 1
+    },
+    {
+     "name": "Albania",
+     "tier": 2
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 2,
+     "aliases": [
+      "Macedonia"
+     ]
+    },
+    {
+     "name": "Iceland",
+     "tier": 2
+    },
+    {
+     "name": "Montenegro",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-eu-nonNATO",
+   "text": "Name an EU member that is not in NATO.",
+   "answers": [
+    {
+     "name": "Cyprus",
+     "tier": 0
+    },
+    {
+     "name": "Austria",
+     "tier": 1
+    },
+    {
+     "name": "Ireland",
+     "tier": 2,
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ]
+    },
+    {
+     "name": "Malta",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-noeu",
+   "text": "Name a European country that is not in the EU.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "United Kingdom",
+     "tier": 0,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "Turkey",
+     "tier": 1,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Switzerland",
+     "tier": 1
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 2,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Norway",
+     "tier": 2
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Serbia",
+     "tier": 3
+    },
+    {
+     "name": "Albania",
+     "tier": 3
+    },
+    {
+     "name": "Monaco",
+     "tier": 3
+    },
+    {
+     "name": "Iceland",
+     "tier": 3
+    },
+    {
+     "name": "Montenegro",
+     "tier": 3
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 4,
+     "aliases": [
+      "Macedonia"
+     ]
+    },
+    {
+     "name": "Moldova",
+     "tier": 4
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 4
+    },
+    {
+     "name": "Andorra",
+     "tier": 4
+    },
+    {
+     "name": "Vatican City",
+     "tier": 5,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 5
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-schengen-nonEU",
+   "text": "Name a Schengen Area country that is not in the EU.",
+   "answers": [
+    {
+     "name": "Switzerland",
+     "tier": 0
+    },
+    {
+     "name": "Norway",
+     "tier": 1
+    },
+    {
+     "name": "Iceland",
+     "tier": 2
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-landlocked",
+   "text": "Name a landlocked European country.",
+   "answers": [
+    {
+     "name": "Czech Republic",
+     "tier": 0,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Hungary",
+     "tier": 0
+    },
+    {
+     "name": "Switzerland",
+     "tier": 1
+    },
+    {
+     "name": "Austria",
+     "tier": 1
+    },
+    {
+     "name": "Serbia",
+     "tier": 2
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 2
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 2
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 2,
+     "aliases": [
+      "Macedonia"
+     ]
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 3
+    },
+    {
+     "name": "Moldova",
+     "tier": 3
+    },
+    {
+     "name": "Andorra",
+     "tier": 3
+    },
+    {
+     "name": "Vatican City",
+     "tier": 3,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-monarchy",
+   "text": "Name a European country with a monarch as head of state.",
+   "answers": [
+    {
+     "name": "United Kingdom",
+     "tier": 0,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "Spain",
+     "tier": 0
+    },
+    {
+     "name": "Netherlands",
+     "tier": 1,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Sweden",
+     "tier": 2
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Norway",
+     "tier": 2
+    },
+    {
+     "name": "Denmark",
+     "tier": 2
+    },
+    {
+     "name": "Monaco",
+     "tier": 2
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 3
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 3
+    },
+    {
+     "name": "Andorra",
+     "tier": 3
+    },
+    {
+     "name": "Vatican City",
+     "tier": 4,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-nordic",
+   "text": "Name a Nordic country.",
+   "answers": [
+    {
+     "name": "Sweden",
+     "tier": 0
+    },
+    {
+     "name": "Denmark",
+     "tier": 1
+    },
+    {
+     "name": "Norway",
+     "tier": 1
+    },
+    {
+     "name": "Finland",
+     "tier": 2
+    },
+    {
+     "name": "Iceland",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-ussr",
+   "text": "Name a European country that was part of the Soviet Union.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Belarus",
+     "tier": 1
+    },
+    {
+     "name": "Lithuania",
+     "tier": 2
+    },
+    {
+     "name": "Latvia",
+     "tier": 2
+    },
+    {
+     "name": "Moldova",
+     "tier": 2
+    },
+    {
+     "name": "Estonia",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-yugo",
+   "text": "Name a country that was part of Yugoslavia.",
+   "answers": [
+    {
+     "name": "Serbia",
+     "tier": 0
+    },
+    {
+     "name": "Croatia",
+     "tier": 1
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 1,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Slovenia",
+     "tier": 2
+    },
+    {
+     "name": "Montenegro",
+     "tier": 2
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 2,
+     "aliases": [
+      "Macedonia"
+     ]
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-island",
+   "text": "Name a European island country.",
+   "answers": [
+    {
+     "name": "United Kingdom",
+     "tier": 0,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "Cyprus",
+     "tier": 1
+    },
+    {
+     "name": "Ireland",
+     "tier": 1,
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ]
+    },
+    {
+     "name": "Malta",
+     "tier": 2
+    },
+    {
+     "name": "Iceland",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-big",
+   "text": "Name a European country with more than 50 million people.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "United Kingdom",
+     "tier": 1,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "Turkey",
+     "tier": 1,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "Germany",
+     "tier": 2
+    },
+    {
+     "name": "France",
+     "tier": 2
+    },
+    {
+     "name": "Italy",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-small",
+   "text": "Name a European country with fewer than 1 million people.",
+   "answers": [
+    {
+     "name": "Malta",
+     "tier": 0
+    },
+    {
+     "name": "Montenegro",
+     "tier": 1
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 2
+    },
+    {
+     "name": "Iceland",
+     "tier": 2
+    },
+    {
+     "name": "Monaco",
+     "tier": 2
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 2
+    },
+    {
+     "name": "Andorra",
+     "tier": 3
+    },
+    {
+     "name": "Vatican City",
+     "tier": 3,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-med",
+   "text": "Name a country with a coastline on the Mediterranean Sea (Adriatic and Aegean count).",
+   "answers": [
+    {
+     "name": "Turkey",
+     "tier": 0,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "France",
+     "tier": 0
+    },
+    {
+     "name": "Spain",
+     "tier": 1
+    },
+    {
+     "name": "Italy",
+     "tier": 2
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 2,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Greece",
+     "tier": 2
+    },
+    {
+     "name": "Croatia",
+     "tier": 2
+    },
+    {
+     "name": "Cyprus",
+     "tier": 2
+    },
+    {
+     "name": "Malta",
+     "tier": 3
+    },
+    {
+     "name": "Monaco",
+     "tier": 3
+    },
+    {
+     "name": "Slovenia",
+     "tier": 3
+    },
+    {
+     "name": "Montenegro",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-adriatic",
+   "text": "Name a country with a coastline on the Adriatic Sea.",
+   "answers": [
+    {
+     "name": "Italy",
+     "tier": 0
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 1,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Croatia",
+     "tier": 1
+    },
+    {
+     "name": "Slovenia",
+     "tier": 2
+    },
+    {
+     "name": "Montenegro",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-baltic",
+   "text": "Name a country with a coastline on the Baltic Sea.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Germany",
+     "tier": 1
+    },
+    {
+     "name": "Poland",
+     "tier": 2
+    },
+    {
+     "name": "Sweden",
+     "tier": 2
+    },
+    {
+     "name": "Denmark",
+     "tier": 2
+    },
+    {
+     "name": "Finland",
+     "tier": 2
+    },
+    {
+     "name": "Lithuania",
+     "tier": 3
+    },
+    {
+     "name": "Latvia",
+     "tier": 3
+    },
+    {
+     "name": "Estonia",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-blacksea",
+   "text": "Name a European country with a coastline on the Black Sea.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Turkey",
+     "tier": 1,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Romania",
+     "tier": 2
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-northsea",
+   "text": "Name a country with a coastline on the North Sea.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "United Kingdom",
+     "tier": 1,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "France",
+     "tier": 1
+    },
+    {
+     "name": "Netherlands",
+     "tier": 2,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Norway",
+     "tier": 2
+    },
+    {
+     "name": "Denmark",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-danube",
+   "text": "Name a country the Danube flows through or along.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Romania",
+     "tier": 1
+    },
+    {
+     "name": "Hungary",
+     "tier": 2
+    },
+    {
+     "name": "Serbia",
+     "tier": 2
+    },
+    {
+     "name": "Croatia",
+     "tier": 2
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 3
+    },
+    {
+     "name": "Slovakia",
+     "tier": 3
+    },
+    {
+     "name": "Moldova",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-rhine",
+   "text": "Name a country the Rhine flows through or along.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "France",
+     "tier": 1
+    },
+    {
+     "name": "Netherlands",
+     "tier": 1,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Switzerland",
+     "tier": 2
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-alps",
+   "text": "Name a country with part of the Alps.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "France",
+     "tier": 1
+    },
+    {
+     "name": "Italy",
+     "tier": 2
+    },
+    {
+     "name": "Switzerland",
+     "tier": 2
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Monaco",
+     "tier": 2
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 3
+    },
+    {
+     "name": "Slovenia",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-danube-capital",
+   "text": "Name a country whose capital sits on the Danube.",
+   "answers": [
+    {
+     "name": "Hungary",
+     "tier": 0
+    },
+    {
+     "name": "Serbia",
+     "tier": 1
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-cap-B",
+   "text": "Name a European country whose capital starts with B.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "Belgium",
+     "tier": 1
+    },
+    {
+     "name": "Switzerland",
+     "tier": 1
+    },
+    {
+     "name": "Romania",
+     "tier": 2
+    },
+    {
+     "name": "Hungary",
+     "tier": 2
+    },
+    {
+     "name": "Serbia",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-cap-V",
+   "text": "Name a European country whose capital starts with V.",
+   "answers": [
+    {
+     "name": "Austria",
+     "tier": 0
+    },
+    {
+     "name": "Malta",
+     "tier": 1
+    },
+    {
+     "name": "Lithuania",
+     "tier": 1
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 2
+    },
+    {
+     "name": "Vatican City",
+     "tier": 2,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-cap-S",
+   "text": "Name a European country whose capital starts with S.",
+   "answers": [
+    {
+     "name": "Sweden",
+     "tier": 0
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 1,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 1
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 2,
+     "aliases": [
+      "Macedonia"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-cap-M",
+   "text": "Name a European country whose capital starts with M.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Spain",
+     "tier": 1
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Monaco",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-cap-same",
+   "text": "Name a European country whose capital has the same name as the country.",
+   "answers": [
+    {
+     "name": "Luxembourg",
+     "tier": 0
+    },
+    {
+     "name": "Monaco",
+     "tier": 1
+    },
+    {
+     "name": "Andorra",
+     "tier": 1
+    },
+    {
+     "name": "Vatican City",
+     "tier": 2,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-notlargest",
+   "text": "Name a European country whose capital is not its largest city.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "tier": 0,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "Switzerland",
+     "tier": 1
+    },
+    {
+     "name": "Malta",
+     "tier": 1
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 2
+    },
+    {
+     "name": "San Marino",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-romance",
+   "text": "Name a European country with a Romance language (French, Italian, Spanish...) as an official language.",
+   "answers": [
+    {
+     "name": "France",
+     "tier": 0
+    },
+    {
+     "name": "Spain",
+     "tier": 0
+    },
+    {
+     "name": "Italy",
+     "tier": 1
+    },
+    {
+     "name": "Switzerland",
+     "tier": 2
+    },
+    {
+     "name": "Romania",
+     "tier": 2
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Portugal",
+     "tier": 2
+    },
+    {
+     "name": "Monaco",
+     "tier": 2
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 2
+    },
+    {
+     "name": "Moldova",
+     "tier": 3
+    },
+    {
+     "name": "Andorra",
+     "tier": 3
+    },
+    {
+     "name": "Vatican City",
+     "tier": 3,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-germanic",
+   "text": "Name a European country with a Germanic language (German, English, Dutch, Swedish...) as an official language.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "United Kingdom",
+     "tier": 0,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "Netherlands",
+     "tier": 1,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Sweden",
+     "tier": 1
+    },
+    {
+     "name": "Switzerland",
+     "tier": 2
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Norway",
+     "tier": 2
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Denmark",
+     "tier": 2
+    },
+    {
+     "name": "Malta",
+     "tier": 3
+    },
+    {
+     "name": "Ireland",
+     "tier": 3,
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ]
+    },
+    {
+     "name": "Iceland",
+     "tier": 3
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 3
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-slavic",
+   "text": "Name a country with a Slavic language as its main official language.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Poland",
+     "tier": 0
+    },
+    {
+     "name": "Czech Republic",
+     "tier": 1,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "tier": 2
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 2,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Serbia",
+     "tier": 2
+    },
+    {
+     "name": "Croatia",
+     "tier": 2
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 3
+    },
+    {
+     "name": "Montenegro",
+     "tier": 3
+    },
+    {
+     "name": "Slovenia",
+     "tier": 3
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 4,
+     "aliases": [
+      "Macedonia"
+     ]
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-cyrillic",
+   "text": "Name a European country that officially uses the Cyrillic alphabet.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Serbia",
+     "tier": 2
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 2,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 2
+    },
+    {
+     "name": "Montenegro",
+     "tier": 3
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 4,
+     "aliases": [
+      "Macedonia"
+     ]
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-nordiccross",
+   "text": "Name a country whose flag has a Nordic (Scandinavian) cross.",
+   "answers": [
+    {
+     "name": "Sweden",
+     "tier": 0
+    },
+    {
+     "name": "Denmark",
+     "tier": 1
+    },
+    {
+     "name": "Norway",
+     "tier": 1
+    },
+    {
+     "name": "Finland",
+     "tier": 2
+    },
+    {
+     "name": "Iceland",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-redwhite",
+   "text": "Name a European country whose flag is only red and white.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "tier": 0,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "Poland",
+     "tier": 1
+    },
+    {
+     "name": "Switzerland",
+     "tier": 2
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Denmark",
+     "tier": 2
+    },
+    {
+     "name": "Malta",
+     "tier": 2
+    },
+    {
+     "name": "Monaco",
+     "tier": 3
+    },
+    {
+     "name": "Latvia",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-eagle",
+   "text": "Name a European country whose flag shows a double-headed eagle.",
+   "answers": [
+    {
+     "name": "Serbia",
+     "tier": 0
+    },
+    {
+     "name": "Montenegro",
+     "tier": 1
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-olympics",
+   "text": "Name a European country that has hosted the Summer Olympics.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "United Kingdom",
+     "tier": 0,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "Germany",
+     "tier": 1
+    },
+    {
+     "name": "France",
+     "tier": 2
+    },
+    {
+     "name": "Spain",
+     "tier": 2
+    },
+    {
+     "name": "Italy",
+     "tier": 2
+    },
+    {
+     "name": "Netherlands",
+     "tier": 2,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Sweden",
+     "tier": 3
+    },
+    {
+     "name": "Greece",
+     "tier": 3
+    },
+    {
+     "name": "Finland",
+     "tier": 4
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-worldcup",
+   "text": "Name a European country that has won the men's FIFA World Cup.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0,
+     "aliases": [
+      "West Germany"
+     ]
+    },
+    {
+     "name": "United Kingdom",
+     "tier": 1,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain",
+      "England"
+     ]
+    },
+    {
+     "name": "France",
+     "tier": 1
+    },
+    {
+     "name": "Spain",
+     "tier": 2
+    },
+    {
+     "name": "Italy",
+     "tier": 2
+    }
+   ],
+   "cat": "facts"
+  },
+  {
+   "id": "eu-borders-austria",
+   "text": "Name a European country that borders Austria.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "Czech Republic",
+     "tier": 1,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Italy",
+     "tier": 2
+    },
+    {
+     "name": "Switzerland",
+     "tier": 2
+    },
+    {
+     "name": "Hungary",
+     "tier": 2
+    },
+    {
+     "name": "Slovenia",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 3
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 4
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-belarus",
+   "text": "Name a European country that borders Belarus.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Poland",
+     "tier": 1
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Lithuania",
+     "tier": 2
+    },
+    {
+     "name": "Latvia",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-belgium",
+   "text": "Name a European country that borders Belgium.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "France",
+     "tier": 1
+    },
+    {
+     "name": "Netherlands",
+     "tier": 2,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-bulgaria",
+   "text": "Name a European country that borders Bulgaria.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "tier": 0,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "Romania",
+     "tier": 1
+    },
+    {
+     "name": "Greece",
+     "tier": 1
+    },
+    {
+     "name": "Serbia",
+     "tier": 2
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 2,
+     "aliases": [
+      "Macedonia"
+     ]
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-croatia",
+   "text": "Name a European country that borders Croatia.",
+   "answers": [
+    {
+     "name": "Hungary",
+     "tier": 0
+    },
+    {
+     "name": "Serbia",
+     "tier": 1
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 1,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Slovenia",
+     "tier": 2
+    },
+    {
+     "name": "Montenegro",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-czech-republic",
+   "text": "Name a European country that borders Czechia.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "Poland",
+     "tier": 1
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-france",
+   "text": "Name a European country that borders France.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "Spain",
+     "tier": 1
+    },
+    {
+     "name": "Italy",
+     "tier": 2
+    },
+    {
+     "name": "Switzerland",
+     "tier": 2
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 2
+    },
+    {
+     "name": "Monaco",
+     "tier": 3
+    },
+    {
+     "name": "Andorra",
+     "tier": 4
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-germany",
+   "text": "Name a European country that borders Germany.",
+   "answers": [
+    {
+     "name": "France",
+     "tier": 0
+    },
+    {
+     "name": "Netherlands",
+     "tier": 1,
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ]
+    },
+    {
+     "name": "Poland",
+     "tier": 2
+    },
+    {
+     "name": "Czech Republic",
+     "tier": 2,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Belgium",
+     "tier": 2
+    },
+    {
+     "name": "Switzerland",
+     "tier": 2
+    },
+    {
+     "name": "Austria",
+     "tier": 3
+    },
+    {
+     "name": "Denmark",
+     "tier": 3
+    },
+    {
+     "name": "Luxembourg",
+     "tier": 4
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-greece",
+   "text": "Name a European country that borders Greece.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "tier": 0,
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ]
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 1
+    },
+    {
+     "name": "Albania",
+     "tier": 2
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 2,
+     "aliases": [
+      "Macedonia"
+     ]
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-hungary",
+   "text": "Name a European country that borders Hungary.",
+   "answers": [
+    {
+     "name": "Ukraine",
+     "tier": 0
+    },
+    {
+     "name": "Romania",
+     "tier": 1
+    },
+    {
+     "name": "Serbia",
+     "tier": 1
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Croatia",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 2
+    },
+    {
+     "name": "Slovenia",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-italy",
+   "text": "Name a European country that borders Italy.",
+   "answers": [
+    {
+     "name": "France",
+     "tier": 0
+    },
+    {
+     "name": "Austria",
+     "tier": 1
+    },
+    {
+     "name": "Switzerland",
+     "tier": 1
+    },
+    {
+     "name": "Slovenia",
+     "tier": 2
+    },
+    {
+     "name": "Vatican City",
+     "tier": 2,
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ]
+    },
+    {
+     "name": "San Marino",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-latvia",
+   "text": "Name a European country that borders Latvia.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Belarus",
+     "tier": 1
+    },
+    {
+     "name": "Lithuania",
+     "tier": 2
+    },
+    {
+     "name": "Estonia",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-lithuania",
+   "text": "Name a European country that borders Lithuania.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Poland",
+     "tier": 1
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Latvia",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-montenegro",
+   "text": "Name a European country that borders Montenegro.",
+   "answers": [
+    {
+     "name": "Croatia",
+     "tier": 0
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 1,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Serbia",
+     "tier": 2
+    },
+    {
+     "name": "Albania",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-north-macedonia",
+   "text": "Name a European country that borders North Macedonia.",
+   "answers": [
+    {
+     "name": "Serbia",
+     "tier": 0
+    },
+    {
+     "name": "Greece",
+     "tier": 1
+    },
+    {
+     "name": "Albania",
+     "tier": 2
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-poland",
+   "text": "Name a European country that borders Poland.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Germany",
+     "tier": 1
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Czech Republic",
+     "tier": 2,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Lithuania",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-romania",
+   "text": "Name a European country that borders Romania.",
+   "answers": [
+    {
+     "name": "Ukraine",
+     "tier": 0
+    },
+    {
+     "name": "Hungary",
+     "tier": 1
+    },
+    {
+     "name": "Serbia",
+     "tier": 1
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 2
+    },
+    {
+     "name": "Moldova",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-russia",
+   "text": "Name a European country that borders Russia.",
+   "answers": [
+    {
+     "name": "Poland",
+     "tier": 0
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Norway",
+     "tier": 2
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Finland",
+     "tier": 2
+    },
+    {
+     "name": "Lithuania",
+     "tier": 2
+    },
+    {
+     "name": "Latvia",
+     "tier": 3
+    },
+    {
+     "name": "Estonia",
+     "tier": 4
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-serbia",
+   "text": "Name a European country that borders Serbia.",
+   "answers": [
+    {
+     "name": "Romania",
+     "tier": 0
+    },
+    {
+     "name": "Hungary",
+     "tier": 1
+    },
+    {
+     "name": "Croatia",
+     "tier": 1
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "tier": 2,
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ]
+    },
+    {
+     "name": "Bulgaria",
+     "tier": 2
+    },
+    {
+     "name": "Montenegro",
+     "tier": 2
+    },
+    {
+     "name": "North Macedonia",
+     "tier": 2,
+     "aliases": [
+      "Macedonia"
+     ]
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-slovakia",
+   "text": "Name a European country that borders Slovakia.",
+   "answers": [
+    {
+     "name": "Poland",
+     "tier": 0
+    },
+    {
+     "name": "Czech Republic",
+     "tier": 1,
+     "aliases": [
+      "Czechia"
+     ]
+    },
+    {
+     "name": "Ukraine",
+     "tier": 1
+    },
+    {
+     "name": "Hungary",
+     "tier": 2
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-slovenia",
+   "text": "Name a European country that borders Slovenia.",
+   "answers": [
+    {
+     "name": "Italy",
+     "tier": 0
+    },
+    {
+     "name": "Hungary",
+     "tier": 1
+    },
+    {
+     "name": "Croatia",
+     "tier": 2
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-spain",
+   "text": "Name a European country that borders Spain.",
+   "answers": [
+    {
+     "name": "United Kingdom",
+     "tier": 0,
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ]
+    },
+    {
+     "name": "France",
+     "tier": 1
+    },
+    {
+     "name": "Portugal",
+     "tier": 2
+    },
+    {
+     "name": "Andorra",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-switzerland",
+   "text": "Name a European country that borders Switzerland.",
+   "answers": [
+    {
+     "name": "Germany",
+     "tier": 0
+    },
+    {
+     "name": "France",
+     "tier": 1
+    },
+    {
+     "name": "Italy",
+     "tier": 1
+    },
+    {
+     "name": "Austria",
+     "tier": 2
+    },
+    {
+     "name": "Liechtenstein",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  },
+  {
+   "id": "eu-borders-ukraine",
+   "text": "Name a European country that borders Ukraine.",
+   "answers": [
+    {
+     "name": "Russia",
+     "tier": 0,
+     "aliases": [
+      "Russian Federation"
+     ]
+    },
+    {
+     "name": "Poland",
+     "tier": 1
+    },
+    {
+     "name": "Hungary",
+     "tier": 1
+    },
+    {
+     "name": "Romania",
+     "tier": 2
+    },
+    {
+     "name": "Belarus",
+     "tier": 2
+    },
+    {
+     "name": "Slovakia",
+     "tier": 2
+    },
+    {
+     "name": "Moldova",
+     "tier": 2
+    }
+   ],
+   "cat": "borders"
+  }
+ ]
+}

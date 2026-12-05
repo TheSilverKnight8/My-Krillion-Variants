@@ -1,0 +1,1452 @@
+{
+ "note": "Hand-written Smash Ultimate prompts (stages, items, modes, players, tournaments, spirits). Answers most-guessed first, model-estimated.",
+ "vocab": [
+  "Brawl",
+  "Melee",
+  "Smash 4",
+  "Super Smash Bros. for Wii U",
+  "Master Hand",
+  "Crazy Hand"
+ ],
+ "prompts": [
+  {
+   "id": "ssb-stage",
+   "cat": "stages",
+   "text": "Name a stage in Smash Ultimate.",
+   "answers": [
+    [
+     "Final Destination",
+     "FD"
+    ],
+    [
+     "Battlefield",
+     "BF"
+    ],
+    [
+     "Pokémon Stadium 2",
+     "Pokemon Stadium 2",
+     "PS2"
+    ],
+    [
+     "Smashville"
+    ],
+    [
+     "Town and City",
+     "T&C"
+    ],
+    [
+     "Small Battlefield",
+     "Small BF"
+    ],
+    [
+     "Kalos Pokémon League",
+     "Kalos",
+     "Kalos Pokemon League"
+    ],
+    [
+     "Lylat Cruise",
+     "Lylat"
+    ],
+    [
+     "Yoshi's Story"
+    ],
+    [
+     "Hollow Bastion"
+    ],
+    [
+     "Pokémon Stadium",
+     "Pokemon Stadium"
+    ],
+    [
+     "Big Battlefield"
+    ],
+    [
+     "Dream Land"
+    ],
+    [
+     "Hyrule Castle"
+    ],
+    [
+     "Northern Cave"
+    ],
+    [
+     "Mushroom Kingdom"
+    ],
+    [
+     "Princess Peach's Castle",
+     "Peach's Castle"
+    ],
+    [
+     "Corneria"
+    ],
+    [
+     "Great Plateau Tower"
+    ],
+    [
+     "Temple"
+    ],
+    [
+     "Fountain of Dreams"
+    ],
+    [
+     "Green Greens"
+    ],
+    [
+     "Onett"
+    ],
+    [
+     "Fourside"
+    ],
+    [
+     "Saffron City"
+    ],
+    [
+     "Brinstar"
+    ],
+    [
+     "Brinstar Depths"
+    ],
+    [
+     "Kongo Jungle"
+    ],
+    [
+     "Kongo Falls"
+    ],
+    [
+     "Jungle Japes"
+    ],
+    [
+     "Delfino Plaza"
+    ],
+    [
+     "Rainbow Cruise"
+    ],
+    [
+     "Mario Circuit"
+    ],
+    [
+     "Luigi's Mansion"
+    ],
+    [
+     "Mario Galaxy"
+    ],
+    [
+     "Mushroomy Kingdom"
+    ],
+    [
+     "Mario Bros."
+    ],
+    [
+     "3D Land"
+    ],
+    [
+     "Golden Plains"
+    ],
+    [
+     "Paper Mario"
+    ],
+    [
+     "Super Mario Maker"
+    ],
+    [
+     "New Donk City Hall"
+    ],
+    [
+     "Super Happy Tree"
+    ],
+    [
+     "Yoshi's Island"
+    ],
+    [
+     "Yoshi's Island (Melee)"
+    ],
+    [
+     "Halberd"
+    ],
+    [
+     "Castle Siege"
+    ],
+    [
+     "Coliseum"
+    ],
+    [
+     "Arena Ferox"
+    ],
+    [
+     "Flat Zone X"
+    ],
+    [
+     "PictoChat 2"
+    ],
+    [
+     "Distant Planet"
+    ],
+    [
+     "Garden of Hope"
+    ],
+    [
+     "Shadow Moses Island"
+    ],
+    [
+     "Green Hill Zone"
+    ],
+    [
+     "Windy Hill Zone"
+    ],
+    [
+     "Wily Castle"
+    ],
+    [
+     "Pac-Land"
+    ],
+    [
+     "Suzaku Castle"
+    ],
+    [
+     "Midgar"
+    ],
+    [
+     "Umbra Clock Tower"
+    ],
+    [
+     "Moray Towers"
+    ],
+    [
+     "Dracula's Castle"
+    ],
+    [
+     "Mementos"
+    ],
+    [
+     "Yggdrasil's Altar"
+    ],
+    [
+     "Spiral Mountain"
+    ],
+    [
+     "King of Fighters Stadium"
+    ],
+    [
+     "Garreg Mach Monastery"
+    ],
+    [
+     "Spring Stadium"
+    ],
+    [
+     "Minecraft World"
+    ],
+    [
+     "Mishima Dojo"
+    ],
+    [
+     "Venom"
+    ],
+    [
+     "Big Blue"
+    ],
+    [
+     "Mute City SNES",
+     "Mute City"
+    ],
+    [
+     "Port Town Aero Dive"
+    ],
+    [
+     "Magicant"
+    ],
+    [
+     "New Pork City"
+    ],
+    [
+     "Spear Pillar"
+    ],
+    [
+     "Unova Pokémon League",
+     "Unova Pokemon League"
+    ],
+    [
+     "Prism Tower"
+    ],
+    [
+     "Mushroom Kingdom II"
+    ],
+    [
+     "Mushroom Kingdom U"
+    ],
+    [
+     "Figure-8 Circuit"
+    ],
+    [
+     "WarioWare, Inc.",
+     "WarioWare Inc"
+    ],
+    [
+     "Gamer"
+    ],
+    [
+     "Skyworld"
+    ],
+    [
+     "Reset Bomb Forest"
+    ],
+    [
+     "Palutena's Temple"
+    ],
+    [
+     "Bridge of Eldin"
+    ],
+    [
+     "Pirate Ship"
+    ],
+    [
+     "Gerudo Valley"
+    ],
+    [
+     "Spirit Train"
+    ],
+    [
+     "Skyloft"
+    ],
+    [
+     "Frigate Orpheon"
+    ],
+    [
+     "Norfair"
+    ],
+    [
+     "75 m"
+    ],
+    [
+     "Planet Zebes"
+    ],
+    [
+     "Gaur Plain"
+    ],
+    [
+     "Find Mii"
+    ],
+    [
+     "Tomodachi Life"
+    ],
+    [
+     "Wii Fit Studio"
+    ],
+    [
+     "Boxing Ring"
+    ],
+    [
+     "Duck Hunt"
+    ],
+    [
+     "Wuhu Island"
+    ],
+    [
+     "Pilotwings"
+    ],
+    [
+     "Living Room"
+    ],
+    [
+     "Balloon Fight"
+    ],
+    [
+     "Hanenbow"
+    ],
+    [
+     "Summit"
+    ],
+    [
+     "Tortimer Island"
+    ],
+    [
+     "Orbital Gate Assault"
+    ],
+    [
+     "The Great Cave Offensive",
+     "Great Cave Offensive"
+    ],
+    [
+     "Mute City"
+    ],
+    [
+     "Big Blue"
+    ],
+    [
+     "Mushroomy Kingdom"
+    ],
+    [
+     "Unova"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-legal-stage",
+   "cat": "stages",
+   "text": "Name a stage commonly legal in competitive Smash Ultimate.",
+   "answers": [
+    [
+     "Battlefield",
+     "BF"
+    ],
+    [
+     "Final Destination",
+     "FD"
+    ],
+    [
+     "Pokémon Stadium 2",
+     "Pokemon Stadium 2",
+     "PS2"
+    ],
+    [
+     "Smashville"
+    ],
+    [
+     "Town and City",
+     "T&C"
+    ],
+    [
+     "Small Battlefield",
+     "Small BF"
+    ],
+    [
+     "Kalos Pokémon League",
+     "Kalos"
+    ],
+    [
+     "Lylat Cruise",
+     "Lylat"
+    ],
+    [
+     "Yoshi's Story"
+    ],
+    [
+     "Hollow Bastion"
+    ],
+    [
+     "Northern Cave"
+    ],
+    [
+     "Yoshi's Island (Brawl)",
+     "Yoshi's Island"
+    ],
+    [
+     "Unova Pokémon League",
+     "Unova"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-item",
+   "cat": "items",
+   "text": "Name an item in Smash Ultimate.",
+   "answers": [
+    [
+     "Smash Ball"
+    ],
+    [
+     "Home-Run Bat",
+     "Home Run Bat",
+     "bat"
+    ],
+    [
+     "Beam Sword"
+    ],
+    [
+     "Hammer"
+    ],
+    [
+     "Bob-omb",
+     "Bobomb",
+     "Bob omb"
+    ],
+    [
+     "Poké Ball",
+     "Poke Ball",
+     "Pokeball"
+    ],
+    [
+     "Assist Trophy"
+    ],
+    [
+     "Fire Flower"
+    ],
+    [
+     "Super Mushroom",
+     "Mushroom"
+    ],
+    [
+     "Poison Mushroom"
+    ],
+    [
+     "Super Star",
+     "Starman",
+     "Star"
+    ],
+    [
+     "Heart Container",
+     "Heart"
+    ],
+    [
+     "Maxim Tomato",
+     "Tomato"
+    ],
+    [
+     "Golden Hammer"
+    ],
+    [
+     "Banana Peel",
+     "Banana"
+    ],
+    [
+     "Green Shell"
+    ],
+    [
+     "Red Shell"
+    ],
+    [
+     "Ray Gun"
+    ],
+    [
+     "Super Scope"
+    ],
+    [
+     "Fan"
+    ],
+    [
+     "Lip's Stick"
+    ],
+    [
+     "Star Rod"
+    ],
+    [
+     "Motion-Sensor Bomb",
+     "Motion Sensor Bomb",
+     "Proximity mine"
+    ],
+    [
+     "Smoke Ball"
+    ],
+    [
+     "Freezie"
+    ],
+    [
+     "Bumper"
+    ],
+    [
+     "Unira"
+    ],
+    [
+     "Gooey Bomb"
+    ],
+    [
+     "Deku Nut"
+    ],
+    [
+     "Party Ball"
+    ],
+    [
+     "Crate"
+    ],
+    [
+     "Barrel"
+    ],
+    [
+     "Capsule"
+    ],
+    [
+     "Blast Box"
+    ],
+    [
+     "Cracker Launcher"
+    ],
+    [
+     "Killing Edge"
+    ],
+    [
+     "Ore Club"
+    ],
+    [
+     "Drill"
+    ],
+    [
+     "Steel Diver"
+    ],
+    [
+     "Bullet Bill"
+    ],
+    [
+     "Boomerang"
+    ],
+    [
+     "Hothead"
+    ],
+    [
+     "Fire Bar"
+    ],
+    [
+     "Beetle"
+    ],
+    [
+     "Back Shield"
+    ],
+    [
+     "Super Leaf"
+    ],
+    [
+     "Super Launch Star"
+    ],
+    [
+     "Bomber"
+    ],
+    [
+     "Killer Eye"
+    ],
+    [
+     "Rocket Belt"
+    ],
+    [
+     "Spring"
+    ],
+    [
+     "Daybreak"
+    ],
+    [
+     "Sandbag"
+    ],
+    [
+     "Death's Scythe"
+    ],
+    [
+     "Banana Gun"
+    ],
+    [
+     "Black Hole"
+    ],
+    [
+     "Boss Galaga"
+    ],
+    [
+     "Rage Blaster"
+    ],
+    [
+     "Staff"
+    ],
+    [
+     "Healing Field"
+    ],
+    [
+     "Fake Smash Ball"
+    ],
+    [
+     "Metal Box"
+    ],
+    [
+     "Lightning"
+    ],
+    [
+     "Timer"
+    ],
+    [
+     "Warp Star"
+    ],
+    [
+     "Dragoon"
+    ],
+    [
+     "Soccer Ball"
+    ],
+    [
+     "Gust Bellows"
+    ],
+    [
+     "Hocotate Bomb"
+    ],
+    [
+     "Ramblin' Evil Mushroom"
+    ],
+    [
+     "Screw Attack"
+    ],
+    [
+     "Franklin Badge"
+    ],
+    [
+     "Bunny Hood"
+    ],
+    [
+     "Food"
+    ],
+    [
+     "Mr. Saturn"
+    ],
+    [
+     "Healing Sprout"
+    ],
+    [
+     "Banana Gun"
+    ],
+    [
+     "Super Mushroom"
+    ],
+    [
+     "Bombchu"
+    ],
+    [
+     "Pitfall"
+    ],
+    [
+     "Mr. Saturn"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-mode",
+   "cat": "modes",
+   "text": "Name a game mode or menu option in Smash Ultimate.",
+   "answers": [
+    [
+     "Smash",
+     "Smash mode",
+     "Versus",
+     "Vs"
+    ],
+    [
+     "World of Light",
+     "Adventure"
+    ],
+    [
+     "Spirits",
+     "Spirits mode"
+    ],
+    [
+     "Classic Mode",
+     "Classic"
+    ],
+    [
+     "Online",
+     "Quickplay"
+    ],
+    [
+     "Training",
+     "Training mode"
+    ],
+    [
+     "Elite Smash",
+     "GSP"
+    ],
+    [
+     "Battle Arenas",
+     "Arenas"
+    ],
+    [
+     "Squad Strike"
+    ],
+    [
+     "Tourney",
+     "Tournament"
+    ],
+    [
+     "Spirit Board"
+    ],
+    [
+     "Home-Run Contest",
+     "Home Run Contest"
+    ],
+    [
+     "Special Smash"
+    ],
+    [
+     "Custom Smash"
+    ],
+    [
+     "Super Sudden Death"
+    ],
+    [
+     "Smashdown"
+    ],
+    [
+     "Mob Smash"
+    ],
+    [
+     "Century Smash"
+    ],
+    [
+     "All-Star Smash",
+     "All Star Smash"
+    ],
+    [
+     "Cruel Smash"
+    ],
+    [
+     "Stamina"
+    ],
+    [
+     "Stage Builder",
+     "Stage Creation"
+    ],
+    [
+     "Mii Fighter"
+    ],
+    [
+     "Vault"
+    ],
+    [
+     "Replays"
+    ],
+    [
+     "Challenges"
+    ],
+    [
+     "Shop"
+    ],
+    [
+     "Dojo"
+    ],
+    [
+     "Spectate"
+    ],
+    [
+     "Background Smash"
+    ],
+    [
+     "Sounds",
+     "Sound Test"
+    ],
+    [
+     "Movies"
+    ],
+    [
+     "Records"
+    ],
+    [
+     "Tips"
+    ],
+    [
+     "amiibo"
+    ],
+    [
+     "Dojo"
+    ],
+    [
+     "Stamina Battle"
+    ],
+    [
+     "Time Battle",
+     "Timed"
+    ],
+    [
+     "Stock Battle",
+     "Stock"
+    ],
+    [
+     "Team Battle",
+     "Teams"
+    ],
+    [
+     "8-Player Smash",
+     "8 player smash"
+    ],
+    [
+     "Spirit Battle"
+    ],
+    [
+     "Online Tourney"
+    ],
+    [
+     "Smash World",
+     "Smash World service"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-boss",
+   "cat": "spirits",
+   "text": "Name a boss you fight in Smash Ultimate's Classic Mode or World of Light.",
+   "answers": [
+    [
+     "Master Hand"
+    ],
+    [
+     "Crazy Hand"
+    ],
+    [
+     "Galeem"
+    ],
+    [
+     "Dharkon"
+    ],
+    [
+     "Giga Bowser"
+    ],
+    [
+     "Ganon"
+    ],
+    [
+     "Rathalos"
+    ],
+    [
+     "Dracula"
+    ],
+    [
+     "Marx"
+    ],
+    [
+     "Galleom"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-spirit-class",
+   "cat": "spirits",
+   "text": "Name a Spirit class or Spirit type in Smash Ultimate.",
+   "answers": [
+    [
+     "Legend"
+    ],
+    [
+     "Ace"
+    ],
+    [
+     "Advanced"
+    ],
+    [
+     "Novice"
+    ],
+    [
+     "Attack"
+    ],
+    [
+     "Shield"
+    ],
+    [
+     "Grab"
+    ],
+    [
+     "Neutral"
+    ],
+    [
+     "Primary"
+    ],
+    [
+     "Support"
+    ],
+    [
+     "Master Spirit",
+     "Master"
+    ],
+    [
+     "Fighter Spirit",
+     "Fighter"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-franchise",
+   "cat": "fighters",
+   "text": "Name a game series with at least one fighter in Smash Ultimate.",
+   "answers": [
+    [
+     "Super Mario",
+     "Mario"
+    ],
+    [
+     "Pokémon",
+     "Pokemon"
+    ],
+    [
+     "The Legend of Zelda",
+     "Zelda",
+     "Legend of Zelda"
+    ],
+    [
+     "Kirby"
+    ],
+    [
+     "Donkey Kong",
+     "DK"
+    ],
+    [
+     "Metroid"
+    ],
+    [
+     "Star Fox",
+     "Starfox"
+    ],
+    [
+     "Fire Emblem"
+    ],
+    [
+     "Sonic the Hedgehog",
+     "Sonic"
+    ],
+    [
+     "Yoshi"
+    ],
+    [
+     "EarthBound",
+     "Mother"
+    ],
+    [
+     "F-Zero",
+     "F Zero"
+    ],
+    [
+     "Final Fantasy"
+    ],
+    [
+     "Kingdom Hearts"
+    ],
+    [
+     "Minecraft"
+    ],
+    [
+     "Street Fighter"
+    ],
+    [
+     "Mega Man",
+     "Megaman"
+    ],
+    [
+     "Pac-Man",
+     "Pacman"
+    ],
+    [
+     "Metal Gear",
+     "Metal Gear Solid"
+    ],
+    [
+     "Animal Crossing"
+    ],
+    [
+     "Splatoon"
+    ],
+    [
+     "Persona"
+    ],
+    [
+     "Tekken"
+    ],
+    [
+     "Castlevania"
+    ],
+    [
+     "Bayonetta"
+    ],
+    [
+     "Kid Icarus"
+    ],
+    [
+     "Xenoblade Chronicles",
+     "Xenoblade"
+    ],
+    [
+     "Pikmin"
+    ],
+    [
+     "Punch-Out!!",
+     "Punch-Out",
+     "Punch Out"
+    ],
+    [
+     "Dragon Quest"
+    ],
+    [
+     "Banjo-Kazooie",
+     "Banjo"
+    ],
+    [
+     "Fatal Fury",
+     "King of Fighters",
+     "SNK"
+    ],
+    [
+     "Ice Climber"
+    ],
+    [
+     "Wario",
+     "WarioWare"
+    ],
+    [
+     "Game & Watch",
+     "Game and Watch"
+    ],
+    [
+     "R.O.B.",
+     "ROB",
+     "Robotic Operating Buddy"
+    ],
+    [
+     "Wii Fit"
+    ],
+    [
+     "Duck Hunt"
+    ],
+    [
+     "ARMS"
+    ],
+    [
+     "Mii"
+    ],
+    [
+     "Super Smash Bros.",
+     "Smash Bros"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-player",
+   "cat": "players",
+   "text": "Name a top competitive Smash Ultimate player (by tag).",
+   "answers": [
+    [
+     "MkLeo",
+     "Leo"
+    ],
+    [
+     "Tweek"
+    ],
+    [
+     "Sparg0",
+     "Sparg0"
+    ],
+    [
+     "Glutonny"
+    ],
+    [
+     "Light"
+    ],
+    [
+     "acola"
+    ],
+    [
+     "Dabuz"
+    ],
+    [
+     "Riddles"
+    ],
+    [
+     "Marss"
+    ],
+    [
+     "Samsora"
+    ],
+    [
+     "Nairo"
+    ],
+    [
+     "ESAM"
+    ],
+    [
+     "Zackray"
+    ],
+    [
+     "Shuton"
+    ],
+    [
+     "Kameme"
+    ],
+    [
+     "Tea"
+    ],
+    [
+     "MuteAce"
+    ],
+    [
+     "Maister"
+    ],
+    [
+     "ZeRo"
+    ],
+    [
+     "Larry Lurr",
+     "LarryLurr"
+    ],
+    [
+     "Cosmos"
+    ],
+    [
+     "Hikaru"
+    ],
+    [
+     "Kola"
+    ],
+    [
+     "Lui$",
+     "Luis"
+    ],
+    [
+     "Miya"
+    ],
+    [
+     "Yoshidora"
+    ],
+    [
+     "Mr. R",
+     "Mr R"
+    ],
+    [
+     "Lea"
+    ],
+    [
+     "Jakal"
+    ],
+    [
+     "Kurama"
+    ],
+    [
+     "Shirayuki"
+    ],
+    [
+     "Abadango"
+    ],
+    [
+     "Raito"
+    ],
+    [
+     "Kome"
+    ],
+    [
+     "Salem"
+    ],
+    [
+     "Mew2King",
+     "M2K"
+    ],
+    [
+     "Quidd"
+    ],
+    [
+     "Fatality"
+    ],
+    [
+     "Ned"
+    ],
+    [
+     "Wrath"
+    ],
+    [
+     "BassMage"
+    ],
+    [
+     "Big D"
+    ],
+    [
+     "Protobanham"
+    ],
+    [
+     "Peabnut"
+    ],
+    [
+     "Sonix"
+    ],
+    [
+     "Myran"
+    ],
+    [
+     "Ouch!?",
+     "Ouch"
+    ],
+    [
+     "Elegant"
+    ],
+    [
+     "Mkbigboss"
+    ],
+    [
+     "Raffi-X"
+    ],
+    [
+     "Zomba"
+    ],
+    [
+     "Lima"
+    ],
+    [
+     "Tarik"
+    ],
+    [
+     "Gackt"
+    ],
+    [
+     "KEN",
+     "Ken (player)"
+    ],
+    [
+     "Cosmos"
+    ],
+    [
+     "Nietono"
+    ],
+    [
+     "Paseriman"
+    ],
+    [
+     "Shogun"
+    ],
+    [
+     "Goblin"
+    ],
+    [
+     "Chag"
+    ],
+    [
+     "Dark Wizzy"
+    ],
+    [
+     "Kurama"
+    ],
+    [
+     "Kiyarash"
+    ],
+    [
+     "Tilde"
+    ],
+    [
+     "Mr.E"
+    ],
+    [
+     "8BitMan"
+    ],
+    [
+     "Dabuz"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-tournament",
+   "cat": "tournaments",
+   "text": "Name a Smash Ultimate tournament or tournament series.",
+   "answers": [
+    [
+     "Evo",
+     "EVO"
+    ],
+    [
+     "Genesis"
+    ],
+    [
+     "Smash Ultimate Summit",
+     "Summit"
+    ],
+    [
+     "The Big House",
+     "Big House"
+    ],
+    [
+     "Super Smash Con",
+     "Smash Con"
+    ],
+    [
+     "CEO"
+    ],
+    [
+     "Pound"
+    ],
+    [
+     "Frosty Faustings"
+    ],
+    [
+     "Glitch"
+    ],
+    [
+     "Kagaribi"
+    ],
+    [
+     "Umebura"
+    ],
+    [
+     "Maesuma"
+    ],
+    [
+     "Mainstage"
+    ],
+    [
+     "Battle of BC",
+     "BoBC"
+    ],
+    [
+     "Collision"
+    ],
+    [
+     "Get On My Level",
+     "GOML"
+    ],
+    [
+     "Smash Factor"
+    ],
+    [
+     "Port Priority"
+    ],
+    [
+     "Let's Make Big Moves",
+     "LMBM"
+    ],
+    [
+     "Riptide"
+    ],
+    [
+     "2GG"
+    ],
+    [
+     "Smash World Tour",
+     "SWT"
+    ],
+    [
+     "Panda Cup"
+    ],
+    [
+     "Ludwig Smash Invitational"
+    ],
+    [
+     "DreamHack"
+    ],
+    [
+     "MomoCon"
+    ],
+    [
+     "Low Tide City"
+    ],
+    [
+     "Thunder Smash"
+    ],
+    [
+     "Supernova"
+    ],
+    [
+     "Double Down"
+    ],
+    [
+     "Sumabato"
+    ],
+    [
+     "Delfino Maine"
+    ],
+    [
+     "Lost Tech City"
+    ],
+    [
+     "Major Upset"
+    ],
+    [
+     "Collision"
+    ],
+    [
+     "Tipped Off"
+    ],
+    [
+     "Ultimate Fighting Arena",
+     "UFA"
+    ],
+    [
+     "Albion"
+    ],
+    [
+     "Syndicate"
+    ],
+    [
+     "Sumabato SP"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "daily-deep-cuts",
+  "private": true,
+  "type": "module",
+  "description": "Seven themed daily rarity-trivia games. Static site in /; data tools in tools/.",
+  "scripts": {
+    "serve": "node server/collect.mjs",
+    "build": "node tools/build-all.mjs",
+    "schedule": "node tools/schedule.mjs all",
+    "rejects": "node tools/process-rejects.mjs",
+    "review": "node tools/review.mjs",
+    "test": "node tools/test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "zod": "^4.6.7"
+  }
+}

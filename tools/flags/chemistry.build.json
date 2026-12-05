@@ -1,0 +1,412 @@
+[
+ {
+  "promptId": "chem-noble",
+  "answer": "Oganesson",
+  "reason": "crowd rank 0.00 vs pageviews 0.83"
+ },
+ {
+  "promptId": "chem-halogen",
+  "answer": "Fluorine",
+  "reason": "crowd rank 1.00 vs pageviews 0.20"
+ },
+ {
+  "promptId": "chem-alkaline",
+  "answer": "Radium",
+  "reason": "crowd rank 0.00 vs pageviews 0.80"
+ },
+ {
+  "promptId": "chem-lanthanide",
+  "answer": "Praseodymium",
+  "reason": "crowd rank 0.86 vs pageviews 0.21"
+ },
+ {
+  "promptId": "chem-actinide",
+  "answer": "Actinium",
+  "reason": "crowd rank 1.00 vs pageviews 0.36"
+ },
+ {
+  "promptId": "chem-metalloid",
+  "answer": "Antimony",
+  "reason": "crowd rank 0.20 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-transition",
+  "answer": "Scandium",
+  "reason": "crowd rank 1.00 vs pageviews 0.32"
+ },
+ {
+  "promptId": "chem-transition",
+  "answer": "Gold",
+  "reason": "crowd rank 0.27 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-transition",
+  "answer": "Mercury",
+  "reason": "crowd rank 0.24 vs pageviews 0.97"
+ },
+ {
+  "promptId": "chem-first20",
+  "answer": "Beryllium",
+  "reason": "crowd rank 0.84 vs pageviews 0.11"
+ },
+ {
+  "promptId": "chem-first20",
+  "answer": "Aluminium",
+  "reason": "crowd rank 0.37 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-first20",
+  "answer": "Sulfur",
+  "reason": "crowd rank 0.21 vs pageviews 0.84"
+ },
+ {
+  "promptId": "chem-period2",
+  "answer": "Beryllium",
+  "reason": "crowd rank 0.86 vs pageviews 0.14"
+ },
+ {
+  "promptId": "chem-period2",
+  "answer": "Oxygen",
+  "reason": "crowd rank 0.29 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-group14",
+  "answer": "Lead",
+  "reason": "crowd rank 0.20 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-group15",
+  "answer": "Phosphorus",
+  "reason": "crowd rank 0.80 vs pageviews 0.20"
+ },
+ {
+  "promptId": "chem-coinage",
+  "answer": "Gold",
+  "reason": "crowd rank 0.33 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-pgm",
+  "answer": "Ruthenium",
+  "reason": "crowd rank 1.00 vs pageviews 0.00"
+ },
+ {
+  "promptId": "chem-pgm",
+  "answer": "Rhodium",
+  "reason": "crowd rank 0.80 vs pageviews 0.20"
+ },
+ {
+  "promptId": "chem-pgm",
+  "answer": "Platinum",
+  "reason": "crowd rank 0.00 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-single-letter",
+  "answer": "Boron",
+  "reason": "crowd rank 0.92 vs pageviews 0.23"
+ },
+ {
+  "promptId": "chem-single-letter",
+  "answer": "Tungsten",
+  "reason": "crowd rank 0.08 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-single-letter",
+  "answer": "Uranium",
+  "reason": "crowd rank 0.00 vs pageviews 0.77"
+ },
+ {
+  "promptId": "chem-latin",
+  "answer": "Sodium",
+  "reason": "crowd rank 1.00 vs pageviews 0.00"
+ },
+ {
+  "promptId": "chem-latin",
+  "answer": "Potassium",
+  "reason": "crowd rank 0.90 vs pageviews 0.10"
+ },
+ {
+  "promptId": "chem-latin",
+  "answer": "Gold",
+  "reason": "crowd rank 0.20 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-latin",
+  "answer": "Mercury",
+  "reason": "crowd rank 0.10 vs pageviews 0.90"
+ },
+ {
+  "promptId": "chem-place",
+  "answer": "Moscovium",
+  "reason": "crowd rank 0.07 vs pageviews 0.83"
+ },
+ {
+  "promptId": "chem-place",
+  "answer": "Tennessine",
+  "reason": "crowd rank 0.00 vs pageviews 0.79"
+ },
+ {
+  "promptId": "chem-person",
+  "answer": "Mendelevium",
+  "reason": "crowd rank 0.67 vs pageviews 0.07"
+ },
+ {
+  "promptId": "chem-person",
+  "answer": "Oganesson",
+  "reason": "crowd rank 0.00 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-sky",
+  "answer": "Mercury",
+  "reason": "crowd rank 0.38 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-sky",
+  "answer": "Uranium",
+  "reason": "crowd rank 0.25 vs pageviews 0.88"
+ },
+ {
+  "promptId": "chem-sky",
+  "answer": "Plutonium",
+  "reason": "crowd rank 0.00 vs pageviews 0.63"
+ },
+ {
+  "promptId": "chem-myth",
+  "answer": "Mercury",
+  "reason": "crowd rank 0.17 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-myth",
+  "answer": "Thorium",
+  "reason": "crowd rank 0.00 vs pageviews 0.67"
+ },
+ {
+  "promptId": "chem-noium",
+  "answer": "Boron",
+  "reason": "crowd rank 0.97 vs pageviews 0.34"
+ },
+ {
+  "promptId": "chem-noium",
+  "answer": "Fluorine",
+  "reason": "crowd rank 0.87 vs pageviews 0.11"
+ },
+ {
+  "promptId": "chem-noium",
+  "answer": "Neon",
+  "reason": "crowd rank 0.84 vs pageviews 0.16"
+ },
+ {
+  "promptId": "chem-noium",
+  "answer": "Tungsten",
+  "reason": "crowd rank 0.24 vs pageviews 0.95"
+ },
+ {
+  "promptId": "chem-noium",
+  "answer": "Gold",
+  "reason": "crowd rank 0.18 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-noium",
+  "answer": "Mercury",
+  "reason": "crowd rank 0.16 vs pageviews 0.97"
+ },
+ {
+  "promptId": "chem-noium",
+  "answer": "Lead",
+  "reason": "crowd rank 0.13 vs pageviews 0.76"
+ },
+ {
+  "promptId": "chem-radioactive",
+  "answer": "Moscovium",
+  "reason": "crowd rank 0.08 vs pageviews 0.76"
+ },
+ {
+  "promptId": "chem-radioactive",
+  "answer": "Tennessine",
+  "reason": "crowd rank 0.03 vs pageviews 0.73"
+ },
+ {
+  "promptId": "chem-radioactive",
+  "answer": "Oganesson",
+  "reason": "crowd rank 0.00 vs pageviews 0.97"
+ },
+ {
+  "promptId": "chem-superheavy",
+  "answer": "Mendelevium",
+  "reason": "crowd rank 1.00 vs pageviews 0.12"
+ },
+ {
+  "promptId": "chem-superheavy",
+  "answer": "Nobelium",
+  "reason": "crowd rank 0.94 vs pageviews 0.29"
+ },
+ {
+  "promptId": "chem-superheavy",
+  "answer": "Dubnium",
+  "reason": "crowd rank 0.76 vs pageviews 0.06"
+ },
+ {
+  "promptId": "chem-superheavy",
+  "answer": "Bohrium",
+  "reason": "crowd rank 0.65 vs pageviews 0.00"
+ },
+ {
+  "promptId": "chem-superheavy",
+  "answer": "Moscovium",
+  "reason": "crowd rank 0.18 vs pageviews 0.94"
+ },
+ {
+  "promptId": "chem-superheavy",
+  "answer": "Livermorium",
+  "reason": "crowd rank 0.12 vs pageviews 0.82"
+ },
+ {
+  "promptId": "chem-superheavy",
+  "answer": "Tennessine",
+  "reason": "crowd rank 0.06 vs pageviews 0.88"
+ },
+ {
+  "promptId": "chem-superheavy",
+  "answer": "Oganesson",
+  "reason": "crowd rank 0.00 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-liquid",
+  "answer": "Gallium",
+  "reason": "crowd rank 1.00 vs pageviews 0.00"
+ },
+ {
+  "promptId": "chem-liquid",
+  "answer": "Mercury",
+  "reason": "crowd rank 0.00 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-starts-B",
+  "answer": "Bismuth",
+  "reason": "crowd rank 0.33 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-starts-P",
+  "answer": "Praseodymium",
+  "reason": "crowd rank 0.63 vs pageviews 0.00"
+ },
+ {
+  "promptId": "chem-starts-P",
+  "answer": "Platinum",
+  "reason": "crowd rank 0.38 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-starts-P",
+  "answer": "Plutonium",
+  "reason": "crowd rank 0.00 vs pageviews 0.75"
+ },
+ {
+  "promptId": "chem-starts-S",
+  "answer": "Silver",
+  "reason": "crowd rank 0.25 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-starts-T",
+  "answer": "Technetium",
+  "reason": "crowd rank 0.90 vs pageviews 0.30"
+ },
+ {
+  "promptId": "chem-starts-T",
+  "answer": "Tungsten",
+  "reason": "crowd rank 0.30 vs pageviews 1.00"
+ },
+ {
+  "promptId": "chem-sym-S",
+  "answer": "Antimony",
+  "reason": "crowd rank 0.25 vs pageviews 0.88"
+ },
+ {
+  "promptId": "chem-acid",
+  "answer": "Hydrobromic acid",
+  "reason": "crowd rank 0.71 vs pageviews 0.07"
+ },
+ {
+  "promptId": "chem-acid",
+  "answer": "Hydrogen sulfide",
+  "reason": "crowd rank 0.24 vs pageviews 0.97"
+ },
+ {
+  "promptId": "chem-acid",
+  "answer": "Fatty acid",
+  "reason": "crowd rank 0.01 vs pageviews 0.63"
+ },
+ {
+  "promptId": "chem-acid",
+  "answer": "Nucleic acid",
+  "reason": "crowd rank 0.00 vs pageviews 0.62"
+ },
+ {
+  "promptId": "chem-hydrocarbon",
+  "answer": "Nonane",
+  "reason": "crowd rank 0.76 vs pageviews 0.13"
+ },
+ {
+  "promptId": "chem-hydrocarbon",
+  "answer": "Lycopene",
+  "reason": "crowd rank 0.13 vs pageviews 0.76"
+ },
+ {
+  "promptId": "chem-alcohol",
+  "answer": "Propanol",
+  "reason": "crowd rank 0.93 vs pageviews 0.25"
+ },
+ {
+  "promptId": "chem-alcohol",
+  "answer": "Hexanol",
+  "reason": "crowd rank 0.64 vs pageviews 0.02"
+ },
+ {
+  "promptId": "chem-alcohol",
+  "answer": "Calciferol",
+  "reason": "crowd rank 0.02 vs pageviews 0.98"
+ },
+ {
+  "promptId": "chem-sugar",
+  "answer": "Psicose",
+  "reason": "crowd rank 0.00 vs pageviews 0.75"
+ },
+ {
+  "promptId": "chem-carbon-allotrope",
+  "answer": "Schwarzite",
+  "reason": "no Wikipedia pageviews for \"Schwarzite\""
+ },
+ {
+  "promptId": "chem-carbon-allotrope",
+  "answer": "Coke (fuel)",
+  "reason": "crowd rank 0.30 vs pageviews 0.95"
+ },
+ {
+  "promptId": "chem-carbon-allotrope",
+  "answer": "Fullerite",
+  "reason": "crowd rank 0.09 vs pageviews 0.73"
+ },
+ {
+  "promptId": "chem-polymer",
+  "answer": "Silk",
+  "reason": "crowd rank 0.21 vs pageviews 0.94"
+ },
+ {
+  "promptId": "chem-ionic",
+  "answer": "Potassium cyanide",
+  "reason": "crowd rank 0.16 vs pageviews 0.87"
+ },
+ {
+  "promptId": "chem-drug-molecule",
+  "answer": "Semaglutide",
+  "reason": "crowd rank 0.20 vs pageviews 0.84"
+ },
+ {
+  "promptId": "chem-drug-molecule",
+  "answer": "Gabapentin",
+  "reason": "crowd rank 0.17 vs pageviews 0.98"
+ },
+ {
+  "promptId": "chem-drug-molecule",
+  "answer": "Pregabalin",
+  "reason": "crowd rank 0.16 vs pageviews 0.79"
+ }
+]

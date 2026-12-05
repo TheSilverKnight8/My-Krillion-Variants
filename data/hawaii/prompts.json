@@ -1,0 +1,8771 @@
+{
+ "game": "hawaii",
+ "note": "Local Hawaii: everyday life today. No history, nothing ancient Hawaiian. Answers listed most-guessed first (model-estimated).",
+ "prompts": [
+  {
+   "id": "haw-island",
+   "text": "Name an island in the state of Hawaii.",
+   "answers": [
+    {
+     "name": "Oahu",
+     "tier": 0,
+     "aliases": [
+      "O'ahu"
+     ]
+    },
+    {
+     "name": "Maui",
+     "tier": 0
+    },
+    {
+     "name": "Hawaii Island",
+     "tier": 0,
+     "aliases": [
+      "Big Island",
+      "Hawaii",
+      "Hawai'i"
+     ]
+    },
+    {
+     "name": "Kauai",
+     "tier": 1,
+     "aliases": [
+      "Kaua'i"
+     ]
+    },
+    {
+     "name": "Molokai",
+     "tier": 1,
+     "aliases": [
+      "Moloka'i"
+     ]
+    },
+    {
+     "name": "Lanai",
+     "tier": 1,
+     "aliases": [
+      "Lana'i"
+     ]
+    },
+    {
+     "name": "Niihau",
+     "tier": 1,
+     "aliases": [
+      "Ni'ihau"
+     ]
+    },
+    {
+     "name": "Kahoolawe",
+     "tier": 2,
+     "aliases": [
+      "Kaho'olawe"
+     ]
+    },
+    {
+     "name": "Molokini",
+     "tier": 2
+    },
+    {
+     "name": "Ford Island",
+     "tier": 2
+    },
+    {
+     "name": "Mokolii",
+     "tier": 2,
+     "aliases": [
+      "Mokoli'i",
+      "Chinaman's Hat"
+     ]
+    },
+    {
+     "name": "Lehua",
+     "tier": 2,
+     "aliases": [
+      "Lehua Island"
+     ]
+    },
+    {
+     "name": "Manana Island",
+     "tier": 3,
+     "aliases": [
+      "Rabbit Island",
+      "Mānana"
+     ]
+    },
+    {
+     "name": "Coconut Island",
+     "tier": 3,
+     "aliases": [
+      "Moku o Loe",
+      "Moku o Lo'e"
+     ]
+    },
+    {
+     "name": "Mokulua Islands",
+     "tier": 3,
+     "aliases": [
+      "Mokuluas",
+      "Moku Nui",
+      "Moku Iki"
+     ]
+    },
+    {
+     "name": "Laysan",
+     "tier": 3,
+     "aliases": [
+      "Laysan Island"
+     ]
+    },
+    {
+     "name": "Nihoa",
+     "tier": 3
+    },
+    {
+     "name": "Necker Island",
+     "tier": 3,
+     "aliases": [
+      "Mokumanamana"
+     ]
+    },
+    {
+     "name": "French Frigate Shoals",
+     "tier": 4,
+     "aliases": [
+      "Lalo"
+     ]
+    },
+    {
+     "name": "Kure Atoll",
+     "tier": 4,
+     "aliases": [
+      "Kure"
+     ]
+    },
+    {
+     "name": "Lisianski Island",
+     "tier": 4,
+     "aliases": [
+      "Lisianski"
+     ]
+    },
+    {
+     "name": "Pearl and Hermes Atoll",
+     "tier": 4
+    },
+    {
+     "name": "Kaula",
+     "tier": 4
+    },
+    {
+     "name": "Sand Island",
+     "tier": 4
+    },
+    {
+     "name": "Flat Island",
+     "tier": 4,
+     "aliases": [
+      "Popoia"
+     ]
+    },
+    {
+     "name": "Mokuauia",
+     "tier": 5,
+     "aliases": [
+      "Goat Island"
+     ]
+    },
+    {
+     "name": "Kapapa Island",
+     "tier": 5
+    },
+    {
+     "name": "Gardner Pinnacles",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-oahu-beach",
+   "text": "Name a beach on Oahu.",
+   "answers": [
+    {
+     "name": "Waikiki Beach",
+     "tier": 0,
+     "aliases": [
+      "Waikiki"
+     ]
+    },
+    {
+     "name": "Hanauma Bay",
+     "tier": 0
+    },
+    {
+     "name": "Sandy Beach",
+     "tier": 0,
+     "aliases": [
+      "Sandys",
+      "Sandy's"
+     ]
+    },
+    {
+     "name": "Ala Moana Beach Park",
+     "tier": 0,
+     "aliases": [
+      "Ala Moana Beach",
+      "Ala Moana"
+     ]
+    },
+    {
+     "name": "Kailua Beach",
+     "tier": 0
+    },
+    {
+     "name": "Lanikai Beach",
+     "tier": 0,
+     "aliases": [
+      "Lanikai"
+     ]
+    },
+    {
+     "name": "Sunset Beach",
+     "tier": 1
+    },
+    {
+     "name": "Waimea Bay",
+     "tier": 1
+    },
+    {
+     "name": "Makapuu Beach",
+     "tier": 1,
+     "aliases": [
+      "Makapuu",
+      "Makapu'u"
+     ]
+    },
+    {
+     "name": "Waimanalo Beach",
+     "tier": 1,
+     "aliases": [
+      "Waimanalo"
+     ]
+    },
+    {
+     "name": "Bellows Beach",
+     "tier": 1,
+     "aliases": [
+      "Bellows"
+     ]
+    },
+    {
+     "name": "Ehukai Beach",
+     "tier": 1,
+     "aliases": [
+      "Pipeline",
+      "Banzai Pipeline",
+      "Ehukai"
+     ]
+    },
+    {
+     "name": "Haleiwa Beach Park",
+     "tier": 1,
+     "aliases": [
+      "Haleiwa Beach"
+     ]
+    },
+    {
+     "name": "Ko Olina Lagoons",
+     "tier": 2,
+     "aliases": [
+      "Ko Olina"
+     ]
+    },
+    {
+     "name": "Kualoa Regional Park",
+     "tier": 2,
+     "aliases": [
+      "Kualoa Beach",
+      "Kualoa"
+     ]
+    },
+    {
+     "name": "Yokohama Bay",
+     "tier": 2,
+     "aliases": [
+      "Keawaula"
+     ]
+    },
+    {
+     "name": "Makaha Beach",
+     "tier": 2,
+     "aliases": [
+      "Makaha"
+     ]
+    },
+    {
+     "name": "Kahala Beach",
+     "tier": 2
+    },
+    {
+     "name": "Kaimana Beach",
+     "tier": 2,
+     "aliases": [
+      "Sans Souci Beach",
+      "Sans Souci"
+     ]
+    },
+    {
+     "name": "Magic Island",
+     "tier": 2
+    },
+    {
+     "name": "Diamond Head Beach",
+     "tier": 2
+    },
+    {
+     "name": "Laniakea Beach",
+     "tier": 2,
+     "aliases": [
+      "Turtle Beach",
+      "Laniakea"
+     ]
+    },
+    {
+     "name": "Shark's Cove",
+     "tier": 2,
+     "aliases": [
+      "Sharks Cove"
+     ]
+    },
+    {
+     "name": "Three Tables",
+     "tier": 2
+    },
+    {
+     "name": "Pupukea Beach Park",
+     "tier": 2,
+     "aliases": [
+      "Pupukea"
+     ]
+    },
+    {
+     "name": "Kahana Bay",
+     "tier": 3
+    },
+    {
+     "name": "Malaekahana Beach",
+     "tier": 3,
+     "aliases": [
+      "Malaekahana"
+     ]
+    },
+    {
+     "name": "Pounders Beach",
+     "tier": 3,
+     "aliases": [
+      "Pounders"
+     ]
+    },
+    {
+     "name": "Hukilau Beach",
+     "tier": 3
+    },
+    {
+     "name": "Kawela Bay",
+     "tier": 3
+    },
+    {
+     "name": "Turtle Bay",
+     "tier": 3
+    },
+    {
+     "name": "Mokuleia Beach",
+     "tier": 3,
+     "aliases": [
+      "Mokuleia"
+     ]
+    },
+    {
+     "name": "Electric Beach",
+     "tier": 3,
+     "aliases": [
+      "Kahe Point"
+     ]
+    },
+    {
+     "name": "Nanakuli Beach Park",
+     "tier": 3,
+     "aliases": [
+      "Nanakuli"
+     ]
+    },
+    {
+     "name": "Maili Beach",
+     "tier": 3,
+     "aliases": [
+      "Maili"
+     ]
+    },
+    {
+     "name": "Pokai Bay",
+     "tier": 3
+    },
+    {
+     "name": "Kaaawa Beach",
+     "tier": 3,
+     "aliases": [
+      "Swanzy Beach"
+     ]
+    },
+    {
+     "name": "Kokololio Beach",
+     "tier": 3
+    },
+    {
+     "name": "Waialae Beach Park",
+     "tier": 4
+    },
+    {
+     "name": "Kuhio Beach",
+     "tier": 4
+    },
+    {
+     "name": "Queen's Beach",
+     "tier": 4,
+     "aliases": [
+      "Queens"
+     ]
+    },
+    {
+     "name": "Fort DeRussy Beach",
+     "tier": 4
+    },
+    {
+     "name": "Gray's Beach",
+     "tier": 4
+    },
+    {
+     "name": "Waikiki Wall",
+     "tier": 4,
+     "aliases": [
+      "The Wall"
+     ]
+    },
+    {
+     "name": "Ewa Beach",
+     "tier": 4
+    },
+    {
+     "name": "White Plains Beach",
+     "tier": 4,
+     "aliases": [
+      "White Plains"
+     ]
+    },
+    {
+     "name": "Kalama Beach",
+     "tier": 4
+    },
+    {
+     "name": "Waimanalo Bay",
+     "tier": 4
+    },
+    {
+     "name": "Makua Beach",
+     "tier": 4,
+     "aliases": [
+      "Makua"
+     ]
+    },
+    {
+     "name": "Mokuleia Army Beach",
+     "tier": 4,
+     "aliases": [
+      "Army Beach"
+     ]
+    },
+    {
+     "name": "Chun's Reef",
+     "tier": 5,
+     "aliases": [
+      "Chuns"
+     ]
+    },
+    {
+     "name": "Ke Iki Beach",
+     "tier": 5
+    },
+    {
+     "name": "Kaiona Beach",
+     "tier": 5
+    },
+    {
+     "name": "Punaluu Beach",
+     "tier": 5
+    },
+    {
+     "name": "Kalaeoio Beach",
+     "tier": 5
+    },
+    {
+     "name": "Kahanamoku Beach",
+     "tier": 5
+    },
+    {
+     "name": "Kaupo Beach",
+     "tier": 5
+    },
+    {
+     "name": "Kaiaka Bay",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-oahu-town",
+   "text": "Name a town or neighborhood on Oahu.",
+   "answers": [
+    {
+     "name": "Honolulu",
+     "tier": 0
+    },
+    {
+     "name": "Waikiki",
+     "tier": 0
+    },
+    {
+     "name": "Kailua",
+     "tier": 0
+    },
+    {
+     "name": "Kaneohe",
+     "tier": 0,
+     "aliases": [
+      "Kāne'ohe"
+     ]
+    },
+    {
+     "name": "Pearl City",
+     "tier": 0
+    },
+    {
+     "name": "Aiea",
+     "tier": 0,
+     "aliases": [
+      "'Aiea"
+     ]
+    },
+    {
+     "name": "Kapolei",
+     "tier": 0
+    },
+    {
+     "name": "Ewa Beach",
+     "tier": 0
+    },
+    {
+     "name": "Mililani",
+     "tier": 0
+    },
+    {
+     "name": "Waipahu",
+     "tier": 0
+    },
+    {
+     "name": "Haleiwa",
+     "tier": 1,
+     "aliases": [
+      "Hale'iwa"
+     ]
+    },
+    {
+     "name": "Hawaii Kai",
+     "tier": 1
+    },
+    {
+     "name": "Kaimuki",
+     "tier": 1
+    },
+    {
+     "name": "Manoa",
+     "tier": 1
+    },
+    {
+     "name": "Kalihi",
+     "tier": 1
+    },
+    {
+     "name": "Moiliili",
+     "tier": 1,
+     "aliases": [
+      "Mo'ili'ili"
+     ]
+    },
+    {
+     "name": "Makiki",
+     "tier": 1
+    },
+    {
+     "name": "Kakaako",
+     "tier": 1,
+     "aliases": [
+      "Kaka'ako"
+     ]
+    },
+    {
+     "name": "Kahala",
+     "tier": 1
+    },
+    {
+     "name": "Waianae",
+     "tier": 1,
+     "aliases": [
+      "Wai'anae"
+     ]
+    },
+    {
+     "name": "Nanakuli",
+     "tier": 1
+    },
+    {
+     "name": "Waimanalo",
+     "tier": 1
+    },
+    {
+     "name": "Laie",
+     "tier": 2,
+     "aliases": [
+      "La'ie"
+     ]
+    },
+    {
+     "name": "Kahuku",
+     "tier": 2
+    },
+    {
+     "name": "Wahiawa",
+     "tier": 2
+    },
+    {
+     "name": "Salt Lake",
+     "tier": 2
+    },
+    {
+     "name": "Moanalua",
+     "tier": 2
+    },
+    {
+     "name": "McCully",
+     "tier": 2
+    },
+    {
+     "name": "Palolo",
+     "tier": 2
+    },
+    {
+     "name": "Nuuanu",
+     "tier": 2,
+     "aliases": [
+      "Nu'uanu"
+     ]
+    },
+    {
+     "name": "Kapahulu",
+     "tier": 2
+    },
+    {
+     "name": "Aina Haina",
+     "tier": 2,
+     "aliases": [
+      "'Aina Haina"
+     ]
+    },
+    {
+     "name": "Niu Valley",
+     "tier": 2
+    },
+    {
+     "name": "Kuliouou",
+     "tier": 2,
+     "aliases": [
+      "Kuli'ou'ou"
+     ]
+    },
+    {
+     "name": "Waialae",
+     "tier": 2
+    },
+    {
+     "name": "St. Louis Heights",
+     "tier": 2
+    },
+    {
+     "name": "Pauoa",
+     "tier": 2
+    },
+    {
+     "name": "Liliha",
+     "tier": 2
+    },
+    {
+     "name": "Iwilei",
+     "tier": 2
+    },
+    {
+     "name": "Chinatown",
+     "tier": 2
+    },
+    {
+     "name": "Downtown",
+     "tier": 2
+    },
+    {
+     "name": "Ala Moana",
+     "tier": 3
+    },
+    {
+     "name": "Makakilo",
+     "tier": 3
+    },
+    {
+     "name": "Waikele",
+     "tier": 3
+    },
+    {
+     "name": "Royal Kunia",
+     "tier": 3
+    },
+    {
+     "name": "Ko Olina",
+     "tier": 3
+    },
+    {
+     "name": "Maili",
+     "tier": 3
+    },
+    {
+     "name": "Makaha",
+     "tier": 3
+    },
+    {
+     "name": "Waialua",
+     "tier": 3
+    },
+    {
+     "name": "Mokuleia",
+     "tier": 3
+    },
+    {
+     "name": "Sunset Beach",
+     "tier": 3
+    },
+    {
+     "name": "Kaaawa",
+     "tier": 3,
+     "aliases": [
+      "Ka'a'awa"
+     ]
+    },
+    {
+     "name": "Kahaluu",
+     "tier": 3,
+     "aliases": [
+      "Kahalu'u"
+     ]
+    },
+    {
+     "name": "Hauula",
+     "tier": 3,
+     "aliases": [
+      "Hau'ula"
+     ]
+    },
+    {
+     "name": "Punaluu",
+     "tier": 3,
+     "aliases": [
+      "Punalu'u"
+     ]
+    },
+    {
+     "name": "Ahuimanu",
+     "tier": 3
+    },
+    {
+     "name": "Enchanted Lake",
+     "tier": 3
+    },
+    {
+     "name": "Lanikai",
+     "tier": 3
+    },
+    {
+     "name": "Maunawili",
+     "tier": 3
+    },
+    {
+     "name": "Halawa",
+     "tier": 3
+    },
+    {
+     "name": "Foster Village",
+     "tier": 3
+    },
+    {
+     "name": "Red Hill",
+     "tier": 3
+    },
+    {
+     "name": "Pearlridge",
+     "tier": 4
+    },
+    {
+     "name": "Waimalu",
+     "tier": 4
+    },
+    {
+     "name": "Kalaeloa",
+     "tier": 4
+    },
+    {
+     "name": "Ewa Gentry",
+     "tier": 4
+    },
+    {
+     "name": "Hoopili",
+     "tier": 4,
+     "aliases": [
+      "Ho'opili"
+     ]
+    },
+    {
+     "name": "Kunia",
+     "tier": 4
+    },
+    {
+     "name": "Whitmore Village",
+     "tier": 4
+    },
+    {
+     "name": "Schofield Barracks",
+     "tier": 4
+    },
+    {
+     "name": "Mililani Mauka",
+     "tier": 4
+    },
+    {
+     "name": "Waipio",
+     "tier": 4
+    },
+    {
+     "name": "Kalama Valley",
+     "tier": 4
+    },
+    {
+     "name": "Portlock",
+     "tier": 4
+    },
+    {
+     "name": "Diamond Head",
+     "tier": 4
+    },
+    {
+     "name": "Kalihi Valley",
+     "tier": 4
+    },
+    {
+     "name": "Kamehameha Heights",
+     "tier": 4
+    },
+    {
+     "name": "Alewa Heights",
+     "tier": 4
+    },
+    {
+     "name": "Dowsett Highlands",
+     "tier": 4
+    },
+    {
+     "name": "Pacific Heights",
+     "tier": 4
+    },
+    {
+     "name": "Tantalus",
+     "tier": 4
+    },
+    {
+     "name": "Papakolea",
+     "tier": 4
+    },
+    {
+     "name": "Punchbowl",
+     "tier": 4
+    },
+    {
+     "name": "Kewalo",
+     "tier": 5
+    },
+    {
+     "name": "Mapunapuna",
+     "tier": 5
+    },
+    {
+     "name": "Hickam",
+     "tier": 5
+    },
+    {
+     "name": "Pearl Harbor",
+     "tier": 5
+    },
+    {
+     "name": "Olomana",
+     "tier": 5
+    },
+    {
+     "name": "Keolu Hills",
+     "tier": 5
+    },
+    {
+     "name": "Haiku Village",
+     "tier": 5
+    },
+    {
+     "name": "Temple Valley",
+     "tier": 5
+    },
+    {
+     "name": "Waiahole",
+     "tier": 5
+    },
+    {
+     "name": "Waikane",
+     "tier": 5
+    },
+    {
+     "name": "Kualoa",
+     "tier": 5
+    },
+    {
+     "name": "Pupukea",
+     "tier": 5
+    },
+    {
+     "name": "Waimea",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-local-food",
+   "text": "Name a local food you'd find in Hawaii.",
+   "answers": [
+    {
+     "name": "Spam musubi",
+     "tier": 0,
+     "aliases": [
+      "musubi"
+     ]
+    },
+    {
+     "name": "Poke",
+     "tier": 0,
+     "aliases": [
+      "poke bowl"
+     ]
+    },
+    {
+     "name": "Loco moco",
+     "tier": 0
+    },
+    {
+     "name": "Plate lunch",
+     "tier": 0
+    },
+    {
+     "name": "Shave ice",
+     "tier": 0,
+     "aliases": [
+      "shaved ice"
+     ]
+    },
+    {
+     "name": "Malasada",
+     "tier": 0,
+     "aliases": [
+      "malasadas"
+     ]
+    },
+    {
+     "name": "Saimin",
+     "tier": 0
+    },
+    {
+     "name": "Kalua pig",
+     "tier": 0,
+     "aliases": [
+      "kalua pork"
+     ]
+    },
+    {
+     "name": "Laulau",
+     "tier": 1,
+     "aliases": [
+      "lau lau"
+     ]
+    },
+    {
+     "name": "Poi",
+     "tier": 1
+    },
+    {
+     "name": "Haupia",
+     "tier": 1
+    },
+    {
+     "name": "Huli huli chicken",
+     "tier": 1
+    },
+    {
+     "name": "Chicken katsu",
+     "tier": 1,
+     "aliases": [
+      "katsu"
+     ]
+    },
+    {
+     "name": "Garlic shrimp",
+     "tier": 1
+    },
+    {
+     "name": "Mac salad",
+     "tier": 1,
+     "aliases": [
+      "macaroni salad"
+     ]
+    },
+    {
+     "name": "Lomi salmon",
+     "tier": 1,
+     "aliases": [
+      "lomi lomi salmon"
+     ]
+    },
+    {
+     "name": "Manapua",
+     "tier": 1
+    },
+    {
+     "name": "Spam",
+     "tier": 1
+    },
+    {
+     "name": "Li hing mui",
+     "tier": 2
+    },
+    {
+     "name": "Crack seed",
+     "tier": 2
+    },
+    {
+     "name": "Butter mochi",
+     "tier": 2
+    },
+    {
+     "name": "Mochi",
+     "tier": 2
+    },
+    {
+     "name": "Kalbi",
+     "tier": 2,
+     "aliases": [
+      "galbi",
+      "kal bi"
+     ]
+    },
+    {
+     "name": "Teriyaki beef",
+     "tier": 2
+    },
+    {
+     "name": "Portuguese sausage",
+     "tier": 2
+    },
+    {
+     "name": "Portuguese bean soup",
+     "tier": 2
+    },
+    {
+     "name": "Oxtail soup",
+     "tier": 2
+    },
+    {
+     "name": "Chili rice",
+     "tier": 2,
+     "aliases": [
+      "chili and rice"
+     ]
+    },
+    {
+     "name": "Pipikaula",
+     "tier": 2
+    },
+    {
+     "name": "Squid luau",
+     "tier": 2,
+     "aliases": [
+      "luau stew",
+      "squid lu'au"
+     ]
+    },
+    {
+     "name": "Chicken long rice",
+     "tier": 2
+    },
+    {
+     "name": "Pastele",
+     "tier": 2,
+     "aliases": [
+      "pasteles"
+     ]
+    },
+    {
+     "name": "Hurricane popcorn",
+     "tier": 2
+    },
+    {
+     "name": "Spam fried rice",
+     "tier": 2
+    },
+    {
+     "name": "Gau",
+     "tier": 3,
+     "aliases": [
+      "gau gee"
+     ]
+    },
+    {
+     "name": "Andagi",
+     "tier": 3,
+     "aliases": [
+      "sata andagi"
+     ]
+    },
+    {
+     "name": "Sweet bread",
+     "tier": 3,
+     "aliases": [
+      "Hawaiian sweet bread"
+     ]
+    },
+    {
+     "name": "Guava chiffon cake",
+     "tier": 3
+    },
+    {
+     "name": "Lilikoi butter",
+     "tier": 3,
+     "aliases": [
+      "liliko'i butter"
+     ]
+    },
+    {
+     "name": "Coco puffs",
+     "tier": 3,
+     "aliases": [
+      "coco puff"
+     ]
+    },
+    {
+     "name": "Kulolo",
+     "tier": 3
+    },
+    {
+     "name": "Opihi",
+     "tier": 3,
+     "aliases": [
+      "'opihi"
+     ]
+    },
+    {
+     "name": "Ahi",
+     "tier": 3
+    },
+    {
+     "name": "Tako poke",
+     "tier": 3
+    },
+    {
+     "name": "Pork adobo",
+     "tier": 3,
+     "aliases": [
+      "adobo"
+     ]
+    },
+    {
+     "name": "Lumpia",
+     "tier": 3
+    },
+    {
+     "name": "Pancit",
+     "tier": 3
+    },
+    {
+     "name": "Korean chicken",
+     "tier": 3
+    },
+    {
+     "name": "Mochiko chicken",
+     "tier": 3
+    },
+    {
+     "name": "Kalua cabbage",
+     "tier": 3
+    },
+    {
+     "name": "Fried saimin",
+     "tier": 3
+    },
+    {
+     "name": "Bento",
+     "tier": 4
+    },
+    {
+     "name": "Manju",
+     "tier": 4
+    },
+    {
+     "name": "Okazu",
+     "tier": 4
+    },
+    {
+     "name": "Poi mochi",
+     "tier": 4
+    },
+    {
+     "name": "Vienna sausage",
+     "tier": 4
+    },
+    {
+     "name": "Beef stew",
+     "tier": 4
+    },
+    {
+     "name": "Pork hash",
+     "tier": 4
+    },
+    {
+     "name": "Cone sushi",
+     "tier": 4,
+     "aliases": [
+      "inari sushi",
+      "inari"
+     ]
+    },
+    {
+     "name": "Furikake chex mix",
+     "tier": 4,
+     "aliases": [
+      "Chex mix",
+      "furikake mix"
+     ]
+    },
+    {
+     "name": "Banana lumpia",
+     "tier": 4,
+     "aliases": [
+      "turon"
+     ]
+    },
+    {
+     "name": "Smoke meat",
+     "tier": 4,
+     "aliases": [
+      "smoked meat"
+     ]
+    },
+    {
+     "name": "Dried aku",
+     "tier": 4,
+     "aliases": [
+      "dried fish"
+     ]
+    },
+    {
+     "name": "Ahi limu poke",
+     "tier": 4,
+     "aliases": [
+      "limu poke"
+     ]
+    },
+    {
+     "name": "Shoyu chicken",
+     "tier": 4
+    },
+    {
+     "name": "Mahimahi plate",
+     "tier": 4,
+     "aliases": [
+      "mahi mahi"
+     ]
+    },
+    {
+     "name": "Hamburger steak",
+     "tier": 4
+    },
+    {
+     "name": "Kim chee",
+     "tier": 4,
+     "aliases": [
+      "kimchi"
+     ]
+    },
+    {
+     "name": "Zippy's chili",
+     "tier": 5,
+     "aliases": [
+      "Zippys chili"
+     ]
+    },
+    {
+     "name": "Taro chips",
+     "tier": 5
+    },
+    {
+     "name": "Macadamia nuts",
+     "tier": 5,
+     "aliases": [
+      "mac nuts"
+     ]
+    },
+    {
+     "name": "Kona coffee",
+     "tier": 5
+    },
+    {
+     "name": "Chi chi dango",
+     "tier": 5
+    },
+    {
+     "name": "Dobash cake",
+     "tier": 5,
+     "aliases": [
+      "dobash"
+     ]
+    },
+    {
+     "name": "Pupu",
+     "tier": 5,
+     "aliases": [
+      "pupus"
+     ]
+    },
+    {
+     "name": "Teri burger",
+     "tier": 5,
+     "aliases": [
+      "teriyaki burger"
+     ]
+    },
+    {
+     "name": "Spam and eggs",
+     "tier": 5
+    },
+    {
+     "name": "Pork and peas",
+     "tier": 5
+    },
+    {
+     "name": "Chicken papaya",
+     "tier": 5
+    }
+   ],
+   "cat": "food"
+  },
+  {
+   "id": "haw-shave-ice-flavor",
+   "text": "Name a shave ice flavor or topping.",
+   "answers": [
+    {
+     "name": "Strawberry",
+     "tier": 0
+    },
+    {
+     "name": "Li hing mui",
+     "tier": 0,
+     "aliases": [
+      "li hing"
+     ]
+    },
+    {
+     "name": "Lilikoi",
+     "tier": 0,
+     "aliases": [
+      "liliko'i",
+      "passion fruit"
+     ]
+    },
+    {
+     "name": "Guava",
+     "tier": 0
+    },
+    {
+     "name": "Blue raspberry",
+     "tier": 0
+    },
+    {
+     "name": "Cherry",
+     "tier": 1
+    },
+    {
+     "name": "Grape",
+     "tier": 1
+    },
+    {
+     "name": "Mango",
+     "tier": 1
+    },
+    {
+     "name": "Coconut",
+     "tier": 1
+    },
+    {
+     "name": "Pineapple",
+     "tier": 1
+    },
+    {
+     "name": "Rainbow",
+     "tier": 2
+    },
+    {
+     "name": "Ice cream",
+     "tier": 2,
+     "aliases": [
+      "vanilla ice cream"
+     ]
+    },
+    {
+     "name": "Condensed milk",
+     "tier": 2,
+     "aliases": [
+      "sweetened condensed milk"
+     ]
+    },
+    {
+     "name": "Snow cap",
+     "tier": 2
+    },
+    {
+     "name": "Azuki beans",
+     "tier": 2,
+     "aliases": [
+      "azuki",
+      "adzuki beans",
+      "red beans"
+     ]
+    },
+    {
+     "name": "Mochi balls",
+     "tier": 2,
+     "aliases": [
+      "mochi"
+     ]
+    },
+    {
+     "name": "Banana",
+     "tier": 2
+    },
+    {
+     "name": "Root beer",
+     "tier": 2
+    },
+    {
+     "name": "Cotton candy",
+     "tier": 2
+    },
+    {
+     "name": "Watermelon",
+     "tier": 3
+    },
+    {
+     "name": "Lemon lime",
+     "tier": 3
+    },
+    {
+     "name": "Lychee",
+     "tier": 3
+    },
+    {
+     "name": "Green tea",
+     "tier": 3,
+     "aliases": [
+      "matcha"
+     ]
+    },
+    {
+     "name": "Ume",
+     "tier": 3
+    },
+    {
+     "name": "Haupia",
+     "tier": 3
+    },
+    {
+     "name": "Melon",
+     "tier": 3
+    },
+    {
+     "name": "Orange",
+     "tier": 3
+    },
+    {
+     "name": "POG",
+     "tier": 3,
+     "aliases": [
+      "passion orange guava"
+     ]
+    },
+    {
+     "name": "Blue Hawaii",
+     "tier": 3
+    },
+    {
+     "name": "Vanilla",
+     "tier": 4
+    },
+    {
+     "name": "Bubblegum",
+     "tier": 4
+    },
+    {
+     "name": "Lemon",
+     "tier": 4
+    },
+    {
+     "name": "Lime",
+     "tier": 4
+    },
+    {
+     "name": "Coconut cream",
+     "tier": 4
+    },
+    {
+     "name": "Pickled mango",
+     "tier": 4
+    },
+    {
+     "name": "Kiwi",
+     "tier": 4
+    },
+    {
+     "name": "Peach",
+     "tier": 4
+    },
+    {
+     "name": "Tamarind",
+     "tier": 4
+    },
+    {
+     "name": "Papaya",
+     "tier": 4
+    },
+    {
+     "name": "Calamansi",
+     "tier": 5
+    },
+    {
+     "name": "Root beer float",
+     "tier": 5
+    },
+    {
+     "name": "Tiger's blood",
+     "tier": 5
+    },
+    {
+     "name": "Pina colada",
+     "tier": 5
+    },
+    {
+     "name": "Sour apple",
+     "tier": 5
+    },
+    {
+     "name": "Ube",
+     "tier": 5
+    }
+   ],
+   "cat": "food"
+  },
+  {
+   "id": "haw-eatery",
+   "text": "Name a Hawaii restaurant, drive-in or bakery known by locals.",
+   "answers": [
+    {
+     "name": "Zippy's",
+     "tier": 0,
+     "aliases": [
+      "Zippys"
+     ]
+    },
+    {
+     "name": "L&L Hawaiian Barbecue",
+     "tier": 0,
+     "aliases": [
+      "L&L",
+      "L and L",
+      "L&L Drive-Inn"
+     ]
+    },
+    {
+     "name": "Rainbow Drive-In",
+     "tier": 0,
+     "aliases": [
+      "Rainbow Drive In",
+      "Rainbow"
+     ]
+    },
+    {
+     "name": "Leonard's Bakery",
+     "tier": 0,
+     "aliases": [
+      "Leonards",
+      "Leonard's"
+     ]
+    },
+    {
+     "name": "Helena's Hawaiian Food",
+     "tier": 0,
+     "aliases": [
+      "Helena's",
+      "Helenas"
+     ]
+    },
+    {
+     "name": "Ono Seafood",
+     "tier": 0
+    },
+    {
+     "name": "Matsumoto Shave Ice",
+     "tier": 0,
+     "aliases": [
+      "Matsumoto's",
+      "Matsumoto"
+     ]
+    },
+    {
+     "name": "Liliha Bakery",
+     "tier": 0,
+     "aliases": [
+      "Liliha"
+     ]
+    },
+    {
+     "name": "Side Street Inn",
+     "tier": 1,
+     "aliases": [
+      "Side Street"
+     ]
+    },
+    {
+     "name": "Ted's Bakery",
+     "tier": 1,
+     "aliases": [
+      "Teds Bakery",
+      "Ted's"
+     ]
+    },
+    {
+     "name": "Giovanni's Shrimp Truck",
+     "tier": 1,
+     "aliases": [
+      "Giovanni's"
+     ]
+    },
+    {
+     "name": "Kua Aina",
+     "tier": 1,
+     "aliases": [
+      "Kua 'Aina"
+     ]
+    },
+    {
+     "name": "Teddy's Bigger Burgers",
+     "tier": 1,
+     "aliases": [
+      "Teddy's"
+     ]
+    },
+    {
+     "name": "Waiola Shave Ice",
+     "tier": 1,
+     "aliases": [
+      "Waiola"
+     ]
+    },
+    {
+     "name": "Island Snow",
+     "tier": 1
+    },
+    {
+     "name": "Highway Inn",
+     "tier": 1
+    },
+    {
+     "name": "Yama's Fish Market",
+     "tier": 1,
+     "aliases": [
+      "Yama's"
+     ]
+    },
+    {
+     "name": "Marukame Udon",
+     "tier": 1,
+     "aliases": [
+      "Marukame"
+     ]
+    },
+    {
+     "name": "Yummy Korean BBQ",
+     "tier": 2,
+     "aliases": [
+      "Yummy's",
+      "Yummy Korean"
+     ]
+    },
+    {
+     "name": "Diamond Head Market & Grill",
+     "tier": 2,
+     "aliases": [
+      "Diamond Head Market"
+     ]
+    },
+    {
+     "name": "Nico's Pier 38",
+     "tier": 2,
+     "aliases": [
+      "Nico's"
+     ]
+    },
+    {
+     "name": "Romy's Kahuku Prawns",
+     "tier": 2,
+     "aliases": [
+      "Romy's"
+     ]
+    },
+    {
+     "name": "Fumi's Kahuku Shrimp",
+     "tier": 2,
+     "aliases": [
+      "Fumi's"
+     ]
+    },
+    {
+     "name": "Haleiwa Joe's",
+     "tier": 2
+    },
+    {
+     "name": "Kono's",
+     "tier": 2,
+     "aliases": [
+      "Konos"
+     ]
+    },
+    {
+     "name": "Tanaka Saimin",
+     "tier": 2
+    },
+    {
+     "name": "Palace Saimin",
+     "tier": 2
+    },
+    {
+     "name": "Shiro's Saimin Haven",
+     "tier": 2,
+     "aliases": [
+      "Shiro's"
+     ]
+    },
+    {
+     "name": "Hamura Saimin",
+     "tier": 2,
+     "aliases": [
+      "Hamura's"
+     ]
+    },
+    {
+     "name": "Cafe 100",
+     "tier": 2
+    },
+    {
+     "name": "Ken's House of Pancakes",
+     "tier": 2,
+     "aliases": [
+      "Ken's"
+     ]
+    },
+    {
+     "name": "Sam Sato's",
+     "tier": 2
+    },
+    {
+     "name": "Da Kitchen",
+     "tier": 2
+    },
+    {
+     "name": "Aloha Mixed Plate",
+     "tier": 2
+    },
+    {
+     "name": "Tasty Crust",
+     "tier": 3
+    },
+    {
+     "name": "Mama's Fish House",
+     "tier": 3
+    },
+    {
+     "name": "Musubi Cafe Iyasume",
+     "tier": 3,
+     "aliases": [
+      "Iyasume"
+     ]
+    },
+    {
+     "name": "Kahai Street Kitchen",
+     "tier": 3
+    },
+    {
+     "name": "Mitsu-Ken",
+     "tier": 3,
+     "aliases": [
+      "Mitsuken"
+     ]
+    },
+    {
+     "name": "Tamura's Fine Wine",
+     "tier": 3,
+     "aliases": [
+      "Tamura's Poke"
+     ]
+    },
+    {
+     "name": "Foodland Poke",
+     "tier": 3,
+     "aliases": [
+      "Foodland"
+     ]
+    },
+    {
+     "name": "Pioneer Saloon",
+     "tier": 3
+    },
+    {
+     "name": "Big City Diner",
+     "tier": 3
+    },
+    {
+     "name": "Bubbies",
+     "tier": 3
+    },
+    {
+     "name": "Uncle Clay's House of Pure Aloha",
+     "tier": 3,
+     "aliases": [
+      "Uncle Clay's"
+     ]
+    },
+    {
+     "name": "Duke's Waikiki",
+     "tier": 3,
+     "aliases": [
+      "Duke's"
+     ]
+    },
+    {
+     "name": "Hula Grill",
+     "tier": 3
+    },
+    {
+     "name": "Eggs 'n Things",
+     "tier": 3,
+     "aliases": [
+      "Eggs n Things"
+     ]
+    },
+    {
+     "name": "Koko Head Cafe",
+     "tier": 3
+    },
+    {
+     "name": "Moke's Bread and Breakfast",
+     "tier": 3,
+     "aliases": [
+      "Moke's"
+     ]
+    },
+    {
+     "name": "Cinnamon's Restaurant",
+     "tier": 3,
+     "aliases": [
+      "Cinnamon's"
+     ]
+    },
+    {
+     "name": "Boots & Kimo's",
+     "tier": 4,
+     "aliases": [
+      "Boots and Kimos"
+     ]
+    },
+    {
+     "name": "Sweet Home Cafe",
+     "tier": 4
+    },
+    {
+     "name": "Kam Bowl",
+     "tier": 4
+    },
+    {
+     "name": "Like Like Drive Inn",
+     "tier": 4
+    },
+    {
+     "name": "Gulick Delicatessen",
+     "tier": 4,
+     "aliases": [
+      "Gulick Deli"
+     ]
+    },
+    {
+     "name": "Masa & Joyce",
+     "tier": 4
+    },
+    {
+     "name": "Ahi Assassins",
+     "tier": 4
+    },
+    {
+     "name": "Fresh Catch",
+     "tier": 4
+    },
+    {
+     "name": "Ono Hawaiian Foods",
+     "tier": 4
+    },
+    {
+     "name": "Young's Fish Market",
+     "tier": 4
+    },
+    {
+     "name": "Alicia's Market",
+     "tier": 4
+    },
+    {
+     "name": "Mana Bu's",
+     "tier": 4
+    },
+    {
+     "name": "Shimazu Shave Ice",
+     "tier": 4,
+     "aliases": [
+      "Shimazu"
+     ]
+    },
+    {
+     "name": "Ezogiku",
+     "tier": 4
+    },
+    {
+     "name": "Kozo Sushi",
+     "tier": 4
+    },
+    {
+     "name": "Genki Sushi",
+     "tier": 4,
+     "aliases": [
+      "Genki"
+     ]
+    },
+    {
+     "name": "Zippy's Napoleon's Bakery",
+     "tier": 4,
+     "aliases": [
+      "Napoleon's Bakery"
+     ]
+    },
+    {
+     "name": "Kaimuki Superette",
+     "tier": 5
+    },
+    {
+     "name": "Waiahole Poi Factory",
+     "tier": 5
+    },
+    {
+     "name": "Kalapawai Market",
+     "tier": 5,
+     "aliases": [
+      "Kalapawai"
+     ]
+    },
+    {
+     "name": "Buzz's Original Steakhouse",
+     "tier": 5,
+     "aliases": [
+      "Buzz's"
+     ]
+    },
+    {
+     "name": "Lanikai Juice",
+     "tier": 5
+    },
+    {
+     "name": "Island Brew Coffeehouse",
+     "tier": 5
+    },
+    {
+     "name": "Honolulu Coffee",
+     "tier": 5
+    },
+    {
+     "name": "Ala Moana Poi Bowl",
+     "tier": 5
+    },
+    {
+     "name": "Pa'ina Cafe",
+     "tier": 5,
+     "aliases": [
+      "Paina Cafe"
+     ]
+    },
+    {
+     "name": "Bogart's Cafe",
+     "tier": 5
+    },
+    {
+     "name": "Diamond Head Cove Health Bar",
+     "tier": 5
+    }
+   ],
+   "cat": "food"
+  },
+  {
+   "id": "haw-store",
+   "text": "Name a store or supermarket chain that people in Hawaii shop at.",
+   "answers": [
+    {
+     "name": "Foodland",
+     "tier": 0
+    },
+    {
+     "name": "Costco",
+     "tier": 0
+    },
+    {
+     "name": "Longs Drugs",
+     "tier": 0,
+     "aliases": [
+      "Longs"
+     ]
+    },
+    {
+     "name": "Times Supermarket",
+     "tier": 0,
+     "aliases": [
+      "Times"
+     ]
+    },
+    {
+     "name": "Safeway",
+     "tier": 0
+    },
+    {
+     "name": "Walmart",
+     "tier": 0
+    },
+    {
+     "name": "Target",
+     "tier": 1
+    },
+    {
+     "name": "Don Quijote",
+     "tier": 1,
+     "aliases": [
+      "Donki",
+      "Daiei"
+     ]
+    },
+    {
+     "name": "ABC Stores",
+     "tier": 1,
+     "aliases": [
+      "ABC Store",
+      "ABC"
+     ]
+    },
+    {
+     "name": "Tamura's",
+     "tier": 1,
+     "aliases": [
+      "Tamuras"
+     ]
+    },
+    {
+     "name": "Marukai",
+     "tier": 1
+    },
+    {
+     "name": "Nijiya Market",
+     "tier": 1,
+     "aliases": [
+      "Nijiya"
+     ]
+    },
+    {
+     "name": "Whole Foods",
+     "tier": 2
+    },
+    {
+     "name": "Down to Earth",
+     "tier": 2
+    },
+    {
+     "name": "City Mill",
+     "tier": 2
+    },
+    {
+     "name": "KTA Super Stores",
+     "tier": 2,
+     "aliases": [
+      "KTA"
+     ]
+    },
+    {
+     "name": "Sack N Save",
+     "tier": 2,
+     "aliases": [
+      "Sack 'n Save"
+     ]
+    },
+    {
+     "name": "Big Save",
+     "tier": 2
+    },
+    {
+     "name": "Ross",
+     "tier": 2,
+     "aliases": [
+      "Ross Dress for Less"
+     ]
+    },
+    {
+     "name": "Sam's Club",
+     "tier": 2
+    },
+    {
+     "name": "Home Depot",
+     "tier": 2
+    },
+    {
+     "name": "Lowe's",
+     "tier": 2
+    },
+    {
+     "name": "Ben Franklin Crafts",
+     "tier": 3,
+     "aliases": [
+      "Ben Franklin"
+     ]
+    },
+    {
+     "name": "Macy's",
+     "tier": 3
+    },
+    {
+     "name": "Kmart",
+     "tier": 3
+    },
+    {
+     "name": "7-Eleven",
+     "tier": 3,
+     "aliases": [
+      "7 Eleven",
+      "Seven Eleven"
+     ]
+    },
+    {
+     "name": "Tamura Super Market",
+     "tier": 3
+    },
+    {
+     "name": "Island Country Markets",
+     "tier": 3
+    },
+    {
+     "name": "Aloha Island Mart",
+     "tier": 3
+    },
+    {
+     "name": "Palama Supermarket",
+     "tier": 3,
+     "aliases": [
+      "Palama"
+     ]
+    },
+    {
+     "name": "Mitsuwa",
+     "tier": 3
+    },
+    {
+     "name": "H Mart",
+     "tier": 3
+    },
+    {
+     "name": "Trader Joe's",
+     "tier": 3
+    },
+    {
+     "name": "CVS",
+     "tier": 4
+    },
+    {
+     "name": "Hilo Hattie",
+     "tier": 4
+    },
+    {
+     "name": "Na Hoku",
+     "tier": 4
+    },
+    {
+     "name": "Hawaiian Island Creations",
+     "tier": 4,
+     "aliases": [
+      "HIC"
+     ]
+    },
+    {
+     "name": "Local Motion",
+     "tier": 4
+    },
+    {
+     "name": "Crazy Shirts",
+     "tier": 4
+    },
+    {
+     "name": "Ace Hardware",
+     "tier": 4
+    },
+    {
+     "name": "Hardware Hawaii",
+     "tier": 4
+    },
+    {
+     "name": "T.J. Maxx",
+     "tier": 4,
+     "aliases": [
+      "TJ Maxx"
+     ]
+    },
+    {
+     "name": "Nordstrom",
+     "tier": 4
+    },
+    {
+     "name": "Nordstrom Rack",
+     "tier": 4
+    },
+    {
+     "name": "Neiman Marcus",
+     "tier": 5
+    },
+    {
+     "name": "Barnes & Noble",
+     "tier": 5
+    },
+    {
+     "name": "Daiso",
+     "tier": 5
+    },
+    {
+     "name": "Savers",
+     "tier": 5
+    },
+    {
+     "name": "Goodwill",
+     "tier": 5
+    },
+    {
+     "name": "Big Island Candies",
+     "tier": 5
+    },
+    {
+     "name": "Foodland Farms",
+     "tier": 5
+    }
+   ],
+   "cat": "everyday"
+  },
+  {
+   "id": "haw-high-school",
+   "text": "Name a high school in Hawaii.",
+   "answers": [
+    {
+     "name": "Punahou",
+     "tier": 0,
+     "aliases": [
+      "Punahou School"
+     ]
+    },
+    {
+     "name": "Iolani",
+     "tier": 0,
+     "aliases": [
+      "'Iolani",
+      "Iolani School"
+     ]
+    },
+    {
+     "name": "Kamehameha Schools",
+     "tier": 0,
+     "aliases": [
+      "Kamehameha",
+      "KS",
+      "Kamehameha Kapalama"
+     ]
+    },
+    {
+     "name": "Kalani High School",
+     "tier": 0,
+     "aliases": [
+      "Kalani"
+     ]
+    },
+    {
+     "name": "Roosevelt High School",
+     "tier": 0,
+     "aliases": [
+      "Roosevelt"
+     ]
+    },
+    {
+     "name": "McKinley High School",
+     "tier": 0,
+     "aliases": [
+      "McKinley"
+     ]
+    },
+    {
+     "name": "Farrington High School",
+     "tier": 0,
+     "aliases": [
+      "Farrington"
+     ]
+    },
+    {
+     "name": "Kaimuki High School",
+     "tier": 0,
+     "aliases": [
+      "Kaimuki"
+     ]
+    },
+    {
+     "name": "Kaiser High School",
+     "tier": 1,
+     "aliases": [
+      "Kaiser"
+     ]
+    },
+    {
+     "name": "Moanalua High School",
+     "tier": 1,
+     "aliases": [
+      "Moanalua",
+      "Moanalua High"
+     ]
+    },
+    {
+     "name": "Radford High School",
+     "tier": 1,
+     "aliases": [
+      "Radford"
+     ]
+    },
+    {
+     "name": "Aiea High School",
+     "tier": 1,
+     "aliases": [
+      "Aiea"
+     ]
+    },
+    {
+     "name": "Pearl City High School",
+     "tier": 1,
+     "aliases": [
+      "Pearl City"
+     ]
+    },
+    {
+     "name": "Waipahu High School",
+     "tier": 1,
+     "aliases": [
+      "Waipahu"
+     ]
+    },
+    {
+     "name": "Campbell High School",
+     "tier": 1,
+     "aliases": [
+      "Campbell",
+      "James Campbell"
+     ]
+    },
+    {
+     "name": "Kapolei High School",
+     "tier": 1,
+     "aliases": [
+      "Kapolei"
+     ]
+    },
+    {
+     "name": "Nanakuli High School",
+     "tier": 1,
+     "aliases": [
+      "Nanakuli"
+     ]
+    },
+    {
+     "name": "Waianae High School",
+     "tier": 2,
+     "aliases": [
+      "Waianae"
+     ]
+    },
+    {
+     "name": "Leilehua High School",
+     "tier": 2,
+     "aliases": [
+      "Leilehua"
+     ]
+    },
+    {
+     "name": "Mililani High School",
+     "tier": 2,
+     "aliases": [
+      "Mililani"
+     ]
+    },
+    {
+     "name": "Waialua High School",
+     "tier": 2,
+     "aliases": [
+      "Waialua"
+     ]
+    },
+    {
+     "name": "Kahuku High School",
+     "tier": 2,
+     "aliases": [
+      "Kahuku"
+     ]
+    },
+    {
+     "name": "Castle High School",
+     "tier": 2,
+     "aliases": [
+      "Castle"
+     ]
+    },
+    {
+     "name": "Kailua High School",
+     "tier": 2,
+     "aliases": [
+      "Kailua"
+     ]
+    },
+    {
+     "name": "Kalaheo High School",
+     "tier": 2,
+     "aliases": [
+      "Kalaheo"
+     ]
+    },
+    {
+     "name": "Saint Louis School",
+     "tier": 2,
+     "aliases": [
+      "Saint Louis",
+      "St. Louis"
+     ]
+    },
+    {
+     "name": "Damien Memorial School",
+     "tier": 2,
+     "aliases": [
+      "Damien"
+     ]
+    },
+    {
+     "name": "Mid-Pacific Institute",
+     "tier": 2,
+     "aliases": [
+      "Mid-Pac",
+      "Mid Pac"
+     ]
+    },
+    {
+     "name": "Sacred Hearts Academy",
+     "tier": 2,
+     "aliases": [
+      "Sacred Hearts"
+     ]
+    },
+    {
+     "name": "Saint Francis School",
+     "tier": 2,
+     "aliases": [
+      "St. Francis"
+     ]
+    },
+    {
+     "name": "Maryknoll School",
+     "tier": 2,
+     "aliases": [
+      "Maryknoll"
+     ]
+    },
+    {
+     "name": "Hawaii Baptist Academy",
+     "tier": 2,
+     "aliases": [
+      "HBA"
+     ]
+    },
+    {
+     "name": "Le Jardin Academy",
+     "tier": 3,
+     "aliases": [
+      "Le Jardin"
+     ]
+    },
+    {
+     "name": "Hawaii Preparatory Academy",
+     "tier": 3,
+     "aliases": [
+      "HPA"
+     ]
+    },
+    {
+     "name": "Seabury Hall",
+     "tier": 3
+    },
+    {
+     "name": "Baldwin High School",
+     "tier": 3,
+     "aliases": [
+      "Baldwin"
+     ]
+    },
+    {
+     "name": "Maui High School",
+     "tier": 3,
+     "aliases": [
+      "Maui High"
+     ]
+    },
+    {
+     "name": "King Kekaulike High School",
+     "tier": 3,
+     "aliases": [
+      "King Kekaulike",
+      "Kekaulike"
+     ]
+    },
+    {
+     "name": "Lahainaluna High School",
+     "tier": 3,
+     "aliases": [
+      "Lahainaluna"
+     ]
+    },
+    {
+     "name": "Kapaa High School",
+     "tier": 3,
+     "aliases": [
+      "Kapaa"
+     ]
+    },
+    {
+     "name": "Waimea High School",
+     "tier": 3,
+     "aliases": [
+      "Waimea"
+     ]
+    },
+    {
+     "name": "Kauai High School",
+     "tier": 3,
+     "aliases": [
+      "Kauai High"
+     ]
+    },
+    {
+     "name": "Hilo High School",
+     "tier": 3,
+     "aliases": [
+      "Hilo High"
+     ]
+    },
+    {
+     "name": "Waiakea High School",
+     "tier": 3,
+     "aliases": [
+      "Waiakea"
+     ]
+    },
+    {
+     "name": "Kealakehe High School",
+     "tier": 3,
+     "aliases": [
+      "Kealakehe"
+     ]
+    },
+    {
+     "name": "Konawaena High School",
+     "tier": 3,
+     "aliases": [
+      "Konawaena"
+     ]
+    },
+    {
+     "name": "Honokaa High School",
+     "tier": 3,
+     "aliases": [
+      "Honokaa"
+     ]
+    },
+    {
+     "name": "Kau High School",
+     "tier": 3,
+     "aliases": [
+      "Ka'u High"
+     ]
+    },
+    {
+     "name": "Pahoa High School",
+     "tier": 3,
+     "aliases": [
+      "Pahoa"
+     ]
+    },
+    {
+     "name": "Keaau High School",
+     "tier": 4,
+     "aliases": [
+      "Keaau"
+     ]
+    },
+    {
+     "name": "Kohala High School",
+     "tier": 4,
+     "aliases": [
+      "Kohala"
+     ]
+    },
+    {
+     "name": "Molokai High School",
+     "tier": 4,
+     "aliases": [
+      "Molokai High"
+     ]
+    },
+    {
+     "name": "Lanai High and Elementary School",
+     "tier": 4,
+     "aliases": [
+      "Lanai High"
+     ]
+    },
+    {
+     "name": "University Laboratory School",
+     "tier": 4,
+     "aliases": [
+      "Lab School",
+      "UH Lab School"
+     ]
+    },
+    {
+     "name": "Hawaii Technology Academy",
+     "tier": 4
+    },
+    {
+     "name": "Island Pacific Academy",
+     "tier": 4,
+     "aliases": [
+      "IPA"
+     ]
+    },
+    {
+     "name": "Assets School",
+     "tier": 4
+    },
+    {
+     "name": "Kamehameha Schools Maui",
+     "tier": 4,
+     "aliases": [
+      "Kamehameha Maui"
+     ]
+    },
+    {
+     "name": "Kamehameha Schools Hawaii",
+     "tier": 4,
+     "aliases": [
+      "Kamehameha Hawaii",
+      "Kamehameha Keaau"
+     ]
+    },
+    {
+     "name": "St. Andrew's Schools",
+     "tier": 4,
+     "aliases": [
+      "Saint Andrew's Priory",
+      "St. Andrew's",
+      "The Priory"
+     ]
+    },
+    {
+     "name": "Hanalani Schools",
+     "tier": 4,
+     "aliases": [
+      "Hanalani"
+     ]
+    },
+    {
+     "name": "Waimea Country School",
+     "tier": 4
+    },
+    {
+     "name": "Parker School",
+     "tier": 4
+    },
+    {
+     "name": "Makua Lani",
+     "tier": 4
+    },
+    {
+     "name": "Kanu o ka Aina",
+     "tier": 4
+    },
+    {
+     "name": "Kihei Charter School",
+     "tier": 4,
+     "aliases": [
+      "Kihei Charter"
+     ]
+    },
+    {
+     "name": "Hawaii School for the Deaf and the Blind",
+     "tier": 5
+    },
+    {
+     "name": "Olomana School",
+     "tier": 5
+    },
+    {
+     "name": "Myron B. Thompson Academy",
+     "tier": 5,
+     "aliases": [
+      "Thompson Academy"
+     ]
+    },
+    {
+     "name": "Halau Ku Mana",
+     "tier": 5
+    },
+    {
+     "name": "Kua o ka La",
+     "tier": 5
+    },
+    {
+     "name": "Kanuikapono",
+     "tier": 5
+    },
+    {
+     "name": "Hakipuu Learning Center",
+     "tier": 5
+    },
+    {
+     "name": "Hawaii Academy of Arts and Science",
+     "tier": 5,
+     "aliases": [
+      "HAAS"
+     ]
+    },
+    {
+     "name": "Laupahoehoe Community Public Charter School",
+     "tier": 5,
+     "aliases": [
+      "Laupahoehoe"
+     ]
+    },
+    {
+     "name": "Hawaii Mission Academy",
+     "tier": 5,
+     "aliases": [
+      "HMA"
+     ]
+    }
+   ],
+   "cat": "schools"
+  },
+  {
+   "id": "haw-pidgin",
+   "text": "Name a Hawaii Pidgin word or phrase.",
+   "answers": [
+    {
+     "name": "Da kine",
+     "tier": 0,
+     "aliases": [
+      "dakine"
+     ]
+    },
+    {
+     "name": "Brah",
+     "tier": 0,
+     "aliases": [
+      "bra",
+      "braddah",
+      "bruddah"
+     ]
+    },
+    {
+     "name": "Howzit",
+     "tier": 0
+    },
+    {
+     "name": "Shoots",
+     "tier": 0
+    },
+    {
+     "name": "Broke da mouth",
+     "tier": 0,
+     "aliases": [
+      "broke the mouth"
+     ]
+    },
+    {
+     "name": "Grinds",
+     "tier": 0,
+     "aliases": [
+      "grindz"
+     ]
+    },
+    {
+     "name": "Pau",
+     "tier": 0
+    },
+    {
+     "name": "Stink eye",
+     "tier": 0
+    },
+    {
+     "name": "Choke",
+     "tier": 0
+    },
+    {
+     "name": "Slippahs",
+     "tier": 1,
+     "aliases": [
+      "slippers",
+      "rubbah slippahs"
+     ]
+    },
+    {
+     "name": "Chicken skin",
+     "tier": 1
+    },
+    {
+     "name": "Bumbye",
+     "tier": 1,
+     "aliases": [
+      "bumbai"
+     ]
+    },
+    {
+     "name": "Shaka",
+     "tier": 1
+    },
+    {
+     "name": "Ono",
+     "tier": 1
+    },
+    {
+     "name": "Pau hana",
+     "tier": 1
+    },
+    {
+     "name": "Akamai",
+     "tier": 1
+    },
+    {
+     "name": "Mo bettah",
+     "tier": 1,
+     "aliases": [
+      "mo betta"
+     ]
+    },
+    {
+     "name": "Small kine",
+     "tier": 1
+    },
+    {
+     "name": "Any kine",
+     "tier": 1
+    },
+    {
+     "name": "Li dat",
+     "tier": 2,
+     "aliases": [
+      "li'dat",
+      "like dat"
+     ]
+    },
+    {
+     "name": "Chee hoo",
+     "tier": 2,
+     "aliases": [
+      "chee hu",
+      "cheehoo"
+     ]
+    },
+    {
+     "name": "Hamajang",
+     "tier": 2,
+     "aliases": [
+      "hammajang"
+     ]
+    },
+    {
+     "name": "Junk",
+     "tier": 2
+    },
+    {
+     "name": "K den",
+     "tier": 2,
+     "aliases": [
+      "kay den",
+      "ok den"
+     ]
+    },
+    {
+     "name": "Laytahs",
+     "tier": 2,
+     "aliases": [
+      "laters",
+      "latahs"
+     ]
+    },
+    {
+     "name": "No make",
+     "tier": 2,
+     "aliases": [
+      "no make li dat"
+     ]
+    },
+    {
+     "name": "Stay",
+     "tier": 2
+    },
+    {
+     "name": "Try wait",
+     "tier": 2,
+     "aliases": [
+      "try wait"
+     ]
+    },
+    {
+     "name": "Cockaroach",
+     "tier": 2,
+     "aliases": [
+      "cockaroach (to steal)"
+     ]
+    },
+    {
+     "name": "Shishi",
+     "tier": 2,
+     "aliases": [
+      "shi shi"
+     ]
+    },
+    {
+     "name": "Bambucha",
+     "tier": 2,
+     "aliases": [
+      "bambuchas"
+     ]
+    },
+    {
+     "name": "Sistah",
+     "tier": 2,
+     "aliases": [
+      "sista"
+     ]
+    },
+    {
+     "name": "Tita",
+     "tier": 2
+    },
+    {
+     "name": "Moke",
+     "tier": 2
+    },
+    {
+     "name": "Kolohe",
+     "tier": 2
+    },
+    {
+     "name": "Lolo",
+     "tier": 3
+    },
+    {
+     "name": "Buggah",
+     "tier": 3,
+     "aliases": [
+      "bugga"
+     ]
+    },
+    {
+     "name": "Fo real",
+     "tier": 3,
+     "aliases": [
+      "fo reals"
+     ]
+    },
+    {
+     "name": "High makamaka",
+     "tier": 3
+    },
+    {
+     "name": "Humbug",
+     "tier": 3
+    },
+    {
+     "name": "Lua",
+     "tier": 3
+    },
+    {
+     "name": "Haole",
+     "tier": 3
+    },
+    {
+     "name": "Keiki",
+     "tier": 3
+    },
+    {
+     "name": "Puka",
+     "tier": 3
+    },
+    {
+     "name": "Kaukau",
+     "tier": 3
+    },
+    {
+     "name": "Wikiwiki",
+     "tier": 3
+    },
+    {
+     "name": "Mauka",
+     "tier": 3
+    },
+    {
+     "name": "Makai",
+     "tier": 3
+    },
+    {
+     "name": "Uncle",
+     "tier": 3
+    },
+    {
+     "name": "Auntie",
+     "tier": 3,
+     "aliases": [
+      "aunty"
+     ]
+    },
+    {
+     "name": "Bocha",
+     "tier": 3,
+     "aliases": [
+      "bocha"
+     ]
+    },
+    {
+     "name": "Hana hou",
+     "tier": 3
+    },
+    {
+     "name": "Talk story",
+     "tier": 3
+    },
+    {
+     "name": "Yeah no",
+     "tier": 4,
+     "aliases": [
+      "yah no"
+     ]
+    },
+    {
+     "name": "Eh",
+     "tier": 4
+    },
+    {
+     "name": "Garans",
+     "tier": 4,
+     "aliases": [
+      "garanz",
+      "guarans"
+     ]
+    },
+    {
+     "name": "Ho brah",
+     "tier": 4,
+     "aliases": [
+      "ho"
+     ]
+    },
+    {
+     "name": "Bodda you",
+     "tier": 4,
+     "aliases": [
+      "bodda"
+     ]
+    },
+    {
+     "name": "Pilau",
+     "tier": 4
+    },
+    {
+     "name": "Chance em",
+     "tier": 4,
+     "aliases": [
+      "chance 'em"
+     ]
+    },
+    {
+     "name": "Make ass",
+     "tier": 4,
+     "aliases": [
+      "make A"
+     ]
+    },
+    {
+     "name": "Waddascoops",
+     "tier": 4,
+     "aliases": [
+      "wassup"
+     ]
+    },
+    {
+     "name": "Geev um",
+     "tier": 4,
+     "aliases": [
+      "geev 'um",
+      "give um"
+     ]
+    },
+    {
+     "name": "Ass why",
+     "tier": 4,
+     "aliases": [
+      "ass why"
+     ]
+    },
+    {
+     "name": "Lickins",
+     "tier": 4,
+     "aliases": [
+      "lickens"
+     ]
+    },
+    {
+     "name": "Hele on",
+     "tier": 4,
+     "aliases": [
+      "hele"
+     ]
+    },
+    {
+     "name": "Mento",
+     "tier": 4,
+     "aliases": [
+      "menti"
+     ]
+    },
+    {
+     "name": "Lesgo",
+     "tier": 4,
+     "aliases": [
+      "les go",
+      "lessgo"
+     ]
+    },
+    {
+     "name": "Ainokea",
+     "tier": 4
+    },
+    {
+     "name": "Ono grinds",
+     "tier": 4
+    },
+    {
+     "name": "Kine",
+     "tier": 4
+    },
+    {
+     "name": "Wahine",
+     "tier": 5
+    },
+    {
+     "name": "Kane",
+     "tier": 5
+    },
+    {
+     "name": "Kapakahi",
+     "tier": 5
+    },
+    {
+     "name": "Holoholo",
+     "tier": 5
+    },
+    {
+     "name": "Pilikia",
+     "tier": 5
+    },
+    {
+     "name": "Huhu",
+     "tier": 5
+    },
+    {
+     "name": "Opala",
+     "tier": 5
+    },
+    {
+     "name": "Mahalo",
+     "tier": 5
+    },
+    {
+     "name": "Ohana",
+     "tier": 5
+    },
+    {
+     "name": "Pakalolo",
+     "tier": 5
+    },
+    {
+     "name": "Okole",
+     "tier": 5
+    }
+   ],
+   "cat": "local style"
+  },
+  {
+   "id": "haw-word",
+   "text": "Name a Hawaiian word people in Hawaii use in everyday English.",
+   "answers": [
+    {
+     "name": "Aloha",
+     "tier": 0
+    },
+    {
+     "name": "Mahalo",
+     "tier": 0
+    },
+    {
+     "name": "Ohana",
+     "tier": 0,
+     "aliases": [
+      "'ohana"
+     ]
+    },
+    {
+     "name": "Keiki",
+     "tier": 0
+    },
+    {
+     "name": "Pau",
+     "tier": 0
+    },
+    {
+     "name": "Ono",
+     "tier": 0
+    },
+    {
+     "name": "Mauka",
+     "tier": 0
+    },
+    {
+     "name": "Makai",
+     "tier": 0
+    },
+    {
+     "name": "Lanai",
+     "tier": 0,
+     "aliases": [
+      "lana'i"
+     ]
+    },
+    {
+     "name": "Puka",
+     "tier": 1
+    },
+    {
+     "name": "Kokua",
+     "tier": 1,
+     "aliases": [
+      "kōkua"
+     ]
+    },
+    {
+     "name": "Wikiwiki",
+     "tier": 1
+    },
+    {
+     "name": "Kapu",
+     "tier": 1
+    },
+    {
+     "name": "Haole",
+     "tier": 1
+    },
+    {
+     "name": "Kamaaina",
+     "tier": 1,
+     "aliases": [
+      "kama'aina"
+     ]
+    },
+    {
+     "name": "Malihini",
+     "tier": 1
+    },
+    {
+     "name": "Lei",
+     "tier": 1
+    },
+    {
+     "name": "Luau",
+     "tier": 1,
+     "aliases": [
+      "lu'au"
+     ]
+    },
+    {
+     "name": "Hula",
+     "tier": 1
+    },
+    {
+     "name": "Ukulele",
+     "tier": 1,
+     "aliases": [
+      "'ukulele"
+     ]
+    },
+    {
+     "name": "Poke",
+     "tier": 2
+    },
+    {
+     "name": "Poi",
+     "tier": 2
+    },
+    {
+     "name": "Akamai",
+     "tier": 2
+    },
+    {
+     "name": "Hale",
+     "tier": 2
+    },
+    {
+     "name": "Wahine",
+     "tier": 2
+    },
+    {
+     "name": "Kane",
+     "tier": 2
+    },
+    {
+     "name": "Kupuna",
+     "tier": 2
+    },
+    {
+     "name": "Tutu",
+     "tier": 2
+    },
+    {
+     "name": "Hanai",
+     "tier": 2
+    },
+    {
+     "name": "Pupu",
+     "tier": 2
+    },
+    {
+     "name": "Opala",
+     "tier": 2,
+     "aliases": [
+      "'opala"
+     ]
+    },
+    {
+     "name": "Huhu",
+     "tier": 2
+    },
+    {
+     "name": "Pilikia",
+     "tier": 2
+    },
+    {
+     "name": "Holoholo",
+     "tier": 2
+    },
+    {
+     "name": "Lolo",
+     "tier": 2
+    },
+    {
+     "name": "Kolohe",
+     "tier": 2
+    },
+    {
+     "name": "Mana",
+     "tier": 2
+    },
+    {
+     "name": "Kuleana",
+     "tier": 3
+    },
+    {
+     "name": "Mele",
+     "tier": 3
+    },
+    {
+     "name": "Honu",
+     "tier": 3
+    },
+    {
+     "name": "Nene",
+     "tier": 3
+    },
+    {
+     "name": "A hui hou",
+     "tier": 3
+    },
+    {
+     "name": "Ewa",
+     "tier": 3
+    },
+    {
+     "name": "Pono",
+     "tier": 3
+    },
+    {
+     "name": "Aina",
+     "tier": 3,
+     "aliases": [
+      "'aina"
+     ]
+    },
+    {
+     "name": "Kai",
+     "tier": 3
+    },
+    {
+     "name": "Lua",
+     "tier": 3
+    },
+    {
+     "name": "Hapa",
+     "tier": 3
+    },
+    {
+     "name": "Pakalolo",
+     "tier": 3
+    },
+    {
+     "name": "Okole",
+     "tier": 3
+    },
+    {
+     "name": "Mahalo nui",
+     "tier": 3
+    },
+    {
+     "name": "Hana hou",
+     "tier": 3
+    },
+    {
+     "name": "Kau kau",
+     "tier": 3
+    },
+    {
+     "name": "Moana",
+     "tier": 3
+    },
+    {
+     "name": "Pali",
+     "tier": 3
+    },
+    {
+     "name": "Wai",
+     "tier": 3
+    },
+    {
+     "name": "Ala",
+     "tier": 4
+    },
+    {
+     "name": "Hui",
+     "tier": 4
+    },
+    {
+     "name": "Halau",
+     "tier": 4
+    },
+    {
+     "name": "Kumu",
+     "tier": 4
+    },
+    {
+     "name": "Makua",
+     "tier": 4
+    },
+    {
+     "name": "Hoaloha",
+     "tier": 4
+    },
+    {
+     "name": "Kanaka",
+     "tier": 4
+    },
+    {
+     "name": "Mo'opuna",
+     "tier": 4,
+     "aliases": [
+      "moopuna"
+     ]
+    },
+    {
+     "name": "Iki",
+     "tier": 4
+    },
+    {
+     "name": "Nui",
+     "tier": 4
+    },
+    {
+     "name": "Hauoli",
+     "tier": 4
+    },
+    {
+     "name": "Mele Kalikimaka",
+     "tier": 4
+    },
+    {
+     "name": "Hauoli Makahiki Hou",
+     "tier": 4
+    },
+    {
+     "name": "Aloha ahiahi",
+     "tier": 4
+    },
+    {
+     "name": "Aloha kakahiaka",
+     "tier": 4
+    },
+    {
+     "name": "Komo mai",
+     "tier": 4
+    },
+    {
+     "name": "E komo mai",
+     "tier": 4
+    },
+    {
+     "name": "Pupule",
+     "tier": 4
+    },
+    {
+     "name": "Kapakahi",
+     "tier": 4
+    },
+    {
+     "name": "Momona",
+     "tier": 5
+    },
+    {
+     "name": "Pau hana",
+     "tier": 5
+    },
+    {
+     "name": "Lomi",
+     "tier": 5
+    },
+    {
+     "name": "Imu",
+     "tier": 5
+    },
+    {
+     "name": "Ohia",
+     "tier": 5
+    },
+    {
+     "name": "Limu",
+     "tier": 5
+    },
+    {
+     "name": "Kalo",
+     "tier": 5
+    },
+    {
+     "name": "Ulu",
+     "tier": 5
+    },
+    {
+     "name": "Malama",
+     "tier": 5
+    },
+    {
+     "name": "Laulima",
+     "tier": 5
+    },
+    {
+     "name": "Maika'i",
+     "tier": 5
+    },
+    {
+     "name": "Lokahi",
+     "tier": 5
+    }
+   ],
+   "cat": "local style"
+  },
+  {
+   "id": "haw-musician",
+   "text": "Name a musician or band from Hawaii.",
+   "answers": [
+    {
+     "name": "Bruno Mars",
+     "tier": 0
+    },
+    {
+     "name": "Israel Kamakawiwoole",
+     "tier": 0,
+     "aliases": [
+      "Iz",
+      "Bruddah Iz",
+      "Israel Kamakawiwo'ole"
+     ]
+    },
+    {
+     "name": "Jack Johnson",
+     "tier": 0
+    },
+    {
+     "name": "Don Ho",
+     "tier": 0
+    },
+    {
+     "name": "Jake Shimabukuro",
+     "tier": 0
+    },
+    {
+     "name": "Bette Midler",
+     "tier": 0
+    },
+    {
+     "name": "Nicole Scherzinger",
+     "tier": 0
+    },
+    {
+     "name": "Kolohe Kai",
+     "tier": 1
+    },
+    {
+     "name": "Keali'i Reichel",
+     "tier": 1,
+     "aliases": [
+      "Kealii Reichel"
+     ]
+    },
+    {
+     "name": "Gabby Pahinui",
+     "tier": 1
+    },
+    {
+     "name": "Hapa",
+     "tier": 1
+    },
+    {
+     "name": "Kapena",
+     "tier": 1
+    },
+    {
+     "name": "Ka'au Crater Boys",
+     "tier": 1,
+     "aliases": [
+      "Kaau Crater Boys"
+     ]
+    },
+    {
+     "name": "Henry Kapono",
+     "tier": 1
+    },
+    {
+     "name": "Cecilio & Kapono",
+     "tier": 1,
+     "aliases": [
+      "C&K",
+      "Cecilio and Kapono"
+     ]
+    },
+    {
+     "name": "Kalapana",
+     "tier": 1
+    },
+    {
+     "name": "The Brothers Cazimero",
+     "tier": 2,
+     "aliases": [
+      "Brothers Cazimero"
+     ]
+    },
+    {
+     "name": "Makaha Sons",
+     "tier": 2
+    },
+    {
+     "name": "Sean Na'auao",
+     "tier": 2,
+     "aliases": [
+      "Sean Naauao"
+     ]
+    },
+    {
+     "name": "Ledward Kaapana",
+     "tier": 2
+    },
+    {
+     "name": "Amy Hanaiali'i",
+     "tier": 2,
+     "aliases": [
+      "Amy Hanaialii"
+     ]
+    },
+    {
+     "name": "Raiatea Helm",
+     "tier": 2
+    },
+    {
+     "name": "Kimie Miner",
+     "tier": 2
+    },
+    {
+     "name": "Anuhea",
+     "tier": 2
+    },
+    {
+     "name": "Josh Tatofi",
+     "tier": 2
+    },
+    {
+     "name": "Iam Tongi",
+     "tier": 2
+    },
+    {
+     "name": "Jordan Segundo",
+     "tier": 2
+    },
+    {
+     "name": "Natalie Ai Kamauu",
+     "tier": 2
+    },
+    {
+     "name": "Herb Ohta",
+     "tier": 2
+    },
+    {
+     "name": "Eddie Kamae",
+     "tier": 3
+    },
+    {
+     "name": "Sunday Manoa",
+     "tier": 3
+    },
+    {
+     "name": "Willie K",
+     "tier": 3
+    },
+    {
+     "name": "Bruddah Waltah",
+     "tier": 3
+    },
+    {
+     "name": "Na Leo Pilimehana",
+     "tier": 3,
+     "aliases": [
+      "Na Leo"
+     ]
+    },
+    {
+     "name": "Hoku",
+     "tier": 3
+    },
+    {
+     "name": "Paula Fuga",
+     "tier": 3
+    },
+    {
+     "name": "Jasmine Trias",
+     "tier": 3
+    },
+    {
+     "name": "Taimane",
+     "tier": 3
+    },
+    {
+     "name": "Ekolu",
+     "tier": 3
+    },
+    {
+     "name": "Kalani Pe'a",
+     "tier": 3,
+     "aliases": [
+      "Kalani Pea"
+     ]
+    },
+    {
+     "name": "Keola Beamer",
+     "tier": 3
+    },
+    {
+     "name": "Kapono Beamer",
+     "tier": 3
+    },
+    {
+     "name": "Keola and Kapono Beamer",
+     "tier": 3,
+     "aliases": [
+      "The Beamer Brothers"
+     ]
+    },
+    {
+     "name": "Society of Seven",
+     "tier": 3
+    },
+    {
+     "name": "Maoli",
+     "tier": 3
+    },
+    {
+     "name": "Mana'o Company",
+     "tier": 4,
+     "aliases": [
+      "Manao Company"
+     ]
+    },
+    {
+     "name": "Kamaka Fernandez",
+     "tier": 4
+    },
+    {
+     "name": "Ten Feet",
+     "tier": 4
+    },
+    {
+     "name": "Three Plus",
+     "tier": 4
+    },
+    {
+     "name": "Mark Yamanaka",
+     "tier": 4
+    },
+    {
+     "name": "Typical Hawaiians",
+     "tier": 4
+    },
+    {
+     "name": "Nesian N.I.N.E.",
+     "tier": 4
+    },
+    {
+     "name": "Hawaiian Style Band",
+     "tier": 4
+    },
+    {
+     "name": "Pandanus Club",
+     "tier": 4
+    },
+    {
+     "name": "Robi Kahakalau",
+     "tier": 4
+    },
+    {
+     "name": "Kenneth Makuakane",
+     "tier": 4
+    },
+    {
+     "name": "Dennis Pavao",
+     "tier": 4
+    },
+    {
+     "name": "Genoa Keawe",
+     "tier": 4,
+     "aliases": [
+      "Aunty Genoa Keawe"
+     ]
+    },
+    {
+     "name": "Alfred Apaka",
+     "tier": 4
+    },
+    {
+     "name": "Kui Lee",
+     "tier": 4
+    },
+    {
+     "name": "Loyal Garner",
+     "tier": 5
+    },
+    {
+     "name": "Jerry Santos",
+     "tier": 5
+    },
+    {
+     "name": "Olomana",
+     "tier": 5
+    },
+    {
+     "name": "Kahauanu Lake",
+     "tier": 5
+    },
+    {
+     "name": "The Peter Moon Band",
+     "tier": 5,
+     "aliases": [
+      "Peter Moon"
+     ]
+    },
+    {
+     "name": "Del Beazley",
+     "tier": 5
+    },
+    {
+     "name": "Kawika Kahiapo",
+     "tier": 5
+    },
+    {
+     "name": "Weldon Kekauoha",
+     "tier": 5
+    },
+    {
+     "name": "Tavana",
+     "tier": 5
+    }
+   ],
+   "cat": "song"
+  },
+  {
+   "id": "haw-mountain",
+   "text": "Name a mountain, volcano or crater in Hawaii.",
+   "answers": [
+    {
+     "name": "Diamond Head",
+     "tier": 0,
+     "aliases": [
+      "Leahi",
+      "Lē'ahi"
+     ]
+    },
+    {
+     "name": "Mauna Kea",
+     "tier": 0
+    },
+    {
+     "name": "Mauna Loa",
+     "tier": 0
+    },
+    {
+     "name": "Kilauea",
+     "tier": 0,
+     "aliases": [
+      "Kīlauea"
+     ]
+    },
+    {
+     "name": "Haleakala",
+     "tier": 1,
+     "aliases": [
+      "Haleakalā"
+     ]
+    },
+    {
+     "name": "Koko Head",
+     "tier": 1
+    },
+    {
+     "name": "Koko Crater",
+     "tier": 1
+    },
+    {
+     "name": "Punchbowl",
+     "tier": 1,
+     "aliases": [
+      "Puowaina",
+      "Punchbowl Crater"
+     ]
+    },
+    {
+     "name": "Hualalai",
+     "tier": 1,
+     "aliases": [
+      "Hualālai"
+     ]
+    },
+    {
+     "name": "Kohala",
+     "tier": 2,
+     "aliases": [
+      "Kohala Mountains"
+     ]
+    },
+    {
+     "name": "Koolau Range",
+     "tier": 2,
+     "aliases": [
+      "Ko'olau",
+      "Koolaus"
+     ]
+    },
+    {
+     "name": "Waianae Range",
+     "tier": 2,
+     "aliases": [
+      "Waianae Mountains"
+     ]
+    },
+    {
+     "name": "Mount Kaala",
+     "tier": 2,
+     "aliases": [
+      "Ka'ala",
+      "Kaala"
+     ]
+    },
+    {
+     "name": "Olomana",
+     "tier": 2,
+     "aliases": [
+      "Mount Olomana"
+     ]
+    },
+    {
+     "name": "Tantalus",
+     "tier": 2,
+     "aliases": [
+      "Puu Ohia",
+      "Pu'u 'Ohi'a"
+     ]
+    },
+    {
+     "name": "Mount Waialeale",
+     "tier": 2,
+     "aliases": [
+      "Waialeale",
+      "Wai'ale'ale"
+     ]
+    },
+    {
+     "name": "Kawaikini",
+     "tier": 2
+    },
+    {
+     "name": "West Maui Mountains",
+     "tier": 3,
+     "aliases": [
+      "Mauna Kahalawai"
+     ]
+    },
+    {
+     "name": "Puu Kukui",
+     "tier": 3,
+     "aliases": [
+      "Pu'u Kukui"
+     ]
+    },
+    {
+     "name": "Kamakou",
+     "tier": 3
+    },
+    {
+     "name": "Lanaihale",
+     "tier": 3
+    },
+    {
+     "name": "Kamaehuakanaloa",
+     "tier": 3,
+     "aliases": [
+      "Loihi",
+      "Lō'ihi"
+     ]
+    },
+    {
+     "name": "Konahuanui",
+     "tier": 3
+    },
+    {
+     "name": "Lanihuli",
+     "tier": 3
+    },
+    {
+     "name": "Kaimuki Hill",
+     "tier": 3,
+     "aliases": [
+      "Puu o Kaimuki"
+     ]
+    },
+    {
+     "name": "Round Top",
+     "tier": 4,
+     "aliases": [
+      "Puu Ualakaa",
+      "Pu'u 'Ualaka'a"
+     ]
+    },
+    {
+     "name": "Puu Pia",
+     "tier": 4
+    },
+    {
+     "name": "Halemaumau",
+     "tier": 4,
+     "aliases": [
+      "Halema'uma'u"
+     ]
+    },
+    {
+     "name": "Kilauea Iki",
+     "tier": 4
+    },
+    {
+     "name": "Puu Oo",
+     "tier": 4,
+     "aliases": [
+      "Pu'u 'Ō'ō"
+     ]
+    },
+    {
+     "name": "Sleeping Giant",
+     "tier": 4,
+     "aliases": [
+      "Nounou"
+     ]
+    },
+    {
+     "name": "Hanauma Bay crater",
+     "tier": 4
+    },
+    {
+     "name": "Salt Lake crater",
+     "tier": 4,
+     "aliases": [
+      "Aliamanu"
+     ]
+    },
+    {
+     "name": "Mount Tantalus",
+     "tier": 4
+    },
+    {
+     "name": "Molokini crater",
+     "tier": 5,
+     "aliases": [
+      "Molokini"
+     ]
+    },
+    {
+     "name": "Haleakala Crater",
+     "tier": 5
+    },
+    {
+     "name": "Puu Waawaa",
+     "tier": 5
+    },
+    {
+     "name": "Mauna Ulu",
+     "tier": 5
+    },
+    {
+     "name": "Puu Huluhulu",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-mall",
+   "text": "Name a shopping center in Hawaii.",
+   "answers": [
+    {
+     "name": "Ala Moana Center",
+     "tier": 0,
+     "aliases": [
+      "Ala Moana",
+      "Ala Moana Shopping Center"
+     ]
+    },
+    {
+     "name": "Pearlridge Center",
+     "tier": 0,
+     "aliases": [
+      "Pearlridge"
+     ]
+    },
+    {
+     "name": "Kahala Mall",
+     "tier": 0,
+     "aliases": [
+      "Kahala"
+     ]
+    },
+    {
+     "name": "Windward Mall",
+     "tier": 0
+    },
+    {
+     "name": "Royal Hawaiian Center",
+     "tier": 0
+    },
+    {
+     "name": "International Market Place",
+     "tier": 0
+    },
+    {
+     "name": "Ward Village",
+     "tier": 1,
+     "aliases": [
+      "Ward Centers",
+      "Ward Warehouse"
+     ]
+    },
+    {
+     "name": "Kapolei Commons",
+     "tier": 1
+    },
+    {
+     "name": "Ka Makana Alii",
+     "tier": 1,
+     "aliases": [
+      "Ka Makana Ali'i"
+     ]
+    },
+    {
+     "name": "Waikele Premium Outlets",
+     "tier": 1,
+     "aliases": [
+      "Waikele Outlets",
+      "Waikele Center"
+     ]
+    },
+    {
+     "name": "Mililani Town Center",
+     "tier": 1,
+     "aliases": [
+      "Mililani Shopping Center"
+     ]
+    },
+    {
+     "name": "Waikiki Shopping Plaza",
+     "tier": 1
+    },
+    {
+     "name": "Koko Marina Center",
+     "tier": 2,
+     "aliases": [
+      "Koko Marina"
+     ]
+    },
+    {
+     "name": "SALT at Our Kakaako",
+     "tier": 2,
+     "aliases": [
+      "SALT",
+      "Salt at Kakaako"
+     ]
+    },
+    {
+     "name": "Queen Kaahumanu Center",
+     "tier": 2,
+     "aliases": [
+      "Queen Ka'ahumanu Center",
+      "Kaahumanu Center"
+     ]
+    },
+    {
+     "name": "Maui Mall",
+     "tier": 2
+    },
+    {
+     "name": "Whalers Village",
+     "tier": 2
+    },
+    {
+     "name": "The Shops at Wailea",
+     "tier": 2,
+     "aliases": [
+      "Shops at Wailea"
+     ]
+    },
+    {
+     "name": "Prince Kuhio Plaza",
+     "tier": 2
+    },
+    {
+     "name": "Kukui Grove Center",
+     "tier": 2,
+     "aliases": [
+      "Kukui Grove"
+     ]
+    },
+    {
+     "name": "Kings' Shops",
+     "tier": 2
+    },
+    {
+     "name": "Queens' MarketPlace",
+     "tier": 2
+    },
+    {
+     "name": "Dole Cannery",
+     "tier": 3
+    },
+    {
+     "name": "Aloha Stadium Swap Meet",
+     "tier": 3,
+     "aliases": [
+      "Swap Meet"
+     ]
+    },
+    {
+     "name": "Aloha Tower Marketplace",
+     "tier": 3,
+     "aliases": [
+      "Aloha Tower"
+     ]
+    },
+    {
+     "name": "Kaimuki Shopping Center",
+     "tier": 3
+    },
+    {
+     "name": "Market City Shopping Center",
+     "tier": 3,
+     "aliases": [
+      "Market City"
+     ]
+    },
+    {
+     "name": "Kailua Town Center",
+     "tier": 3
+    },
+    {
+     "name": "Kamehameha Shopping Center",
+     "tier": 3
+    },
+    {
+     "name": "Moanalua Shopping Center",
+     "tier": 3
+    },
+    {
+     "name": "Pearl Kai Shopping Center",
+     "tier": 3,
+     "aliases": [
+      "Pearl Kai"
+     ]
+    },
+    {
+     "name": "Pearl Highlands Center",
+     "tier": 3,
+     "aliases": [
+      "Pearl Highlands"
+     ]
+    },
+    {
+     "name": "Waipahu Town Center",
+     "tier": 3
+    },
+    {
+     "name": "Kapolei Shopping Center",
+     "tier": 4
+    },
+    {
+     "name": "Laie Shopping Center",
+     "tier": 4
+    },
+    {
+     "name": "Hawaii Kai Towne Center",
+     "tier": 4
+    },
+    {
+     "name": "Manoa Marketplace",
+     "tier": 4
+    },
+    {
+     "name": "Kaneohe Bay Shopping Center",
+     "tier": 4
+    },
+    {
+     "name": "Temple Valley Shopping Center",
+     "tier": 4
+    },
+    {
+     "name": "Puck's Alley",
+     "tier": 4
+    },
+    {
+     "name": "Victoria Ward Center",
+     "tier": 4
+    },
+    {
+     "name": "Waikiki Beach Walk",
+     "tier": 4
+    },
+    {
+     "name": "DFS Galleria",
+     "tier": 4
+    },
+    {
+     "name": "Luxury Row",
+     "tier": 4
+    },
+    {
+     "name": "Coconut Marketplace",
+     "tier": 5
+    },
+    {
+     "name": "Lahaina Cannery Mall",
+     "tier": 5
+    },
+    {
+     "name": "The Outlets of Maui",
+     "tier": 5
+    },
+    {
+     "name": "Hilo Shopping Center",
+     "tier": 5
+    },
+    {
+     "name": "Kona Commons",
+     "tier": 5
+    },
+    {
+     "name": "Makalapua Center",
+     "tier": 5
+    },
+    {
+     "name": "Puainako Town Center",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-athlete",
+   "text": "Name a famous athlete from Hawaii.",
+   "answers": [
+    {
+     "name": "Marcus Mariota",
+     "tier": 0,
+     "aliases": [
+      "Mariota"
+     ]
+    },
+    {
+     "name": "Tua Tagovailoa",
+     "tier": 0,
+     "aliases": [
+      "Tua"
+     ]
+    },
+    {
+     "name": "Bethany Hamilton",
+     "tier": 0
+    },
+    {
+     "name": "Duke Kahanamoku",
+     "tier": 0,
+     "aliases": [
+      "Duke"
+     ]
+    },
+    {
+     "name": "Max Holloway",
+     "tier": 0,
+     "aliases": [
+      "Holloway"
+     ]
+    },
+    {
+     "name": "BJ Penn",
+     "tier": 0,
+     "aliases": [
+      "B.J. Penn"
+     ]
+    },
+    {
+     "name": "Carissa Moore",
+     "tier": 1
+    },
+    {
+     "name": "John John Florence",
+     "tier": 1
+    },
+    {
+     "name": "Shane Victorino",
+     "tier": 1,
+     "aliases": [
+      "Victorino"
+     ]
+    },
+    {
+     "name": "Michelle Wie",
+     "tier": 1,
+     "aliases": [
+      "Michelle Wie West"
+     ]
+    },
+    {
+     "name": "Kolten Wong",
+     "tier": 1
+    },
+    {
+     "name": "Kurt Suzuki",
+     "tier": 1
+    },
+    {
+     "name": "Akebono",
+     "tier": 2
+    },
+    {
+     "name": "Konishiki",
+     "tier": 2
+    },
+    {
+     "name": "Musashimaru",
+     "tier": 2
+    },
+    {
+     "name": "Eddie Aikau",
+     "tier": 2
+    },
+    {
+     "name": "Manti Te'o",
+     "tier": 2,
+     "aliases": [
+      "Manti Teo"
+     ]
+    },
+    {
+     "name": "Bryan Clay",
+     "tier": 2
+    },
+    {
+     "name": "Benny Agbayani",
+     "tier": 2
+    },
+    {
+     "name": "Brian Ching",
+     "tier": 2
+    },
+    {
+     "name": "Ron Darling",
+     "tier": 2
+    },
+    {
+     "name": "Laird Hamilton",
+     "tier": 2
+    },
+    {
+     "name": "Andy Irons",
+     "tier": 3
+    },
+    {
+     "name": "Bruce Irons",
+     "tier": 3
+    },
+    {
+     "name": "Rell Sunn",
+     "tier": 3
+    },
+    {
+     "name": "DeForest Buckner",
+     "tier": 3
+    },
+    {
+     "name": "Jordan Yamamoto",
+     "tier": 3
+    },
+    {
+     "name": "Olin Kreutz",
+     "tier": 3
+    },
+    {
+     "name": "Jesse Sapolu",
+     "tier": 3
+    },
+    {
+     "name": "Herman Wedemeyer",
+     "tier": 3
+    },
+    {
+     "name": "Timmy Chang",
+     "tier": 3
+    },
+    {
+     "name": "Mike Lum",
+     "tier": 3
+    },
+    {
+     "name": "Sid Fernandez",
+     "tier": 3
+    },
+    {
+     "name": "Lenn Sakata",
+     "tier": 4
+    },
+    {
+     "name": "Dean Wilson",
+     "tier": 4
+    },
+    {
+     "name": "Kai Lenny",
+     "tier": 4
+    },
+    {
+     "name": "Ian Walsh",
+     "tier": 4
+    },
+    {
+     "name": "Billy Kemper",
+     "tier": 4
+    },
+    {
+     "name": "Sunny Garcia",
+     "tier": 4
+    },
+    {
+     "name": "Derek Ho",
+     "tier": 4
+    },
+    {
+     "name": "Michael Ho",
+     "tier": 4
+    },
+    {
+     "name": "Mason Ho",
+     "tier": 4
+    },
+    {
+     "name": "Keala Kennelly",
+     "tier": 4
+    },
+    {
+     "name": "Moana Jones Wong",
+     "tier": 4
+    },
+    {
+     "name": "Seth Moniz",
+     "tier": 5
+    },
+    {
+     "name": "Barron Mamiya",
+     "tier": 5
+    },
+    {
+     "name": "Ford Konno",
+     "tier": 5
+    },
+    {
+     "name": "Bill Woolsey",
+     "tier": 5
+    },
+    {
+     "name": "Yoshinobu Oyakawa",
+     "tier": 5
+    },
+    {
+     "name": "Tommy Kono",
+     "tier": 5
+    },
+    {
+     "name": "Brian Viloria",
+     "tier": 5
+    }
+   ],
+   "cat": "everyday"
+  },
+  {
+   "id": "haw-brand",
+   "text": "Name a food or drink brand made in Hawaii.",
+   "answers": [
+    {
+     "name": "Hawaiian Sun",
+     "tier": 0
+    },
+    {
+     "name": "Hawaiian Host",
+     "tier": 0
+    },
+    {
+     "name": "Mauna Loa Macadamia Nuts",
+     "tier": 0,
+     "aliases": [
+      "Mauna Loa"
+     ]
+    },
+    {
+     "name": "Kona coffee",
+     "tier": 0
+    },
+    {
+     "name": "Big Island Candies",
+     "tier": 1
+    },
+    {
+     "name": "Diamond Bakery",
+     "tier": 1,
+     "aliases": [
+      "Saloon Pilot crackers",
+      "Saloon Pilot"
+     ]
+    },
+    {
+     "name": "Aloha Shoyu",
+     "tier": 1
+    },
+    {
+     "name": "Noh Foods",
+     "tier": 1,
+     "aliases": [
+      "Noh"
+     ]
+    },
+    {
+     "name": "Kona Brewing",
+     "tier": 1,
+     "aliases": [
+      "Kona Brewing Company",
+      "Kona beer"
+     ]
+    },
+    {
+     "name": "Maui Brewing Company",
+     "tier": 2,
+     "aliases": [
+      "Maui Brewing"
+     ]
+    },
+    {
+     "name": "Meadow Gold",
+     "tier": 2
+    },
+    {
+     "name": "Love's Bakery",
+     "tier": 2,
+     "aliases": [
+      "Love's"
+     ]
+    },
+    {
+     "name": "Hawaiian Kettle Style Potato Chips",
+     "tier": 2,
+     "aliases": [
+      "Hawaiian chips"
+     ]
+    },
+    {
+     "name": "Kitch'n Cook'd Maui Potato Chips",
+     "tier": 2,
+     "aliases": [
+      "Maui potato chips",
+      "Kitchn Cookd"
+     ]
+    },
+    {
+     "name": "Lion Coffee",
+     "tier": 2
+    },
+    {
+     "name": "Kauai Coffee",
+     "tier": 2
+    },
+    {
+     "name": "Waiakea Water",
+     "tier": 2,
+     "aliases": [
+      "Waiakea"
+     ]
+    },
+    {
+     "name": "Hawaiian Springs",
+     "tier": 3
+    },
+    {
+     "name": "Aloha Maid",
+     "tier": 3
+    },
+    {
+     "name": "Diamond Head Soda",
+     "tier": 3,
+     "aliases": [
+      "Diamond Head Strawberry Soda"
+     ]
+    },
+    {
+     "name": "Maui Gold Pineapple",
+     "tier": 3,
+     "aliases": [
+      "Maui Gold"
+     ]
+    },
+    {
+     "name": "Dole",
+     "tier": 3
+    },
+    {
+     "name": "Sun Noodle",
+     "tier": 3
+    },
+    {
+     "name": "Honolulu Cookie Company",
+     "tier": 3
+    },
+    {
+     "name": "Kauai Kookie",
+     "tier": 3,
+     "aliases": [
+      "Kauai Kookie Kompany"
+     ]
+    },
+    {
+     "name": "Hawaiian Chip Company",
+     "tier": 3
+    },
+    {
+     "name": "Island Princess",
+     "tier": 4
+    },
+    {
+     "name": "Hawaiian Vintage Chocolate",
+     "tier": 4
+    },
+    {
+     "name": "Manoa Chocolate",
+     "tier": 4
+    },
+    {
+     "name": "Madre Chocolate",
+     "tier": 4
+    },
+    {
+     "name": "Ocean Vodka",
+     "tier": 4
+    },
+    {
+     "name": "Koloa Rum",
+     "tier": 4
+    },
+    {
+     "name": "Kuleana Rum",
+     "tier": 4
+    },
+    {
+     "name": "Maui Wine",
+     "tier": 4
+    },
+    {
+     "name": "Waialua Soda Works",
+     "tier": 4,
+     "aliases": [
+      "Waialua Soda"
+     ]
+    },
+    {
+     "name": "Enjoy Snacks",
+     "tier": 5,
+     "aliases": [
+      "Enjoy brand",
+      "Enjoy"
+     ]
+    },
+    {
+     "name": "Aloha Beer",
+     "tier": 5
+    },
+    {
+     "name": "Honolulu Beerworks",
+     "tier": 5
+    },
+    {
+     "name": "Coffees of Hawaii",
+     "tier": 5
+    },
+    {
+     "name": "Primo beer",
+     "tier": 5,
+     "aliases": [
+      "Primo"
+     ]
+    }
+   ],
+   "cat": "everyday"
+  },
+  {
+   "id": "haw-local-style-wear",
+   "text": "Name something people wear as part of everyday local style in Hawaii.",
+   "answers": [
+    {
+     "name": "Aloha shirt",
+     "tier": 0,
+     "aliases": [
+      "Hawaiian shirt"
+     ]
+    },
+    {
+     "name": "Slippers",
+     "tier": 0,
+     "aliases": [
+      "slippahs",
+      "rubber slippers",
+      "flip flops"
+     ]
+    },
+    {
+     "name": "Board shorts",
+     "tier": 0,
+     "aliases": [
+      "boardshorts",
+      "surf shorts"
+     ]
+    },
+    {
+     "name": "Lei",
+     "tier": 0
+    },
+    {
+     "name": "Muumuu",
+     "tier": 0,
+     "aliases": [
+      "mu'umu'u"
+     ]
+    },
+    {
+     "name": "Puka shell necklace",
+     "tier": 0,
+     "aliases": [
+      "puka shells"
+     ]
+    },
+    {
+     "name": "Hawaiian heirloom bracelet",
+     "tier": 1,
+     "aliases": [
+      "heirloom bracelet",
+      "heirloom jewelry"
+     ]
+    },
+    {
+     "name": "Fishhook necklace",
+     "tier": 1,
+     "aliases": [
+      "makau"
+     ]
+    },
+    {
+     "name": "Rash guard",
+     "tier": 1
+    },
+    {
+     "name": "Sarong",
+     "tier": 1,
+     "aliases": [
+      "pareo",
+      "pareu"
+     ]
+    },
+    {
+     "name": "Haku lei",
+     "tier": 1
+    },
+    {
+     "name": "Flower behind the ear",
+     "tier": 1,
+     "aliases": [
+      "flower in hair",
+      "plumeria"
+     ]
+    },
+    {
+     "name": "Trucker hat",
+     "tier": 2
+    },
+    {
+     "name": "Fitted cap",
+     "tier": 2,
+     "aliases": [
+      "fitted hat"
+     ]
+    },
+    {
+     "name": "Tank top",
+     "tier": 2
+    },
+    {
+     "name": "Sunglasses",
+     "tier": 2
+    },
+    {
+     "name": "Aloha print dress",
+     "tier": 2
+    },
+    {
+     "name": "Bikini",
+     "tier": 2
+    },
+    {
+     "name": "Locals slippers",
+     "tier": 2,
+     "aliases": [
+      "Locals"
+     ]
+    },
+    {
+     "name": "Olukai",
+     "tier": 2
+    },
+    {
+     "name": "Island Slipper",
+     "tier": 2
+    },
+    {
+     "name": "Reyn Spooner",
+     "tier": 2
+    },
+    {
+     "name": "Crazy Shirts",
+     "tier": 3
+    },
+    {
+     "name": "In4mation",
+     "tier": 3
+    },
+    {
+     "name": "Local Motion",
+     "tier": 3
+    },
+    {
+     "name": "Tori Richard",
+     "tier": 3
+    },
+    {
+     "name": "Sig Zane",
+     "tier": 3
+    },
+    {
+     "name": "Manuhealii",
+     "tier": 3,
+     "aliases": [
+      "Manuheali'i"
+     ]
+    },
+    {
+     "name": "Kahala",
+     "tier": 3
+    },
+    {
+     "name": "Town & Country",
+     "tier": 3,
+     "aliases": [
+      "T&C"
+     ]
+    },
+    {
+     "name": "HIC",
+     "tier": 3,
+     "aliases": [
+      "Hawaiian Island Creations"
+     ]
+    },
+    {
+     "name": "FITTED Hawaii",
+     "tier": 3,
+     "aliases": [
+      "Fitted"
+     ]
+    },
+    {
+     "name": "Jams World",
+     "tier": 3
+    },
+    {
+     "name": "Hilo Hattie",
+     "tier": 4
+    },
+    {
+     "name": "Kukui nut lei",
+     "tier": 4
+    },
+    {
+     "name": "Shell lei",
+     "tier": 4
+    },
+    {
+     "name": "Ti leaf lei",
+     "tier": 4
+    },
+    {
+     "name": "Maile lei",
+     "tier": 4
+    },
+    {
+     "name": "Holoku",
+     "tier": 4
+    },
+    {
+     "name": "Bucket hat",
+     "tier": 4
+    },
+    {
+     "name": "Surf brand T-shirt",
+     "tier": 4,
+     "aliases": [
+      "surf shirt"
+     ]
+    },
+    {
+     "name": "Hoodie",
+     "tier": 4
+    },
+    {
+     "name": "Basketball shorts",
+     "tier": 4
+    },
+    {
+     "name": "Croc slippers",
+     "tier": 4,
+     "aliases": [
+      "Crocs"
+     ]
+    },
+    {
+     "name": "Reef slippers",
+     "tier": 5
+    },
+    {
+     "name": "Lauhala hat",
+     "tier": 5
+    },
+    {
+     "name": "Pearl jewelry",
+     "tier": 5,
+     "aliases": [
+      "pearls"
+     ]
+    },
+    {
+     "name": "Black pearl",
+     "tier": 5
+    },
+    {
+     "name": "Hibiscus hair clip",
+     "tier": 5
+    },
+    {
+     "name": "Swim trunks",
+     "tier": 5
+    },
+    {
+     "name": "Visor",
+     "tier": 5
+    }
+   ],
+   "cat": "local style"
+  },
+  {
+   "id": "haw-oahu-road",
+   "text": "Name a highway or major road on Oahu.",
+   "answers": [
+    {
+     "name": "H-1",
+     "tier": 0,
+     "aliases": [
+      "H1",
+      "H-1 Freeway",
+      "Interstate H-1"
+     ]
+    },
+    {
+     "name": "H-3",
+     "tier": 0,
+     "aliases": [
+      "H3",
+      "Interstate H-3"
+     ]
+    },
+    {
+     "name": "H-2",
+     "tier": 0,
+     "aliases": [
+      "H2",
+      "Interstate H-2"
+     ]
+    },
+    {
+     "name": "Kamehameha Highway",
+     "tier": 0,
+     "aliases": [
+      "Kam Highway",
+      "Kam Hwy"
+     ]
+    },
+    {
+     "name": "Pali Highway",
+     "tier": 0,
+     "aliases": [
+      "Pali"
+     ]
+    },
+    {
+     "name": "Likelike Highway",
+     "tier": 0,
+     "aliases": [
+      "Likelike"
+     ]
+    },
+    {
+     "name": "Kalanianaole Highway",
+     "tier": 0,
+     "aliases": [
+      "Kalaniana'ole",
+      "Kal Hwy"
+     ]
+    },
+    {
+     "name": "Nimitz Highway",
+     "tier": 1,
+     "aliases": [
+      "Nimitz"
+     ]
+    },
+    {
+     "name": "Farrington Highway",
+     "tier": 1,
+     "aliases": [
+      "Farrington"
+     ]
+    },
+    {
+     "name": "Kalakaua Avenue",
+     "tier": 1,
+     "aliases": [
+      "Kalakaua"
+     ]
+    },
+    {
+     "name": "Ala Moana Boulevard",
+     "tier": 1,
+     "aliases": [
+      "Ala Moana Blvd"
+     ]
+    },
+    {
+     "name": "Kapiolani Boulevard",
+     "tier": 1,
+     "aliases": [
+      "Kapiolani Blvd"
+     ]
+    },
+    {
+     "name": "King Street",
+     "tier": 1
+    },
+    {
+     "name": "Beretania Street",
+     "tier": 1,
+     "aliases": [
+      "Beretania"
+     ]
+    },
+    {
+     "name": "Kuhio Avenue",
+     "tier": 1,
+     "aliases": [
+      "Kuhio"
+     ]
+    },
+    {
+     "name": "Dillingham Boulevard",
+     "tier": 1,
+     "aliases": [
+      "Dillingham"
+     ]
+    },
+    {
+     "name": "Moanalua Freeway",
+     "tier": 2,
+     "aliases": [
+      "Moanalua Road"
+     ]
+    },
+    {
+     "name": "Kunia Road",
+     "tier": 2,
+     "aliases": [
+      "Kunia"
+     ]
+    },
+    {
+     "name": "Fort Weaver Road",
+     "tier": 2,
+     "aliases": [
+      "Fort Weaver"
+     ]
+    },
+    {
+     "name": "Kahekili Highway",
+     "tier": 2,
+     "aliases": [
+      "Kahekili"
+     ]
+    },
+    {
+     "name": "Kailua Road",
+     "tier": 2
+    },
+    {
+     "name": "Waialae Avenue",
+     "tier": 2,
+     "aliases": [
+      "Waialae"
+     ]
+    },
+    {
+     "name": "Wilder Avenue",
+     "tier": 2,
+     "aliases": [
+      "Wilder"
+     ]
+    },
+    {
+     "name": "University Avenue",
+     "tier": 2
+    },
+    {
+     "name": "Kapahulu Avenue",
+     "tier": 2,
+     "aliases": [
+      "Kapahulu"
+     ]
+    },
+    {
+     "name": "Ward Avenue",
+     "tier": 2
+    },
+    {
+     "name": "Keeaumoku Street",
+     "tier": 2,
+     "aliases": [
+      "Keeaumoku"
+     ]
+    },
+    {
+     "name": "Punahou Street",
+     "tier": 2
+    },
+    {
+     "name": "Pensacola Street",
+     "tier": 2
+    },
+    {
+     "name": "School Street",
+     "tier": 2
+    },
+    {
+     "name": "Vineyard Boulevard",
+     "tier": 3
+    },
+    {
+     "name": "Lunalilo Freeway",
+     "tier": 3
+    },
+    {
+     "name": "H-201",
+     "tier": 3
+    },
+    {
+     "name": "Kualakai Parkway",
+     "tier": 3
+    },
+    {
+     "name": "Kamokila Boulevard",
+     "tier": 3
+    },
+    {
+     "name": "Kalihi Street",
+     "tier": 3
+    },
+    {
+     "name": "Ala Wai Boulevard",
+     "tier": 3,
+     "aliases": [
+      "Ala Wai Blvd"
+     ]
+    },
+    {
+     "name": "Kaonohi Street",
+     "tier": 3
+    },
+    {
+     "name": "Kamehameha IV Road",
+     "tier": 3
+    },
+    {
+     "name": "Middle Street",
+     "tier": 3
+    },
+    {
+     "name": "Salt Lake Boulevard",
+     "tier": 3,
+     "aliases": [
+      "Salt Lake Blvd"
+     ]
+    },
+    {
+     "name": "Kaahumanu Street",
+     "tier": 3
+    },
+    {
+     "name": "Kaukonahua Road",
+     "tier": 3
+    },
+    {
+     "name": "Wilikina Drive",
+     "tier": 3
+    },
+    {
+     "name": "California Avenue",
+     "tier": 3
+    },
+    {
+     "name": "Meheula Parkway",
+     "tier": 4
+    },
+    {
+     "name": "Lanikuhana Avenue",
+     "tier": 4
+    },
+    {
+     "name": "Paiwa Street",
+     "tier": 4
+    },
+    {
+     "name": "Waipahu Depot Road",
+     "tier": 4
+    },
+    {
+     "name": "Fort Barrette Road",
+     "tier": 4
+    },
+    {
+     "name": "Kalaeloa Boulevard",
+     "tier": 4
+    },
+    {
+     "name": "Makakilo Drive",
+     "tier": 4
+    },
+    {
+     "name": "Hawaii Kai Drive",
+     "tier": 4
+    },
+    {
+     "name": "Lunalilo Home Road",
+     "tier": 4
+    },
+    {
+     "name": "Keolu Drive",
+     "tier": 4
+    },
+    {
+     "name": "Mokapu Boulevard",
+     "tier": 4
+    },
+    {
+     "name": "Kaneohe Bay Drive",
+     "tier": 4
+    },
+    {
+     "name": "Kawainui Street",
+     "tier": 4
+    },
+    {
+     "name": "Round Top Drive",
+     "tier": 4
+    },
+    {
+     "name": "Tantalus Drive",
+     "tier": 4
+    },
+    {
+     "name": "Nuuanu Avenue",
+     "tier": 4
+    },
+    {
+     "name": "Atkinson Drive",
+     "tier": 5
+    },
+    {
+     "name": "Piikoi Street",
+     "tier": 5
+    },
+    {
+     "name": "Kinau Street",
+     "tier": 5
+    },
+    {
+     "name": "Young Street",
+     "tier": 5
+    },
+    {
+     "name": "Date Street",
+     "tier": 5
+    },
+    {
+     "name": "Kaimuki Avenue",
+     "tier": 5
+    },
+    {
+     "name": "Diamond Head Road",
+     "tier": 5
+    },
+    {
+     "name": "Monsarrat Avenue",
+     "tier": 5
+    },
+    {
+     "name": "Kahala Avenue",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-fish",
+   "text": "Name a fish or seafood commonly eaten in Hawaii.",
+   "answers": [
+    {
+     "name": "Ahi",
+     "tier": 0,
+     "aliases": [
+      "tuna",
+      "yellowfin"
+     ]
+    },
+    {
+     "name": "Mahi mahi",
+     "tier": 0,
+     "aliases": [
+      "mahimahi",
+      "mahi"
+     ]
+    },
+    {
+     "name": "Ono",
+     "tier": 0,
+     "aliases": [
+      "wahoo"
+     ]
+    },
+    {
+     "name": "Opakapaka",
+     "tier": 0,
+     "aliases": [
+      "pink snapper"
+     ]
+    },
+    {
+     "name": "Aku",
+     "tier": 0,
+     "aliases": [
+      "skipjack"
+     ]
+    },
+    {
+     "name": "Salmon",
+     "tier": 0
+    },
+    {
+     "name": "Shrimp",
+     "tier": 1,
+     "aliases": [
+      "Kahuku shrimp"
+     ]
+    },
+    {
+     "name": "Tako",
+     "tier": 1,
+     "aliases": [
+      "octopus",
+      "he'e"
+     ]
+    },
+    {
+     "name": "Opihi",
+     "tier": 1,
+     "aliases": [
+      "'opihi",
+      "limpet"
+     ]
+    },
+    {
+     "name": "Onaga",
+     "tier": 1,
+     "aliases": [
+      "red snapper"
+     ]
+    },
+    {
+     "name": "Uku",
+     "tier": 1,
+     "aliases": [
+      "gray snapper"
+     ]
+    },
+    {
+     "name": "Ulua",
+     "tier": 1,
+     "aliases": [
+      "giant trevally"
+     ]
+    },
+    {
+     "name": "Papio",
+     "tier": 2
+    },
+    {
+     "name": "Moi",
+     "tier": 2,
+     "aliases": [
+      "Pacific threadfin"
+     ]
+    },
+    {
+     "name": "Opah",
+     "tier": 2,
+     "aliases": [
+      "moonfish"
+     ]
+    },
+    {
+     "name": "Hapuupuu",
+     "tier": 2,
+     "aliases": [
+      "hapu'upu'u",
+      "grouper"
+     ]
+    },
+    {
+     "name": "Kajiki",
+     "tier": 2,
+     "aliases": [
+      "marlin",
+      "blue marlin",
+      "a'u"
+     ]
+    },
+    {
+     "name": "Butterfish",
+     "tier": 2,
+     "aliases": [
+      "black cod"
+     ]
+    },
+    {
+     "name": "Monchong",
+     "tier": 2
+    },
+    {
+     "name": "Opelu",
+     "tier": 2,
+     "aliases": [
+      "'opelu",
+      "mackerel scad"
+     ]
+    },
+    {
+     "name": "Akule",
+     "tier": 2,
+     "aliases": [
+      "bigeye scad"
+     ]
+    },
+    {
+     "name": "Limu",
+     "tier": 2,
+     "aliases": [
+      "seaweed"
+     ]
+    },
+    {
+     "name": "Ogo",
+     "tier": 2
+    },
+    {
+     "name": "Crab",
+     "tier": 3,
+     "aliases": [
+      "Kona crab",
+      "Samoan crab"
+     ]
+    },
+    {
+     "name": "Lobster",
+     "tier": 3,
+     "aliases": [
+      "spiny lobster"
+     ]
+    },
+    {
+     "name": "Clams",
+     "tier": 3
+    },
+    {
+     "name": "Squid",
+     "tier": 3,
+     "aliases": [
+      "calamari"
+     ]
+    },
+    {
+     "name": "Aholehole",
+     "tier": 3
+    },
+    {
+     "name": "Menpachi",
+     "tier": 3,
+     "aliases": [
+      "u'u",
+      "soldierfish"
+     ]
+    },
+    {
+     "name": "Weke",
+     "tier": 3,
+     "aliases": [
+      "goatfish"
+     ]
+    },
+    {
+     "name": "Kumu",
+     "tier": 3
+    },
+    {
+     "name": "Mullet",
+     "tier": 3,
+     "aliases": [
+      "ama'ama"
+     ]
+    },
+    {
+     "name": "Milkfish",
+     "tier": 3,
+     "aliases": [
+      "awa"
+     ]
+    },
+    {
+     "name": "Nairagi",
+     "tier": 3,
+     "aliases": [
+      "striped marlin"
+     ]
+    },
+    {
+     "name": "Shutome",
+     "tier": 4,
+     "aliases": [
+      "swordfish",
+      "broadbill"
+     ]
+    },
+    {
+     "name": "Kampachi",
+     "tier": 4,
+     "aliases": [
+      "kahala",
+      "amberjack"
+     ]
+    },
+    {
+     "name": "Tilapia",
+     "tier": 4
+    },
+    {
+     "name": "Sea urchin",
+     "tier": 4,
+     "aliases": [
+      "wana",
+      "uni"
+     ]
+    },
+    {
+     "name": "Bigeye tuna",
+     "tier": 4,
+     "aliases": [
+      "bigeye"
+     ]
+    },
+    {
+     "name": "Albacore",
+     "tier": 4,
+     "aliases": [
+      "tombo"
+     ]
+    },
+    {
+     "name": "Escolar",
+     "tier": 4
+    },
+    {
+     "name": "Taape",
+     "tier": 4
+    },
+    {
+     "name": "Toau",
+     "tier": 4
+    },
+    {
+     "name": "Roi",
+     "tier": 4,
+     "aliases": [
+      "peacock grouper"
+     ]
+    },
+    {
+     "name": "Kole",
+     "tier": 4
+    },
+    {
+     "name": "Manini",
+     "tier": 4
+    },
+    {
+     "name": "Palani",
+     "tier": 5
+    },
+    {
+     "name": "Uhu",
+     "tier": 5,
+     "aliases": [
+      "parrotfish"
+     ]
+    },
+    {
+     "name": "Nenue",
+     "tier": 5,
+     "aliases": [
+      "rudderfish"
+     ]
+    },
+    {
+     "name": "Lai",
+     "tier": 5,
+     "aliases": [
+      "leatherback"
+     ]
+    },
+    {
+     "name": "Opae",
+     "tier": 5,
+     "aliases": [
+      "opae ula",
+      "shrimp opae"
+     ]
+    },
+    {
+     "name": "Hihiwai",
+     "tier": 5
+    },
+    {
+     "name": "Ina",
+     "tier": 5,
+     "aliases": [
+      "sea urchin ina"
+     ]
+    }
+   ],
+   "cat": "food"
+  },
+  {
+   "id": "haw-fruit",
+   "text": "Name a fruit grown in Hawaii.",
+   "answers": [
+    {
+     "name": "Pineapple",
+     "tier": 0
+    },
+    {
+     "name": "Papaya",
+     "tier": 0
+    },
+    {
+     "name": "Mango",
+     "tier": 0
+    },
+    {
+     "name": "Banana",
+     "tier": 0
+    },
+    {
+     "name": "Coconut",
+     "tier": 0
+    },
+    {
+     "name": "Guava",
+     "tier": 0
+    },
+    {
+     "name": "Lilikoi",
+     "tier": 0,
+     "aliases": [
+      "liliko'i",
+      "passion fruit"
+     ]
+    },
+    {
+     "name": "Lychee",
+     "tier": 0
+    },
+    {
+     "name": "Rambutan",
+     "tier": 1
+    },
+    {
+     "name": "Starfruit",
+     "tier": 1,
+     "aliases": [
+      "carambola"
+     ]
+    },
+    {
+     "name": "Dragon fruit",
+     "tier": 1,
+     "aliases": [
+      "pitaya"
+     ]
+    },
+    {
+     "name": "Avocado",
+     "tier": 1
+    },
+    {
+     "name": "Breadfruit",
+     "tier": 1,
+     "aliases": [
+      "ulu",
+      "'ulu"
+     ]
+    },
+    {
+     "name": "Mountain apple",
+     "tier": 1,
+     "aliases": [
+      "ohia ai"
+     ]
+    },
+    {
+     "name": "Longan",
+     "tier": 1
+    },
+    {
+     "name": "Soursop",
+     "tier": 1
+    },
+    {
+     "name": "Jackfruit",
+     "tier": 1
+    },
+    {
+     "name": "Noni",
+     "tier": 2
+    },
+    {
+     "name": "Calamansi",
+     "tier": 2
+    },
+    {
+     "name": "Surinam cherry",
+     "tier": 2
+    },
+    {
+     "name": "Poha berry",
+     "tier": 2,
+     "aliases": [
+      "poha",
+      "cape gooseberry"
+     ]
+    },
+    {
+     "name": "Strawberry guava",
+     "tier": 2,
+     "aliases": [
+      "waiawi",
+      "waiawī"
+     ]
+    },
+    {
+     "name": "Macadamia nut",
+     "tier": 2
+    },
+    {
+     "name": "Coffee cherry",
+     "tier": 2,
+     "aliases": [
+      "coffee"
+     ]
+    },
+    {
+     "name": "Orange",
+     "tier": 2,
+     "aliases": [
+      "Ka'u orange"
+     ]
+    },
+    {
+     "name": "Tangerine",
+     "tier": 2
+    },
+    {
+     "name": "Pomelo",
+     "tier": 2
+    },
+    {
+     "name": "Mangosteen",
+     "tier": 2
+    },
+    {
+     "name": "Cacao",
+     "tier": 2
+    },
+    {
+     "name": "Egg fruit",
+     "tier": 2,
+     "aliases": [
+      "canistel"
+     ]
+    },
+    {
+     "name": "White sapote",
+     "tier": 2
+    },
+    {
+     "name": "Chico",
+     "tier": 2,
+     "aliases": [
+      "sapodilla"
+     ]
+    },
+    {
+     "name": "Atemoya",
+     "tier": 3
+    },
+    {
+     "name": "Cherimoya",
+     "tier": 3
+    },
+    {
+     "name": "Ohelo berry",
+     "tier": 3,
+     "aliases": [
+      "ohelo"
+     ]
+    },
+    {
+     "name": "Jaboticaba",
+     "tier": 3
+    },
+    {
+     "name": "Abiu",
+     "tier": 3
+    },
+    {
+     "name": "Acerola",
+     "tier": 3
+    },
+    {
+     "name": "Ice cream bean",
+     "tier": 3,
+     "aliases": [
+      "inga"
+     ]
+    },
+    {
+     "name": "Loquat",
+     "tier": 3
+    },
+    {
+     "name": "Fig",
+     "tier": 3
+    },
+    {
+     "name": "Tamarind",
+     "tier": 3
+    },
+    {
+     "name": "Persimmon",
+     "tier": 3
+    },
+    {
+     "name": "Grapes",
+     "tier": 3
+    },
+    {
+     "name": "Lime",
+     "tier": 3
+    },
+    {
+     "name": "Lemon",
+     "tier": 3
+    },
+    {
+     "name": "Watermelon",
+     "tier": 3
+    },
+    {
+     "name": "Durian",
+     "tier": 3
+    },
+    {
+     "name": "Strawberry",
+     "tier": 4
+    },
+    {
+     "name": "Kumquat",
+     "tier": 4
+    },
+    {
+     "name": "Pomegranate",
+     "tier": 4
+    },
+    {
+     "name": "Mulberry",
+     "tier": 4
+    },
+    {
+     "name": "Blackberry",
+     "tier": 4
+    },
+    {
+     "name": "Cantaloupe",
+     "tier": 4
+    },
+    {
+     "name": "Melon",
+     "tier": 4
+    },
+    {
+     "name": "Wi apple",
+     "tier": 4
+    },
+    {
+     "name": "Java plum",
+     "tier": 4
+    },
+    {
+     "name": "Apple banana",
+     "tier": 4
+    },
+    {
+     "name": "Ice cream banana",
+     "tier": 4
+    },
+    {
+     "name": "Bilimbi",
+     "tier": 4
+    },
+    {
+     "name": "Sugar apple",
+     "tier": 4
+    },
+    {
+     "name": "Miracle fruit",
+     "tier": 4
+    },
+    {
+     "name": "Pulasan",
+     "tier": 4
+    },
+    {
+     "name": "Langsat",
+     "tier": 4
+    },
+    {
+     "name": "Santol",
+     "tier": 5
+    },
+    {
+     "name": "Marang",
+     "tier": 5
+    },
+    {
+     "name": "Rollinia",
+     "tier": 5
+    },
+    {
+     "name": "Grumichama",
+     "tier": 5
+    },
+    {
+     "name": "Pitanga",
+     "tier": 5
+    },
+    {
+     "name": "Natal plum",
+     "tier": 5
+    },
+    {
+     "name": "Jamun",
+     "tier": 5
+    },
+    {
+     "name": "Cashew apple",
+     "tier": 5
+    },
+    {
+     "name": "Tahitian lime",
+     "tier": 5
+    },
+    {
+     "name": "Meyer lemon",
+     "tier": 5
+    }
+   ],
+   "cat": "food"
+  },
+  {
+   "id": "haw-animal",
+   "text": "Name an animal you might see in Hawaii.",
+   "answers": [
+    {
+     "name": "Green sea turtle",
+     "tier": 0,
+     "aliases": [
+      "honu",
+      "sea turtle",
+      "turtle"
+     ]
+    },
+    {
+     "name": "Nene",
+     "tier": 0,
+     "aliases": [
+      "Hawaiian goose"
+     ]
+    },
+    {
+     "name": "Hawaiian monk seal",
+     "tier": 0,
+     "aliases": [
+      "monk seal",
+      "seal"
+     ]
+    },
+    {
+     "name": "Humpback whale",
+     "tier": 0,
+     "aliases": [
+      "whale"
+     ]
+    },
+    {
+     "name": "Mongoose",
+     "tier": 0
+    },
+    {
+     "name": "Gecko",
+     "tier": 0,
+     "aliases": [
+      "mo'o"
+     ]
+    },
+    {
+     "name": "Myna",
+     "tier": 0,
+     "aliases": [
+      "mynah bird"
+     ]
+    },
+    {
+     "name": "Chicken",
+     "tier": 1,
+     "aliases": [
+      "wild chicken",
+      "rooster"
+     ]
+    },
+    {
+     "name": "Spinner dolphin",
+     "tier": 1,
+     "aliases": [
+      "dolphin"
+     ]
+    },
+    {
+     "name": "Coqui frog",
+     "tier": 1,
+     "aliases": [
+      "coqui"
+     ]
+    },
+    {
+     "name": "Cardinal",
+     "tier": 1,
+     "aliases": [
+      "red-crested cardinal"
+     ]
+    },
+    {
+     "name": "Zebra dove",
+     "tier": 1,
+     "aliases": [
+      "dove"
+     ]
+    },
+    {
+     "name": "Pigeon",
+     "tier": 1
+    },
+    {
+     "name": "Feral pig",
+     "tier": 1,
+     "aliases": [
+      "wild pig",
+      "pua'a"
+     ]
+    },
+    {
+     "name": "Goat",
+     "tier": 1
+    },
+    {
+     "name": "Axis deer",
+     "tier": 1,
+     "aliases": [
+      "deer"
+     ]
+    },
+    {
+     "name": "Pueo",
+     "tier": 2,
+     "aliases": [
+      "Hawaiian owl",
+      "owl"
+     ]
+    },
+    {
+     "name": "Io",
+     "tier": 2,
+     "aliases": [
+      "Hawaiian hawk",
+      "'io"
+     ]
+    },
+    {
+     "name": "Albatross",
+     "tier": 2,
+     "aliases": [
+      "Laysan albatross",
+      "moli"
+     ]
+    },
+    {
+     "name": "Kolea",
+     "tier": 2,
+     "aliases": [
+      "Pacific golden plover",
+      "plover"
+     ]
+    },
+    {
+     "name": "Apapane",
+     "tier": 2,
+     "aliases": [
+      "'apapane"
+     ]
+    },
+    {
+     "name": "Iiwi",
+     "tier": 2,
+     "aliases": [
+      "'i'iwi"
+     ]
+    },
+    {
+     "name": "Amakihi",
+     "tier": 2,
+     "aliases": [
+      "'amakihi"
+     ]
+    },
+    {
+     "name": "Elepaio",
+     "tier": 2,
+     "aliases": [
+      "'elepaio"
+     ]
+    },
+    {
+     "name": "Manta ray",
+     "tier": 2,
+     "aliases": [
+      "manta"
+     ]
+    },
+    {
+     "name": "Tiger shark",
+     "tier": 2,
+     "aliases": [
+      "shark"
+     ]
+    },
+    {
+     "name": "Hawaiian hoary bat",
+     "tier": 2,
+     "aliases": [
+      "ope'ape'a",
+      "bat"
+     ]
+    },
+    {
+     "name": "Humuhumunukunukuapuaa",
+     "tier": 2,
+     "aliases": [
+      "humuhumu",
+      "reef triggerfish"
+     ]
+    },
+    {
+     "name": "Yellow tang",
+     "tier": 2
+    },
+    {
+     "name": "Moorish idol",
+     "tier": 2
+    },
+    {
+     "name": "Octopus",
+     "tier": 3,
+     "aliases": [
+      "he'e"
+     ]
+    },
+    {
+     "name": "Centipede",
+     "tier": 3
+    },
+    {
+     "name": "Cockroach",
+     "tier": 3,
+     "aliases": [
+      "B-52"
+     ]
+    },
+    {
+     "name": "Cane toad",
+     "tier": 3,
+     "aliases": [
+      "toad",
+      "bufo"
+     ]
+    },
+    {
+     "name": "Anole",
+     "tier": 3
+    },
+    {
+     "name": "Jackson's chameleon",
+     "tier": 3,
+     "aliases": [
+      "chameleon"
+     ]
+    },
+    {
+     "name": "Feral cat",
+     "tier": 3,
+     "aliases": [
+      "cat"
+     ]
+    },
+    {
+     "name": "Dog",
+     "tier": 3,
+     "aliases": [
+      "poi dog"
+     ]
+    },
+    {
+     "name": "Horse",
+     "tier": 3
+    },
+    {
+     "name": "Cattle",
+     "tier": 3,
+     "aliases": [
+      "cow"
+     ]
+    },
+    {
+     "name": "Frigatebird",
+     "tier": 3,
+     "aliases": [
+      "iwa"
+     ]
+    },
+    {
+     "name": "White tern",
+     "tier": 3,
+     "aliases": [
+      "manu-o-ku"
+     ]
+    },
+    {
+     "name": "Red-footed booby",
+     "tier": 3,
+     "aliases": [
+      "booby"
+     ]
+    },
+    {
+     "name": "Shearwater",
+     "tier": 3,
+     "aliases": [
+      "wedge-tailed shearwater",
+      "'ua'u kani"
+     ]
+    },
+    {
+     "name": "Hawaiian stilt",
+     "tier": 3,
+     "aliases": [
+      "ae'o"
+     ]
+    },
+    {
+     "name": "Hawaiian coot",
+     "tier": 4,
+     "aliases": [
+      "'alae ke'oke'o"
+     ]
+    },
+    {
+     "name": "Cattle egret",
+     "tier": 4,
+     "aliases": [
+      "egret"
+     ]
+    },
+    {
+     "name": "Rat",
+     "tier": 4
+    },
+    {
+     "name": "Spotted eagle ray",
+     "tier": 4,
+     "aliases": [
+      "eagle ray"
+     ]
+    },
+    {
+     "name": "Moray eel",
+     "tier": 4,
+     "aliases": [
+      "puhi",
+      "eel"
+     ]
+    },
+    {
+     "name": "Reef shark",
+     "tier": 4,
+     "aliases": [
+      "whitetip reef shark",
+      "blacktip reef shark"
+     ]
+    },
+    {
+     "name": "Box jellyfish",
+     "tier": 4,
+     "aliases": [
+      "jellyfish"
+     ]
+    },
+    {
+     "name": "Portuguese man o' war",
+     "tier": 4,
+     "aliases": [
+      "man o war"
+     ]
+    },
+    {
+     "name": "Sea urchin",
+     "tier": 4
+    },
+    {
+     "name": "Hawaiian crow",
+     "tier": 4,
+     "aliases": [
+      "'alala"
+     ]
+    },
+    {
+     "name": "Hawaiian duck",
+     "tier": 4,
+     "aliases": [
+      "koloa"
+     ]
+    },
+    {
+     "name": "Java sparrow",
+     "tier": 4
+    },
+    {
+     "name": "Common waxbill",
+     "tier": 4
+    },
+    {
+     "name": "Bulbul",
+     "tier": 4,
+     "aliases": [
+      "red-vented bulbul"
+     ]
+    },
+    {
+     "name": "Mouflon sheep",
+     "tier": 4,
+     "aliases": [
+      "mouflon"
+     ]
+    },
+    {
+     "name": "Wallaby",
+     "tier": 4,
+     "aliases": [
+      "brush-tailed rock-wallaby"
+     ]
+    },
+    {
+     "name": "Parrotfish",
+     "tier": 5,
+     "aliases": [
+      "uhu"
+     ]
+    },
+    {
+     "name": "Butterflyfish",
+     "tier": 5
+    },
+    {
+     "name": "Pufferfish",
+     "tier": 5,
+     "aliases": [
+      "puffer"
+     ]
+    },
+    {
+     "name": "Bottlenose dolphin",
+     "tier": 5
+    },
+    {
+     "name": "Pilot whale",
+     "tier": 5
+    },
+    {
+     "name": "False killer whale",
+     "tier": 5
+    },
+    {
+     "name": "Hammerhead shark",
+     "tier": 5,
+     "aliases": [
+      "hammerhead"
+     ]
+    },
+    {
+     "name": "Kamehameha butterfly",
+     "tier": 5
+    },
+    {
+     "name": "Happy face spider",
+     "tier": 5
+    }
+   ],
+   "cat": "everyday"
+  },
+  {
+   "id": "haw-flower-plant",
+   "text": "Name a flower, tree or plant common in Hawaii.",
+   "answers": [
+    {
+     "name": "Hibiscus",
+     "tier": 0
+    },
+    {
+     "name": "Plumeria",
+     "tier": 0
+    },
+    {
+     "name": "Orchid",
+     "tier": 0
+    },
+    {
+     "name": "Bird of paradise",
+     "tier": 0
+    },
+    {
+     "name": "Anthurium",
+     "tier": 0
+    },
+    {
+     "name": "Ti leaf",
+     "tier": 0,
+     "aliases": [
+      "ti",
+      "ki"
+     ]
+    },
+    {
+     "name": "Protea",
+     "tier": 0
+    },
+    {
+     "name": "Ginger",
+     "tier": 1,
+     "aliases": [
+      "red ginger",
+      "torch ginger",
+      "white ginger"
+     ]
+    },
+    {
+     "name": "Heliconia",
+     "tier": 1
+    },
+    {
+     "name": "Pikake",
+     "tier": 1,
+     "aliases": [
+      "jasmine"
+     ]
+    },
+    {
+     "name": "Tuberose",
+     "tier": 1
+    },
+    {
+     "name": "Puakenikeni",
+     "tier": 1,
+     "aliases": [
+      "pua kenikeni"
+     ]
+    },
+    {
+     "name": "Ilima",
+     "tier": 1,
+     "aliases": [
+      "'ilima"
+     ]
+    },
+    {
+     "name": "Lehua",
+     "tier": 1,
+     "aliases": [
+      "ohia lehua",
+      "ohia",
+      "'ohi'a lehua"
+     ]
+    },
+    {
+     "name": "Naupaka",
+     "tier": 1
+    },
+    {
+     "name": "Bougainvillea",
+     "tier": 2
+    },
+    {
+     "name": "Crown flower",
+     "tier": 2
+    },
+    {
+     "name": "Kukui",
+     "tier": 2,
+     "aliases": [
+      "candlenut"
+     ]
+    },
+    {
+     "name": "Koa",
+     "tier": 2
+    },
+    {
+     "name": "Monkeypod tree",
+     "tier": 2,
+     "aliases": [
+      "monkeypod"
+     ]
+    },
+    {
+     "name": "Banyan tree",
+     "tier": 2,
+     "aliases": [
+      "banyan"
+     ]
+    },
+    {
+     "name": "Taro",
+     "tier": 2,
+     "aliases": [
+      "kalo",
+      "Kalo"
+     ]
+    },
+    {
+     "name": "Palm tree",
+     "tier": 2,
+     "aliases": [
+      "palm"
+     ]
+    },
+    {
+     "name": "Coconut palm",
+     "tier": 2,
+     "aliases": [
+      "coconut tree"
+     ]
+    },
+    {
+     "name": "Ironwood",
+     "tier": 2
+    },
+    {
+     "name": "Kiawe",
+     "tier": 2
+    },
+    {
+     "name": "Silversword",
+     "tier": 2,
+     "aliases": [
+      "Haleakala silversword",
+      "ahinahina"
+     ]
+    },
+    {
+     "name": "Gardenia",
+     "tier": 2
+    },
+    {
+     "name": "Maile",
+     "tier": 3
+    },
+    {
+     "name": "Hala",
+     "tier": 3,
+     "aliases": [
+      "pandanus"
+     ]
+    },
+    {
+     "name": "Plumeria tree",
+     "tier": 3
+    },
+    {
+     "name": "Shower tree",
+     "tier": 3,
+     "aliases": [
+      "rainbow shower tree"
+     ]
+    },
+    {
+     "name": "Jacaranda",
+     "tier": 3
+    },
+    {
+     "name": "Royal poinciana",
+     "tier": 3,
+     "aliases": [
+      "flame tree"
+     ]
+    },
+    {
+     "name": "Lauae fern",
+     "tier": 3,
+     "aliases": [
+      "laua'e"
+     ]
+    },
+    {
+     "name": "Hapuu fern",
+     "tier": 3,
+     "aliases": [
+      "hapu'u",
+      "tree fern"
+     ]
+    },
+    {
+     "name": "Uluhe fern",
+     "tier": 3,
+     "aliases": [
+      "uluhe"
+     ]
+    },
+    {
+     "name": "Sugarcane",
+     "tier": 3,
+     "aliases": [
+      "ko"
+     ]
+    },
+    {
+     "name": "Pineapple plant",
+     "tier": 3
+    },
+    {
+     "name": "Noni",
+     "tier": 3
+    },
+    {
+     "name": "Mamane",
+     "tier": 3
+    },
+    {
+     "name": "Wiliwili",
+     "tier": 3
+    },
+    {
+     "name": "Akulikuli",
+     "tier": 3
+    },
+    {
+     "name": "Spider lily",
+     "tier": 4
+    },
+    {
+     "name": "Lantana",
+     "tier": 4
+    },
+    {
+     "name": "Croton",
+     "tier": 4
+    },
+    {
+     "name": "Mock orange",
+     "tier": 4
+    },
+    {
+     "name": "Mango tree",
+     "tier": 4
+    },
+    {
+     "name": "Breadfruit tree",
+     "tier": 4,
+     "aliases": [
+      "ulu tree"
+     ]
+    },
+    {
+     "name": "Pua aloalo",
+     "tier": 4
+    },
+    {
+     "name": "Mai'a",
+     "tier": 4,
+     "aliases": [
+      "banana plant"
+     ]
+    },
+    {
+     "name": "Rainbow eucalyptus",
+     "tier": 4
+    },
+    {
+     "name": "Norfolk pine",
+     "tier": 4
+    },
+    {
+     "name": "Lehua mamo",
+     "tier": 4
+    },
+    {
+     "name": "Akala",
+     "tier": 4
+    },
+    {
+     "name": "Ohelo",
+     "tier": 4
+    },
+    {
+     "name": "Plumbago",
+     "tier": 4
+    },
+    {
+     "name": "Hinahina",
+     "tier": 5
+    },
+    {
+     "name": "Mokihana",
+     "tier": 5
+    },
+    {
+     "name": "Lokelani",
+     "tier": 5,
+     "aliases": [
+      "rose"
+     ]
+    },
+    {
+     "name": "Kaunaoa",
+     "tier": 5
+    },
+    {
+     "name": "Pukiawe",
+     "tier": 5
+    },
+    {
+     "name": "Ape",
+     "tier": 5
+    },
+    {
+     "name": "Ti plant",
+     "tier": 5
+    },
+    {
+     "name": "Haole koa",
+     "tier": 5
+    },
+    {
+     "name": "Strawberry guava",
+     "tier": 5
+    }
+   ],
+   "cat": "everyday"
+  },
+  {
+   "id": "haw-screen",
+   "text": "Name a TV show or movie set in Hawaii.",
+   "answers": [
+    {
+     "name": "Hawaii Five-0",
+     "tier": 0,
+     "aliases": [
+      "Hawaii Five-O",
+      "Hawaii 5-0",
+      "Five-O"
+     ]
+    },
+    {
+     "name": "Lilo & Stitch",
+     "tier": 0,
+     "aliases": [
+      "Lilo and Stitch"
+     ]
+    },
+    {
+     "name": "Magnum, P.I.",
+     "tier": 0,
+     "aliases": [
+      "Magnum PI",
+      "Magnum"
+     ]
+    },
+    {
+     "name": "50 First Dates",
+     "tier": 0,
+     "aliases": [
+      "Fifty First Dates"
+     ]
+    },
+    {
+     "name": "Blue Hawaii",
+     "tier": 0
+    },
+    {
+     "name": "The Descendants",
+     "tier": 1
+    },
+    {
+     "name": "Forgetting Sarah Marshall",
+     "tier": 1
+    },
+    {
+     "name": "Blue Crush",
+     "tier": 1
+    },
+    {
+     "name": "The White Lotus",
+     "tier": 1,
+     "aliases": [
+      "White Lotus"
+     ]
+    },
+    {
+     "name": "Pearl Harbor",
+     "tier": 1
+    },
+    {
+     "name": "From Here to Eternity",
+     "tier": 2
+    },
+    {
+     "name": "Soul Surfer",
+     "tier": 2
+    },
+    {
+     "name": "Aloha",
+     "tier": 2
+    },
+    {
+     "name": "Just Go with It",
+     "tier": 2
+    },
+    {
+     "name": "Dog the Bounty Hunter",
+     "tier": 2
+    },
+    {
+     "name": "Baywatch Hawaii",
+     "tier": 2,
+     "aliases": [
+      "Baywatch: Hawaii"
+     ]
+    },
+    {
+     "name": "North Shore",
+     "tier": 2
+    },
+    {
+     "name": "Doogie Kamealoha, M.D.",
+     "tier": 2,
+     "aliases": [
+      "Doogie Kamealoha"
+     ]
+    },
+    {
+     "name": "Rescue: HI-Surf",
+     "tier": 3,
+     "aliases": [
+      "Rescue HI-Surf"
+     ]
+    },
+    {
+     "name": "Chief of War",
+     "tier": 3
+    },
+    {
+     "name": "Battleship",
+     "tier": 3
+    },
+    {
+     "name": "Tora! Tora! Tora!",
+     "tier": 3,
+     "aliases": [
+      "Tora Tora Tora"
+     ]
+    },
+    {
+     "name": "Hawaii",
+     "tier": 3
+    },
+    {
+     "name": "Paradise, Hawaiian Style",
+     "tier": 3,
+     "aliases": [
+      "Paradise Hawaiian Style"
+     ]
+    },
+    {
+     "name": "Gidget Goes Hawaiian",
+     "tier": 3
+    },
+    {
+     "name": "Hawaiian Eye",
+     "tier": 3
+    },
+    {
+     "name": "One West Waikiki",
+     "tier": 3
+    },
+    {
+     "name": "Lilo & Stitch: The Series",
+     "tier": 4,
+     "aliases": [
+      "Lilo and Stitch The Series"
+     ]
+    },
+    {
+     "name": "Stitch! The Movie",
+     "tier": 4
+    },
+    {
+     "name": "Leroy & Stitch",
+     "tier": 4
+    },
+    {
+     "name": "Diamond Head",
+     "tier": 4
+    },
+    {
+     "name": "Honeymoon in Vegas",
+     "tier": 4
+    },
+    {
+     "name": "Jake and the Fatman",
+     "tier": 4
+    },
+    {
+     "name": "The Byrds of Paradise",
+     "tier": 4
+    },
+    {
+     "name": "Punch-Drunk Love",
+     "tier": 4
+    },
+    {
+     "name": "Elvis: Aloha from Hawaii",
+     "tier": 4
+    },
+    {
+     "name": "In Harm's Way",
+     "tier": 4
+    },
+    {
+     "name": "Waikiki Wedding",
+     "tier": 5
+    },
+    {
+     "name": "Princess Kaiulani",
+     "tier": 5
+    },
+    {
+     "name": "Picture Bride",
+     "tier": 5
+    },
+    {
+     "name": "The Hawaiians",
+     "tier": 5
+    },
+    {
+     "name": "NCIS: Hawaii",
+     "tier": 5,
+     "aliases": [
+      "NCIS Hawaii"
+     ]
+    }
+   ],
+   "cat": "everyday"
+  },
+  {
+   "id": "haw-island-nickname",
+   "text": "Name a nickname of one of the Hawaiian islands (like \"The Valley Isle\").",
+   "answers": [
+    {
+     "name": "The Big Island",
+     "tier": 0,
+     "aliases": [
+      "Big Island"
+     ]
+    },
+    {
+     "name": "The Gathering Place",
+     "tier": 0,
+     "aliases": [
+      "Gathering Place"
+     ]
+    },
+    {
+     "name": "The Valley Isle",
+     "tier": 1,
+     "aliases": [
+      "Valley Isle"
+     ]
+    },
+    {
+     "name": "The Garden Isle",
+     "tier": 1,
+     "aliases": [
+      "Garden Isle"
+     ]
+    },
+    {
+     "name": "The Friendly Isle",
+     "tier": 2,
+     "aliases": [
+      "Friendly Isle"
+     ]
+    },
+    {
+     "name": "The Pineapple Isle",
+     "tier": 2,
+     "aliases": [
+      "Pineapple Isle",
+      "Pineapple Island"
+     ]
+    },
+    {
+     "name": "The Forbidden Isle",
+     "tier": 2,
+     "aliases": [
+      "Forbidden Isle",
+      "Forbidden Island"
+     ]
+    },
+    {
+     "name": "The Orchid Isle",
+     "tier": 2,
+     "aliases": [
+      "Orchid Isle"
+     ]
+    },
+    {
+     "name": "The Volcano Isle",
+     "tier": 2,
+     "aliases": [
+      "Volcano Isle"
+     ]
+    },
+    {
+     "name": "The Private Isle",
+     "tier": 3,
+     "aliases": [
+      "Private Isle"
+     ]
+    },
+    {
+     "name": "The Target Isle",
+     "tier": 3,
+     "aliases": [
+      "Target Isle"
+     ]
+    },
+    {
+     "name": "The Heart of Hawaii",
+     "tier": 3
+    },
+    {
+     "name": "The Most Hawaiian Island",
+     "tier": 3
+    },
+    {
+     "name": "The Island of Hawaii",
+     "tier": 4
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-event",
+   "text": "Name a yearly event or holiday people in Hawaii look forward to.",
+   "answers": [
+    {
+     "name": "Merrie Monarch Festival",
+     "tier": 0,
+     "aliases": [
+      "Merrie Monarch"
+     ]
+    },
+    {
+     "name": "Lei Day",
+     "tier": 0
+    },
+    {
+     "name": "Aloha Festivals",
+     "tier": 0,
+     "aliases": [
+      "Aloha Week"
+     ]
+    },
+    {
+     "name": "Honolulu Marathon",
+     "tier": 0
+    },
+    {
+     "name": "Prince Kuhio Day",
+     "tier": 0,
+     "aliases": [
+      "Kuhio Day"
+     ]
+    },
+    {
+     "name": "King Kamehameha Day",
+     "tier": 0,
+     "aliases": [
+      "Kamehameha Day"
+     ]
+    },
+    {
+     "name": "Statehood Day",
+     "tier": 1,
+     "aliases": [
+      "Admission Day"
+     ]
+    },
+    {
+     "name": "The Eddie",
+     "tier": 1,
+     "aliases": [
+      "Eddie Aikau Invitational",
+      "Eddie Aikau Big Wave Invitational"
+     ]
+    },
+    {
+     "name": "Pipe Masters",
+     "tier": 1,
+     "aliases": [
+      "Billabong Pipe Masters"
+     ]
+    },
+    {
+     "name": "Vans Triple Crown",
+     "tier": 1,
+     "aliases": [
+      "Triple Crown of Surfing"
+     ]
+    },
+    {
+     "name": "Ironman World Championship",
+     "tier": 1,
+     "aliases": [
+      "Ironman",
+      "Kona Ironman"
+     ]
+    },
+    {
+     "name": "Sony Open",
+     "tier": 1
+    },
+    {
+     "name": "Hawaii Bowl",
+     "tier": 1
+    },
+    {
+     "name": "Honolulu Festival",
+     "tier": 2
+    },
+    {
+     "name": "Okinawan Festival",
+     "tier": 2
+    },
+    {
+     "name": "Bon dance",
+     "tier": 2,
+     "aliases": [
+      "Obon",
+      "Bon Odori"
+     ]
+    },
+    {
+     "name": "Chinese New Year",
+     "tier": 2
+    },
+    {
+     "name": "Punahou Carnival",
+     "tier": 2
+    },
+    {
+     "name": "Hawaii State Farm Fair",
+     "tier": 2,
+     "aliases": [
+      "State Farm Fair"
+     ]
+    },
+    {
+     "name": "50th State Fair",
+     "tier": 2,
+     "aliases": [
+      "State Fair"
+     ]
+    },
+    {
+     "name": "Duke's OceanFest",
+     "tier": 2
+    },
+    {
+     "name": "Kona Coffee Cultural Festival",
+     "tier": 2,
+     "aliases": [
+      "Kona Coffee Festival"
+     ]
+    },
+    {
+     "name": "Maui County Fair",
+     "tier": 2
+    },
+    {
+     "name": "Molokai Hoe",
+     "tier": 2
+    },
+    {
+     "name": "Na Wahine O Ke Kai",
+     "tier": 3
+    },
+    {
+     "name": "Lantern Floating",
+     "tier": 3,
+     "aliases": [
+      "Lantern Floating Hawaii"
+     ]
+    },
+    {
+     "name": "Waikiki Spam Jam",
+     "tier": 3,
+     "aliases": [
+      "Spam Jam"
+     ]
+    },
+    {
+     "name": "Hawaii International Film Festival",
+     "tier": 3,
+     "aliases": [
+      "HIFF"
+     ]
+    },
+    {
+     "name": "The Sentry",
+     "tier": 3,
+     "aliases": [
+      "Sentry Tournament of Champions"
+     ]
+    },
+    {
+     "name": "Diamond Head Classic",
+     "tier": 3
+    },
+    {
+     "name": "Great Aloha Run",
+     "tier": 3
+    },
+    {
+     "name": "Pan-Pacific Festival",
+     "tier": 3
+    },
+    {
+     "name": "Honolulu City Lights",
+     "tier": 3
+    },
+    {
+     "name": "New Year's fireworks",
+     "tier": 3,
+     "aliases": [
+      "New Year's Eve fireworks"
+     ]
+    },
+    {
+     "name": "Fourth of July fireworks",
+     "tier": 3
+    },
+    {
+     "name": "Kamehameha Day parade",
+     "tier": 3
+    },
+    {
+     "name": "Aloha Festivals Floral Parade",
+     "tier": 3,
+     "aliases": [
+      "Floral Parade"
+     ]
+    },
+    {
+     "name": "Prince Lot Hula Festival",
+     "tier": 4
+    },
+    {
+     "name": "Queen Liliuokalani Keiki Hula Competition",
+     "tier": 4
+    },
+    {
+     "name": "Ukulele Festival",
+     "tier": 4,
+     "aliases": [
+      "Ukulele Picnic"
+     ]
+    },
+    {
+     "name": "Hawaii Food & Wine Festival",
+     "tier": 4
+    },
+    {
+     "name": "Kauai Mokihana Festival",
+     "tier": 4
+    },
+    {
+     "name": "Maui Film Festival",
+     "tier": 4
+    },
+    {
+     "name": "Hilo Orchid Show",
+     "tier": 4
+    },
+    {
+     "name": "Duke Kahanamoku Challenge",
+     "tier": 4
+    },
+    {
+     "name": "Turtle Bay Triathlon",
+     "tier": 4
+    },
+    {
+     "name": "Xterra",
+     "tier": 4
+    },
+    {
+     "name": "Haleiwa Arts Festival",
+     "tier": 4
+    },
+    {
+     "name": "Korean Festival",
+     "tier": 4
+    },
+    {
+     "name": "Filipino Fiesta",
+     "tier": 4
+    },
+    {
+     "name": "Easter Sunrise Service at Punchbowl",
+     "tier": 5
+    },
+    {
+     "name": "Girls' Day",
+     "tier": 5
+    },
+    {
+     "name": "Boys' Day",
+     "tier": 5
+    },
+    {
+     "name": "May Day",
+     "tier": 5
+    },
+    {
+     "name": "Kaimuki Christmas Parade",
+     "tier": 5
+    },
+    {
+     "name": "Waikiki Holiday Parade",
+     "tier": 5
+    },
+    {
+     "name": "Honolulu Pride",
+     "tier": 5,
+     "aliases": [
+      "Pride Parade"
+     ]
+    }
+   ],
+   "cat": "everyday"
+  },
+  {
+   "id": "haw-oahu-landmark",
+   "text": "Name a landmark or attraction on Oahu.",
+   "answers": [
+    {
+     "name": "Diamond Head",
+     "tier": 0,
+     "aliases": [
+      "Leahi"
+     ]
+    },
+    {
+     "name": "Pearl Harbor",
+     "tier": 0,
+     "aliases": [
+      "USS Arizona Memorial",
+      "Arizona Memorial"
+     ]
+    },
+    {
+     "name": "Hanauma Bay",
+     "tier": 0
+    },
+    {
+     "name": "Iolani Palace",
+     "tier": 0,
+     "aliases": [
+      "'Iolani Palace"
+     ]
+    },
+    {
+     "name": "Aloha Tower",
+     "tier": 0
+    },
+    {
+     "name": "Waikiki",
+     "tier": 0
+    },
+    {
+     "name": "Dole Plantation",
+     "tier": 0
+    },
+    {
+     "name": "Polynesian Cultural Center",
+     "tier": 0,
+     "aliases": [
+      "PCC"
+     ]
+    },
+    {
+     "name": "Koko Head stairs",
+     "tier": 1,
+     "aliases": [
+      "Koko Head",
+      "Koko Crater Trail"
+     ]
+    },
+    {
+     "name": "Makapuu Lighthouse",
+     "tier": 1,
+     "aliases": [
+      "Makapuu Point Lighthouse"
+     ]
+    },
+    {
+     "name": "Pali Lookout",
+     "tier": 1,
+     "aliases": [
+      "Nuuanu Pali Lookout"
+     ]
+    },
+    {
+     "name": "Byodo-In Temple",
+     "tier": 1,
+     "aliases": [
+      "Byodo In"
+     ]
+    },
+    {
+     "name": "Kualoa Ranch",
+     "tier": 1
+    },
+    {
+     "name": "Manoa Falls",
+     "tier": 1
+    },
+    {
+     "name": "Halona Blowhole",
+     "tier": 1,
+     "aliases": [
+      "Blowhole"
+     ]
+    },
+    {
+     "name": "Lanikai Pillbox",
+     "tier": 1,
+     "aliases": [
+      "Pillbox",
+      "Lanikai Pillboxes"
+     ]
+    },
+    {
+     "name": "Haiku Stairs",
+     "tier": 1,
+     "aliases": [
+      "Stairway to Heaven"
+     ]
+    },
+    {
+     "name": "Bishop Museum",
+     "tier": 1
+    },
+    {
+     "name": "Honolulu Zoo",
+     "tier": 2
+    },
+    {
+     "name": "Waikiki Aquarium",
+     "tier": 2
+    },
+    {
+     "name": "Sea Life Park",
+     "tier": 2
+    },
+    {
+     "name": "Wet'n'Wild Hawaii",
+     "tier": 2,
+     "aliases": [
+      "Wet n Wild"
+     ]
+    },
+    {
+     "name": "Punchbowl Cemetery",
+     "tier": 2,
+     "aliases": [
+      "Punchbowl",
+      "National Memorial Cemetery of the Pacific"
+     ]
+    },
+    {
+     "name": "Chinatown",
+     "tier": 2
+    },
+    {
+     "name": "Kakaako murals",
+     "tier": 2,
+     "aliases": [
+      "Pow Wow murals"
+     ]
+    },
+    {
+     "name": "Foster Botanical Garden",
+     "tier": 2
+    },
+    {
+     "name": "Waimea Valley",
+     "tier": 2
+    },
+    {
+     "name": "Turtle Bay",
+     "tier": 2
+    },
+    {
+     "name": "Laie Hawaii Temple",
+     "tier": 2,
+     "aliases": [
+      "Laie Temple"
+     ]
+    },
+    {
+     "name": "Ko Olina",
+     "tier": 2
+    },
+    {
+     "name": "Aulani",
+     "tier": 2
+    },
+    {
+     "name": "Hawaii Convention Center",
+     "tier": 2
+    },
+    {
+     "name": "Aloha Stadium",
+     "tier": 2
+    },
+    {
+     "name": "Neal Blaisdell Center",
+     "tier": 3,
+     "aliases": [
+      "Blaisdell",
+      "Blaisdell Center"
+     ]
+    },
+    {
+     "name": "Kapiolani Park",
+     "tier": 3
+    },
+    {
+     "name": "Waikiki Shell",
+     "tier": 3
+    },
+    {
+     "name": "Royal Hawaiian Hotel",
+     "tier": 3,
+     "aliases": [
+      "Pink Palace"
+     ]
+    },
+    {
+     "name": "Duke Kahanamoku statue",
+     "tier": 3,
+     "aliases": [
+      "Duke statue"
+     ]
+    },
+    {
+     "name": "Magic Island",
+     "tier": 3
+    },
+    {
+     "name": "Tantalus Lookout",
+     "tier": 3,
+     "aliases": [
+      "Puu Ualakaa"
+     ]
+    },
+    {
+     "name": "Mokulua Islands",
+     "tier": 3,
+     "aliases": [
+      "Mokes",
+      "Mokuluas"
+     ]
+    },
+    {
+     "name": "Chinaman's Hat",
+     "tier": 3,
+     "aliases": [
+      "Mokolii"
+     ]
+    },
+    {
+     "name": "Hoomaluhia Botanical Garden",
+     "tier": 3,
+     "aliases": [
+      "Ho'omaluhia"
+     ]
+    },
+    {
+     "name": "Kaena Point",
+     "tier": 3
+    },
+    {
+     "name": "Shark's Cove",
+     "tier": 3
+    },
+    {
+     "name": "Waimea Bay",
+     "tier": 3
+    },
+    {
+     "name": "Hawaii State Capitol",
+     "tier": 3,
+     "aliases": [
+      "State Capitol"
+     ]
+    },
+    {
+     "name": "Washington Place",
+     "tier": 3
+    },
+    {
+     "name": "Kawaiahao Church",
+     "tier": 3
+    },
+    {
+     "name": "King Kamehameha Statue",
+     "tier": 3,
+     "aliases": [
+      "Kamehameha statue"
+     ]
+    },
+    {
+     "name": "Battleship Missouri",
+     "tier": 4,
+     "aliases": [
+      "USS Missouri",
+      "Mighty Mo"
+     ]
+    },
+    {
+     "name": "USS Bowfin",
+     "tier": 4
+    },
+    {
+     "name": "Pearl Harbor Aviation Museum",
+     "tier": 4
+    },
+    {
+     "name": "Ala Moana Center",
+     "tier": 4
+    },
+    {
+     "name": "International Market Place",
+     "tier": 4
+    },
+    {
+     "name": "Honolulu Museum of Art",
+     "tier": 4,
+     "aliases": [
+      "HoMA"
+     ]
+    },
+    {
+     "name": "Lyon Arboretum",
+     "tier": 4
+    },
+    {
+     "name": "Spitting Cave",
+     "tier": 4
+    },
+    {
+     "name": "China Walls",
+     "tier": 4
+    },
+    {
+     "name": "Olomana",
+     "tier": 4
+    },
+    {
+     "name": "Kailua Beach",
+     "tier": 4
+    },
+    {
+     "name": "Haleiwa town",
+     "tier": 4
+    },
+    {
+     "name": "Matsumoto Shave Ice",
+     "tier": 4
+    },
+    {
+     "name": "Dole Cannery",
+     "tier": 4
+    },
+    {
+     "name": "Hawaii Theatre",
+     "tier": 4
+    },
+    {
+     "name": "Doris Duke's Shangri La",
+     "tier": 4,
+     "aliases": [
+      "Shangri La"
+     ]
+    },
+    {
+     "name": "Queen Emma Summer Palace",
+     "tier": 4
+    },
+    {
+     "name": "Moana Surfrider",
+     "tier": 4
+    },
+    {
+     "name": "Hilton Hawaiian Village",
+     "tier": 5
+    },
+    {
+     "name": "Waikiki Natatorium",
+     "tier": 5,
+     "aliases": [
+      "Natatorium"
+     ]
+    },
+    {
+     "name": "Ala Wai Canal",
+     "tier": 5
+    },
+    {
+     "name": "Aloha Stadium Swap Meet",
+     "tier": 5
+    },
+    {
+     "name": "Hawaii Plantation Village",
+     "tier": 5
+    },
+    {
+     "name": "Kaneohe Sandbar",
+     "tier": 5,
+     "aliases": [
+      "Sandbar",
+      "Ahu o Laka"
+     ]
+    },
+    {
+     "name": "Kualoa Regional Park",
+     "tier": 5
+    },
+    {
+     "name": "Waimanalo Bay",
+     "tier": 5
+    },
+    {
+     "name": "Pearlridge",
+     "tier": 5
+    },
+    {
+     "name": "Pu'u o Mahuka Heiau",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-surf-spot",
+   "text": "Name a surf spot in Hawaii.",
+   "answers": [
+    {
+     "name": "Pipeline",
+     "tier": 0,
+     "aliases": [
+      "Banzai Pipeline",
+      "Pipe"
+     ]
+    },
+    {
+     "name": "Sunset Beach",
+     "tier": 0,
+     "aliases": [
+      "Sunset"
+     ]
+    },
+    {
+     "name": "Waimea Bay",
+     "tier": 0,
+     "aliases": [
+      "Waimea"
+     ]
+    },
+    {
+     "name": "Jaws",
+     "tier": 0,
+     "aliases": [
+      "Peahi",
+      "Pe'ahi"
+     ]
+    },
+    {
+     "name": "Haleiwa",
+     "tier": 0,
+     "aliases": [
+      "Hale'iwa"
+     ]
+    },
+    {
+     "name": "Makaha",
+     "tier": 0
+    },
+    {
+     "name": "Queens",
+     "tier": 0,
+     "aliases": [
+      "Queen's"
+     ]
+    },
+    {
+     "name": "Canoes",
+     "tier": 1
+    },
+    {
+     "name": "Ala Moana Bowls",
+     "tier": 1,
+     "aliases": [
+      "Bowls"
+     ]
+    },
+    {
+     "name": "Diamond Head",
+     "tier": 1,
+     "aliases": [
+      "Cliffs"
+     ]
+    },
+    {
+     "name": "Sandy Beach",
+     "tier": 1,
+     "aliases": [
+      "Sandys",
+      "Sandy's"
+     ]
+    },
+    {
+     "name": "Velzyland",
+     "tier": 1,
+     "aliases": [
+      "V-Land"
+     ]
+    },
+    {
+     "name": "Rocky Point",
+     "tier": 1
+    },
+    {
+     "name": "Off the Wall",
+     "tier": 1
+    },
+    {
+     "name": "Backdoor",
+     "tier": 1
+    },
+    {
+     "name": "Laniakea",
+     "tier": 2,
+     "aliases": [
+      "Lani's"
+     ]
+    },
+    {
+     "name": "Chun's Reef",
+     "tier": 2,
+     "aliases": [
+      "Chuns"
+     ]
+    },
+    {
+     "name": "Honolua Bay",
+     "tier": 2,
+     "aliases": [
+      "Honolua"
+     ]
+    },
+    {
+     "name": "Hookipa",
+     "tier": 2,
+     "aliases": [
+      "Ho'okipa"
+     ]
+    },
+    {
+     "name": "Tonggs",
+     "tier": 2
+    },
+    {
+     "name": "Kewalos",
+     "tier": 2,
+     "aliases": [
+      "Kewalo Basin"
+     ]
+    },
+    {
+     "name": "Point Panic",
+     "tier": 2
+    },
+    {
+     "name": "Makapuu",
+     "tier": 2,
+     "aliases": [
+      "Makapu'u"
+     ]
+    },
+    {
+     "name": "Publics",
+     "tier": 2
+    },
+    {
+     "name": "Threes",
+     "tier": 2,
+     "aliases": [
+      "Number Threes"
+     ]
+    },
+    {
+     "name": "Kaisers",
+     "tier": 2
+    },
+    {
+     "name": "Concessions",
+     "tier": 2
+    },
+    {
+     "name": "Pops",
+     "tier": 2,
+     "aliases": [
+      "Populars"
+     ]
+    },
+    {
+     "name": "Rockpiles",
+     "tier": 2
+    },
+    {
+     "name": "Log Cabins",
+     "tier": 3
+    },
+    {
+     "name": "Gas Chambers",
+     "tier": 3
+    },
+    {
+     "name": "Ehukai",
+     "tier": 3
+    },
+    {
+     "name": "Hanalei Bay",
+     "tier": 3,
+     "aliases": [
+      "Hanalei"
+     ]
+    },
+    {
+     "name": "Pine Trees",
+     "tier": 3
+    },
+    {
+     "name": "Lahaina Harbor",
+     "tier": 3,
+     "aliases": [
+      "Lahaina Breakwall",
+      "Breakwall"
+     ]
+    },
+    {
+     "name": "Waikiki",
+     "tier": 3
+    },
+    {
+     "name": "Leftovers",
+     "tier": 3
+    },
+    {
+     "name": "Phantoms",
+     "tier": 3
+    },
+    {
+     "name": "Outside Log Cabins",
+     "tier": 3
+    },
+    {
+     "name": "Himalayas",
+     "tier": 3
+    },
+    {
+     "name": "Avalanche",
+     "tier": 3
+    },
+    {
+     "name": "Pupukea",
+     "tier": 3
+    },
+    {
+     "name": "Puaena Point",
+     "tier": 3
+    },
+    {
+     "name": "Turtle Bay",
+     "tier": 4
+    },
+    {
+     "name": "Kammieland",
+     "tier": 4,
+     "aliases": [
+      "Kammie's"
+     ]
+    },
+    {
+     "name": "Mokuleia",
+     "tier": 4
+    },
+    {
+     "name": "Yokohama",
+     "tier": 4,
+     "aliases": [
+      "Yokes"
+     ]
+    },
+    {
+     "name": "Maili Point",
+     "tier": 4
+    },
+    {
+     "name": "Tracks",
+     "tier": 4
+    },
+    {
+     "name": "Kahe Point",
+     "tier": 4,
+     "aliases": [
+      "Electric Beach"
+     ]
+    },
+    {
+     "name": "Ewa Beach",
+     "tier": 4
+    },
+    {
+     "name": "White Plains",
+     "tier": 4
+    },
+    {
+     "name": "Barbers Point",
+     "tier": 4
+    },
+    {
+     "name": "Suis",
+     "tier": 4,
+     "aliases": [
+      "Suicides"
+     ]
+    },
+    {
+     "name": "Castles",
+     "tier": 4
+    },
+    {
+     "name": "Pounders",
+     "tier": 4
+    },
+    {
+     "name": "Kanaha",
+     "tier": 4
+    },
+    {
+     "name": "Pavilions",
+     "tier": 4,
+     "aliases": [
+      "Pavils"
+     ]
+    },
+    {
+     "name": "Tunnels",
+     "tier": 5
+    },
+    {
+     "name": "PK's",
+     "tier": 5,
+     "aliases": [
+      "PKs"
+     ]
+    },
+    {
+     "name": "Polihale",
+     "tier": 5
+    },
+    {
+     "name": "Majors Bay",
+     "tier": 5,
+     "aliases": [
+      "Majors"
+     ]
+    },
+    {
+     "name": "Kahului Harbor",
+     "tier": 5
+    },
+    {
+     "name": "Honolii",
+     "tier": 5,
+     "aliases": [
+      "Honoli'i"
+     ]
+    },
+    {
+     "name": "Banyans",
+     "tier": 5
+    },
+    {
+     "name": "Kua Bay",
+     "tier": 5
+    },
+    {
+     "name": "Hapuna",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-airport",
+   "text": "Name an airport in Hawaii.",
+   "answers": [
+    {
+     "name": "Daniel K. Inouye International Airport",
+     "tier": 0,
+     "aliases": [
+      "Honolulu International Airport",
+      "Honolulu Airport",
+      "HNL",
+      "Inouye Airport"
+     ]
+    },
+    {
+     "name": "Kahului Airport",
+     "tier": 0,
+     "aliases": [
+      "OGG",
+      "Kahului"
+     ]
+    },
+    {
+     "name": "Kona International Airport",
+     "tier": 0,
+     "aliases": [
+      "Kona Airport",
+      "KOA",
+      "Ellison Onizuka Kona International Airport"
+     ]
+    },
+    {
+     "name": "Lihue Airport",
+     "tier": 1,
+     "aliases": [
+      "LIH",
+      "Lihue"
+     ]
+    },
+    {
+     "name": "Hilo International Airport",
+     "tier": 1,
+     "aliases": [
+      "Hilo Airport",
+      "ITO"
+     ]
+    },
+    {
+     "name": "Molokai Airport",
+     "tier": 2,
+     "aliases": [
+      "MKK",
+      "Hoolehua Airport"
+     ]
+    },
+    {
+     "name": "Lanai Airport",
+     "tier": 2,
+     "aliases": [
+      "LNY"
+     ]
+    },
+    {
+     "name": "Kapalua Airport",
+     "tier": 2,
+     "aliases": [
+      "JHM",
+      "West Maui Airport"
+     ]
+    },
+    {
+     "name": "Dillingham Airfield",
+     "tier": 2,
+     "aliases": [
+      "Dillingham"
+     ]
+    },
+    {
+     "name": "Kalaeloa Airport",
+     "tier": 3,
+     "aliases": [
+      "John Rodgers Field",
+      "Kalaeloa"
+     ]
+    },
+    {
+     "name": "Hana Airport",
+     "tier": 3,
+     "aliases": [
+      "HNM"
+     ]
+    },
+    {
+     "name": "Waimea-Kohala Airport",
+     "tier": 3,
+     "aliases": [
+      "Kamuela Airport",
+      "MUE"
+     ]
+    },
+    {
+     "name": "Kalaupapa Airport",
+     "tier": 3,
+     "aliases": [
+      "LUP"
+     ]
+    },
+    {
+     "name": "Wheeler Army Airfield",
+     "tier": 3,
+     "aliases": [
+      "Wheeler"
+     ]
+    },
+    {
+     "name": "Hickam Field",
+     "tier": 4,
+     "aliases": [
+      "Hickam",
+      "Joint Base Pearl Harbor-Hickam"
+     ]
+    },
+    {
+     "name": "Marine Corps Air Station Kaneohe Bay",
+     "tier": 4,
+     "aliases": [
+      "MCAS Kaneohe"
+     ]
+    },
+    {
+     "name": "Port Allen Airport",
+     "tier": 4
+    },
+    {
+     "name": "Upolu Airport",
+     "tier": 4
+    },
+    {
+     "name": "Barking Sands",
+     "tier": 4,
+     "aliases": [
+      "Pacific Missile Range Facility"
+     ]
+    },
+    {
+     "name": "Bradshaw Army Airfield",
+     "tier": 5
+    },
+    {
+     "name": "Princeville Airport",
+     "tier": 5
+    }
+   ],
+   "cat": "places"
+  },
+  {
+   "id": "haw-college",
+   "text": "Name a college or university in Hawaii.",
+   "answers": [
+    {
+     "name": "University of Hawaii at Manoa",
+     "tier": 0,
+     "aliases": [
+      "UH Manoa",
+      "UH",
+      "University of Hawaii",
+      "Manoa"
+     ]
+    },
+    {
+     "name": "Hawaii Pacific University",
+     "tier": 0,
+     "aliases": [
+      "HPU"
+     ]
+    },
+    {
+     "name": "Chaminade University",
+     "tier": 1,
+     "aliases": [
+      "Chaminade"
+     ]
+    },
+    {
+     "name": "BYU-Hawaii",
+     "tier": 1,
+     "aliases": [
+      "BYU Hawaii",
+      "Brigham Young University-Hawaii"
+     ]
+    },
+    {
+     "name": "University of Hawaii at Hilo",
+     "tier": 1,
+     "aliases": [
+      "UH Hilo"
+     ]
+    },
+    {
+     "name": "University of Hawaii - West Oahu",
+     "tier": 2,
+     "aliases": [
+      "UH West Oahu",
+      "UHWO"
+     ]
+    },
+    {
+     "name": "Kapiolani Community College",
+     "tier": 2,
+     "aliases": [
+      "KCC",
+      "Kapiolani CC"
+     ]
+    },
+    {
+     "name": "Leeward Community College",
+     "tier": 2,
+     "aliases": [
+      "Leeward CC",
+      "Leeward"
+     ]
+    },
+    {
+     "name": "Windward Community College",
+     "tier": 2,
+     "aliases": [
+      "Windward CC",
+      "WCC"
+     ]
+    },
+    {
+     "name": "Honolulu Community College",
+     "tier": 3,
+     "aliases": [
+      "Honolulu CC",
+      "HCC"
+     ]
+    },
+    {
+     "name": "Kauai Community College",
+     "tier": 3,
+     "aliases": [
+      "Kauai CC"
+     ]
+    },
+    {
+     "name": "Hawaii Community College",
+     "tier": 3,
+     "aliases": [
+      "Hawaii CC"
+     ]
+    },
+    {
+     "name": "University of Hawaii Maui College",
+     "tier": 3,
+     "aliases": [
+      "UH Maui College",
+      "Maui College",
+      "Maui Community College"
+     ]
+    },
+    {
+     "name": "Hawaii Tokai International College",
+     "tier": 4,
+     "aliases": [
+      "Hawaii Tokai"
+     ]
+    },
+    {
+     "name": "Pacific Rim Christian University",
+     "tier": 4
+    },
+    {
+     "name": "University of the Nations",
+     "tier": 4
+    },
+    {
+     "name": "John A. Burns School of Medicine",
+     "tier": 4,
+     "aliases": [
+      "JABSOM"
+     ]
+    },
+    {
+     "name": "William S. Richardson School of Law",
+     "tier": 4,
+     "aliases": [
+      "UH Law School"
+     ]
+    },
+    {
+     "name": "Shidler College of Business",
+     "tier": 5,
+     "aliases": [
+      "Shidler"
+     ]
+    },
+    {
+     "name": "Travel Industry Management School",
+     "tier": 5,
+     "aliases": [
+      "TIM School"
+     ]
+    }
+   ],
+   "cat": "schools"
+  }
+ ]
+}

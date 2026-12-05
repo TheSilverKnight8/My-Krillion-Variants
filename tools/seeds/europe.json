@@ -1,0 +1,3383 @@
+{
+ "game": "europe",
+ "proxyWeight": 0.5,
+ "vocab": [
+  "Australia",
+  "Georgia",
+  "Armenia",
+  "Azerbaijan",
+  "Kazakhstan",
+  "Kosovo",
+  "Israel",
+  "Lebanon",
+  "Syria",
+  "Iraq",
+  "Iran",
+  "Morocco",
+  "Algeria",
+  "Tunisia",
+  "Libya",
+  "Egypt",
+  "United States",
+  "Canada",
+  "Mexico",
+  "Brazil",
+  "Argentina",
+  "Chile",
+  "Peru",
+  "Colombia",
+  "China",
+  "Japan",
+  "India",
+  "Pakistan",
+  "Mongolia",
+  "North Korea",
+  "South Korea",
+  "Greenland",
+  "Faroe Islands",
+  "Gibraltar",
+  "England",
+  "Scotland",
+  "Wales",
+  "Northern Ireland",
+  "Transnistria",
+  "Northern Cyprus",
+  "Yugoslavia",
+  "Soviet Union",
+  "Czechoslovakia",
+  "Prussia",
+  "Malaysia",
+  "Mali",
+  "Somalia",
+  "Serbia and Montenegro",
+  "Macau",
+  "Malawi",
+  "Oman",
+  "Yemen",
+  "Jordan",
+  "Kuwait",
+  "Qatar",
+  "Bahrain",
+  "Cuba",
+  "Chad",
+  "Niger",
+  "Nigeria",
+  "Uganda",
+  "Rwanda",
+  "Burundi",
+  "Gambia",
+  "Guinea",
+  "Ghana",
+  "Benin",
+  "Togo",
+  "Gabon",
+  "Kenya",
+  "Laos",
+  "Nepal",
+  "Bhutan",
+  "Tonga",
+  "Samoa",
+  "Fiji",
+  "Haiti",
+  "Panama",
+  "Belize",
+  "Bolivia",
+  "Ecuador",
+  "Uruguay",
+  "Paraguay",
+  "Venezuela",
+  "Guyana",
+  "Suriname",
+  "Vietnam",
+  "Thailand",
+  "Cambodia",
+  "Myanmar",
+  "Indonesia",
+  "Philippines",
+  "Singapore",
+  "Brunei",
+  "Taiwan",
+  "Afghanistan",
+  "Turkmenistan",
+  "Uzbekistan",
+  "Tajikistan",
+  "Kyrgyzstan",
+  "Saudi Arabia",
+  "Sudan",
+  "Ethiopia",
+  "Eritrea",
+  "Tanzania",
+  "Zambia",
+  "Zimbabwe",
+  "Botswana",
+  "Namibia",
+  "Angola",
+  "Mozambique",
+  "Madagascar",
+  "Mauritius",
+  "South Africa",
+  "Lesotho",
+  "Eswatini",
+  "Senegal",
+  "Liberia",
+  "Sierra Leone",
+  "New Zealand",
+  "Papua New Guinea",
+  "Sri Lanka",
+  "Bangladesh",
+  "Maldives",
+  "Jamaica",
+  "Bahamas",
+  "Barbados",
+  "Grenada",
+  "Dominica",
+  "Honduras",
+  "Guatemala",
+  "Nicaragua",
+  "El Salvador",
+  "Costa Rica"
+ ],
+ "prompts": [
+  {
+   "id": "eu-eu",
+   "cat": "facts",
+   "text": "Name a member of the European Union.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "wiki": "Portugal"
+    },
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Greece",
+     "aliases": [],
+     "wiki": "Greece"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Finland",
+     "aliases": [],
+     "wiki": "Finland"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ],
+     "wiki": "Republic of Ireland"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "wiki": "Estonia"
+    },
+    {
+     "name": "Cyprus",
+     "aliases": [],
+     "wiki": "Cyprus"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    }
+   ]
+  },
+  {
+   "id": "eu-euro",
+   "cat": "facts",
+   "text": "Name a country where the euro is the everyday currency.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "wiki": "Portugal"
+    },
+    {
+     "name": "Greece",
+     "aliases": [],
+     "wiki": "Greece"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Finland",
+     "aliases": [],
+     "wiki": "Finland"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ],
+     "wiki": "Republic of Ireland"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "wiki": "Estonia"
+    },
+    {
+     "name": "Cyprus",
+     "aliases": [],
+     "wiki": "Cyprus"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-euro-nonEU",
+   "cat": "facts",
+   "text": "Name a country that uses the euro but is not in the EU.",
+   "answers": [
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-eu-noeuro",
+   "cat": "facts",
+   "text": "Name an EU member that does not use the euro.",
+   "answers": [
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    }
+   ]
+  },
+  {
+   "id": "eu-nato",
+   "cat": "facts",
+   "text": "Name a European member of NATO.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "wiki": "Portugal"
+    },
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Greece",
+     "aliases": [],
+     "wiki": "Greece"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Finland",
+     "aliases": [],
+     "wiki": "Finland"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Albania",
+     "aliases": [],
+     "wiki": "Albania"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "wiki": "Estonia"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    }
+   ]
+  },
+  {
+   "id": "eu-nato-nonEU",
+   "cat": "facts",
+   "text": "Name a NATO member that is not in the EU.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Albania",
+     "aliases": [],
+     "wiki": "Albania"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    }
+   ]
+  },
+  {
+   "id": "eu-eu-nonNATO",
+   "cat": "facts",
+   "text": "Name an EU member that is not in NATO.",
+   "answers": [
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ],
+     "wiki": "Republic of Ireland"
+    },
+    {
+     "name": "Cyprus",
+     "aliases": [],
+     "wiki": "Cyprus"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    }
+   ]
+  },
+  {
+   "id": "eu-noeu",
+   "cat": "facts",
+   "text": "Name a European country that is not in the EU.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "Albania",
+     "aliases": [],
+     "wiki": "Albania"
+    },
+    {
+     "name": "Moldova",
+     "aliases": [],
+     "wiki": "Moldova"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-schengen-nonEU",
+   "cat": "facts",
+   "text": "Name a Schengen Area country that is not in the EU.",
+   "answers": [
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    }
+   ]
+  },
+  {
+   "id": "eu-landlocked",
+   "cat": "facts",
+   "text": "Name a landlocked European country.",
+   "answers": [
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Moldova",
+     "aliases": [],
+     "wiki": "Moldova"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-monarchy",
+   "cat": "facts",
+   "text": "Name a European country with a monarch as head of state.",
+   "answers": [
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-nordic",
+   "cat": "facts",
+   "text": "Name a Nordic country.",
+   "answers": [
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Finland",
+     "aliases": [],
+     "wiki": "Finland"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    }
+   ]
+  },
+  {
+   "id": "eu-ussr",
+   "cat": "facts",
+   "text": "Name a European country that was part of the Soviet Union.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Moldova",
+     "aliases": [],
+     "wiki": "Moldova"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "wiki": "Estonia"
+    }
+   ]
+  },
+  {
+   "id": "eu-yugo",
+   "cat": "facts",
+   "text": "Name a country that was part of Yugoslavia.",
+   "answers": [
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    }
+   ]
+  },
+  {
+   "id": "eu-island",
+   "cat": "facts",
+   "text": "Name a European island country.",
+   "answers": [
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ],
+     "wiki": "Republic of Ireland"
+    },
+    {
+     "name": "Cyprus",
+     "aliases": [],
+     "wiki": "Cyprus"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    }
+   ]
+  },
+  {
+   "id": "eu-big",
+   "cat": "facts",
+   "text": "Name a European country with more than 50 million people.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    }
+   ]
+  },
+  {
+   "id": "eu-small",
+   "cat": "facts",
+   "text": "Name a European country with fewer than 1 million people.",
+   "answers": [
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-med",
+   "cat": "facts",
+   "text": "Name a country with a coastline on the Mediterranean Sea (Adriatic and Aegean count).",
+   "answers": [
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Greece",
+     "aliases": [],
+     "wiki": "Greece"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "Cyprus",
+     "aliases": [],
+     "wiki": "Cyprus"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    }
+   ]
+  },
+  {
+   "id": "eu-adriatic",
+   "cat": "facts",
+   "text": "Name a country with a coastline on the Adriatic Sea.",
+   "answers": [
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    }
+   ]
+  },
+  {
+   "id": "eu-baltic",
+   "cat": "facts",
+   "text": "Name a country with a coastline on the Baltic Sea.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Finland",
+     "aliases": [],
+     "wiki": "Finland"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "wiki": "Estonia"
+    }
+   ]
+  },
+  {
+   "id": "eu-blacksea",
+   "cat": "facts",
+   "text": "Name a European country with a coastline on the Black Sea.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    }
+   ]
+  },
+  {
+   "id": "eu-northsea",
+   "cat": "facts",
+   "text": "Name a country with a coastline on the North Sea.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    }
+   ]
+  },
+  {
+   "id": "eu-danube",
+   "cat": "facts",
+   "text": "Name a country the Danube flows through or along.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Moldova",
+     "aliases": [],
+     "wiki": "Moldova"
+    }
+   ]
+  },
+  {
+   "id": "eu-rhine",
+   "cat": "facts",
+   "text": "Name a country the Rhine flows through or along.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    }
+   ]
+  },
+  {
+   "id": "eu-alps",
+   "cat": "facts",
+   "text": "Name a country with part of the Alps.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    }
+   ]
+  },
+  {
+   "id": "eu-danube-capital",
+   "cat": "facts",
+   "text": "Name a country whose capital sits on the Danube.",
+   "answers": [
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    }
+   ]
+  },
+  {
+   "id": "eu-cap-B",
+   "cat": "facts",
+   "text": "Name a European country whose capital starts with B.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    }
+   ]
+  },
+  {
+   "id": "eu-cap-V",
+   "cat": "facts",
+   "text": "Name a European country whose capital starts with V.",
+   "answers": [
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-cap-S",
+   "cat": "facts",
+   "text": "Name a European country whose capital starts with S.",
+   "answers": [
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    }
+   ]
+  },
+  {
+   "id": "eu-cap-M",
+   "cat": "facts",
+   "text": "Name a European country whose capital starts with M.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    }
+   ]
+  },
+  {
+   "id": "eu-cap-same",
+   "cat": "facts",
+   "text": "Name a European country whose capital has the same name as the country.",
+   "answers": [
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-notlargest",
+   "cat": "facts",
+   "text": "Name a European country whose capital is not its largest city.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    }
+   ]
+  },
+  {
+   "id": "eu-romance",
+   "cat": "facts",
+   "text": "Name a European country with a Romance language (French, Italian, Spanish...) as an official language.",
+   "answers": [
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "wiki": "Portugal"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Moldova",
+     "aliases": [],
+     "wiki": "Moldova"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-germanic",
+   "cat": "facts",
+   "text": "Name a European country with a Germanic language (German, English, Dutch, Swedish...) as an official language.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Ireland",
+     "aliases": [
+      "Republic of Ireland",
+      "Eire"
+     ],
+     "wiki": "Republic of Ireland"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    }
+   ]
+  },
+  {
+   "id": "eu-slavic",
+   "cat": "facts",
+   "text": "Name a country with a Slavic language as its main official language.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    }
+   ]
+  },
+  {
+   "id": "eu-cyrillic",
+   "cat": "facts",
+   "text": "Name a European country that officially uses the Cyrillic alphabet.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    }
+   ]
+  },
+  {
+   "id": "eu-nordiccross",
+   "cat": "facts",
+   "text": "Name a country whose flag has a Nordic (Scandinavian) cross.",
+   "answers": [
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Finland",
+     "aliases": [],
+     "wiki": "Finland"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Iceland",
+     "aliases": [],
+     "wiki": "Iceland"
+    }
+   ]
+  },
+  {
+   "id": "eu-redwhite",
+   "cat": "facts",
+   "text": "Name a European country whose flag is only red and white.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    },
+    {
+     "name": "Malta",
+     "aliases": [],
+     "wiki": "Malta"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    }
+   ]
+  },
+  {
+   "id": "eu-eagle",
+   "cat": "facts",
+   "text": "Name a European country whose flag shows a double-headed eagle.",
+   "answers": [
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    }
+   ]
+  },
+  {
+   "id": "eu-olympics",
+   "cat": "facts",
+   "text": "Name a European country that has hosted the Summer Olympics.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Sweden",
+     "aliases": [],
+     "wiki": "Sweden"
+    },
+    {
+     "name": "Greece",
+     "aliases": [],
+     "wiki": "Greece"
+    },
+    {
+     "name": "Finland",
+     "aliases": [],
+     "wiki": "Finland"
+    }
+   ]
+  },
+  {
+   "id": "eu-worldcup",
+   "cat": "facts",
+   "text": "Name a European country that has won the men's FIFA World Cup.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [
+      "West Germany"
+     ],
+     "wiki": "Germany"
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain",
+      "England"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-austria",
+   "cat": "borders",
+   "text": "Name a European country that borders Austria.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-belarus",
+   "cat": "borders",
+   "text": "Name a European country that borders Belarus.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-belgium",
+   "cat": "borders",
+   "text": "Name a European country that borders Belgium.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-bulgaria",
+   "cat": "borders",
+   "text": "Name a European country that borders Bulgaria.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Greece",
+     "aliases": [],
+     "wiki": "Greece"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-croatia",
+   "cat": "borders",
+   "text": "Name a European country that borders Croatia.",
+   "answers": [
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-czech-republic",
+   "cat": "borders",
+   "text": "Name a European country that borders Czechia.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-france",
+   "cat": "borders",
+   "text": "Name a European country that borders France.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "wiki": "Spain"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "wiki": "Monaco"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-germany",
+   "cat": "borders",
+   "text": "Name a European country that borders Germany.",
+   "answers": [
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [
+      "Holland",
+      "The Netherlands"
+     ],
+     "wiki": "Netherlands"
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "wiki": "Belgium"
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Denmark",
+     "aliases": [],
+     "wiki": "Denmark"
+    },
+    {
+     "name": "Luxembourg",
+     "aliases": [],
+     "wiki": "Luxembourg"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-greece",
+   "cat": "borders",
+   "text": "Name a European country that borders Greece.",
+   "answers": [
+    {
+     "name": "Turkey",
+     "aliases": [
+      "Turkiye",
+      "Türkiye"
+     ],
+     "wiki": "Turkey"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Albania",
+     "aliases": [],
+     "wiki": "Albania"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-hungary",
+   "cat": "borders",
+   "text": "Name a European country that borders Hungary.",
+   "answers": [
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-italy",
+   "cat": "borders",
+   "text": "Name a European country that borders Italy.",
+   "answers": [
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Switzerland",
+     "aliases": [],
+     "wiki": "Switzerland"
+    },
+    {
+     "name": "Slovenia",
+     "aliases": [],
+     "wiki": "Slovenia"
+    },
+    {
+     "name": "San Marino",
+     "aliases": [],
+     "wiki": "San Marino"
+    },
+    {
+     "name": "Vatican City",
+     "aliases": [
+      "Vatican",
+      "Holy See",
+      "Vatican City State"
+     ],
+     "wiki": "Vatican City"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-latvia",
+   "cat": "borders",
+   "text": "Name a European country that borders Latvia.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "wiki": "Estonia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-lithuania",
+   "cat": "borders",
+   "text": "Name a European country that borders Lithuania.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-montenegro",
+   "cat": "borders",
+   "text": "Name a European country that borders Montenegro.",
+   "answers": [
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "Albania",
+     "aliases": [],
+     "wiki": "Albania"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-north-macedonia",
+   "cat": "borders",
+   "text": "Name a European country that borders North Macedonia.",
+   "answers": [
+    {
+     "name": "Greece",
+     "aliases": [],
+     "wiki": "Greece"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Albania",
+     "aliases": [],
+     "wiki": "Albania"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-poland",
+   "cat": "borders",
+   "text": "Name a European country that borders Poland.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-romania",
+   "cat": "borders",
+   "text": "Name a European country that borders Romania.",
+   "answers": [
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Serbia",
+     "aliases": [],
+     "wiki": "Serbia"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Moldova",
+     "aliases": [],
+     "wiki": "Moldova"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-russia",
+   "cat": "borders",
+   "text": "Name a European country that borders Russia.",
+   "answers": [
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Finland",
+     "aliases": [],
+     "wiki": "Finland"
+    },
+    {
+     "name": "Norway",
+     "aliases": [],
+     "wiki": "Norway"
+    },
+    {
+     "name": "Lithuania",
+     "aliases": [],
+     "wiki": "Lithuania"
+    },
+    {
+     "name": "Latvia",
+     "aliases": [],
+     "wiki": "Latvia"
+    },
+    {
+     "name": "Estonia",
+     "aliases": [],
+     "wiki": "Estonia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-serbia",
+   "cat": "borders",
+   "text": "Name a European country that borders Serbia.",
+   "answers": [
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Bulgaria",
+     "aliases": [],
+     "wiki": "Bulgaria"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "aliases": [
+      "Bosnia",
+      "BiH",
+      "Bosnia Herzegovina"
+     ],
+     "wiki": "Bosnia and Herzegovina"
+    },
+    {
+     "name": "North Macedonia",
+     "aliases": [
+      "Macedonia"
+     ],
+     "wiki": "North Macedonia"
+    },
+    {
+     "name": "Montenegro",
+     "aliases": [],
+     "wiki": "Montenegro"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-slovakia",
+   "cat": "borders",
+   "text": "Name a European country that borders Slovakia.",
+   "answers": [
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Ukraine",
+     "aliases": [],
+     "wiki": "Ukraine"
+    },
+    {
+     "name": "Czech Republic",
+     "aliases": [
+      "Czechia"
+     ],
+     "wiki": "Czech Republic"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-slovenia",
+   "cat": "borders",
+   "text": "Name a European country that borders Slovenia.",
+   "answers": [
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Croatia",
+     "aliases": [],
+     "wiki": "Croatia"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-spain",
+   "cat": "borders",
+   "text": "Name a European country that borders Spain.",
+   "answers": [
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain"
+     ],
+     "wiki": "United Kingdom"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Portugal",
+     "aliases": [],
+     "wiki": "Portugal"
+    },
+    {
+     "name": "Andorra",
+     "aliases": [],
+     "wiki": "Andorra"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-switzerland",
+   "cat": "borders",
+   "text": "Name a European country that borders Switzerland.",
+   "answers": [
+    {
+     "name": "Germany",
+     "aliases": [],
+     "wiki": "Germany"
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "wiki": "France"
+    },
+    {
+     "name": "Italy",
+     "aliases": [],
+     "wiki": "Italy"
+    },
+    {
+     "name": "Austria",
+     "aliases": [],
+     "wiki": "Austria"
+    },
+    {
+     "name": "Liechtenstein",
+     "aliases": [],
+     "wiki": "Liechtenstein"
+    }
+   ]
+  },
+  {
+   "id": "eu-borders-ukraine",
+   "cat": "borders",
+   "text": "Name a European country that borders Ukraine.",
+   "answers": [
+    {
+     "name": "Russia",
+     "aliases": [
+      "Russian Federation"
+     ],
+     "wiki": "Russia"
+    },
+    {
+     "name": "Poland",
+     "aliases": [],
+     "wiki": "Poland"
+    },
+    {
+     "name": "Romania",
+     "aliases": [],
+     "wiki": "Romania"
+    },
+    {
+     "name": "Hungary",
+     "aliases": [],
+     "wiki": "Hungary"
+    },
+    {
+     "name": "Belarus",
+     "aliases": [],
+     "wiki": "Belarus"
+    },
+    {
+     "name": "Slovakia",
+     "aliases": [],
+     "wiki": "Slovakia"
+    },
+    {
+     "name": "Moldova",
+     "aliases": [],
+     "wiki": "Moldova"
+    }
+   ]
+  }
+ ]
+}

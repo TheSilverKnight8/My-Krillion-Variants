@@ -1,0 +1,4380 @@
+{
+ "game": "starwars",
+ "note": "Canon and Legends. Answers listed most-guessed first (model-estimated); no pageview proxy (Wikipedia covers few of these).",
+ "vocab": [
+  "Star Wars",
+  "Lightsaber",
+  "The Force",
+  "Darth",
+  "Clone",
+  "Stormtrooper"
+ ],
+ "prompts": [
+  {
+   "id": "sw-jedi",
+   "text": "Name a Jedi (canon or Legends).",
+   "answers": [
+    {
+     "name": "Luke Skywalker",
+     "tier": 0,
+     "aliases": [
+      "Luke"
+     ]
+    },
+    {
+     "name": "Obi-Wan Kenobi",
+     "tier": 0,
+     "aliases": [
+      "Obi-Wan",
+      "Obi Wan",
+      "Ben Kenobi",
+      "Kenobi"
+     ]
+    },
+    {
+     "name": "Yoda",
+     "tier": 0
+    },
+    {
+     "name": "Anakin Skywalker",
+     "tier": 0,
+     "aliases": [
+      "Anakin"
+     ]
+    },
+    {
+     "name": "Qui-Gon Jinn",
+     "tier": 0,
+     "aliases": [
+      "Qui-Gon",
+      "Qui Gon"
+     ]
+    },
+    {
+     "name": "Mace Windu",
+     "tier": 0,
+     "aliases": [
+      "Windu"
+     ]
+    },
+    {
+     "name": "Ahsoka Tano",
+     "tier": 0,
+     "aliases": [
+      "Ahsoka"
+     ]
+    },
+    {
+     "name": "Rey",
+     "tier": 0,
+     "aliases": [
+      "Rey Skywalker"
+     ]
+    },
+    {
+     "name": "Kit Fisto",
+     "tier": 0
+    },
+    {
+     "name": "Plo Koon",
+     "tier": 1
+    },
+    {
+     "name": "Ki-Adi-Mundi",
+     "tier": 1
+    },
+    {
+     "name": "Aayla Secura",
+     "tier": 1
+    },
+    {
+     "name": "Luminara Unduli",
+     "tier": 1
+    },
+    {
+     "name": "Barriss Offee",
+     "tier": 1
+    },
+    {
+     "name": "Shaak Ti",
+     "tier": 1
+    },
+    {
+     "name": "Kanan Jarrus",
+     "tier": 1,
+     "aliases": [
+      "Kanan",
+      "Caleb Dume"
+     ]
+    },
+    {
+     "name": "Ezra Bridger",
+     "tier": 1,
+     "aliases": [
+      "Ezra"
+     ]
+    },
+    {
+     "name": "Cal Kestis",
+     "tier": 1,
+     "aliases": [
+      "Cal"
+     ]
+    },
+    {
+     "name": "Cere Junda",
+     "tier": 2
+    },
+    {
+     "name": "Eeth Koth",
+     "tier": 2
+    },
+    {
+     "name": "Saesee Tiin",
+     "tier": 2
+    },
+    {
+     "name": "Agen Kolar",
+     "tier": 2
+    },
+    {
+     "name": "Depa Billaba",
+     "tier": 2
+    },
+    {
+     "name": "Yaddle",
+     "tier": 2
+    },
+    {
+     "name": "Count Dooku",
+     "tier": 2,
+     "aliases": [
+      "Dooku"
+     ]
+    },
+    {
+     "name": "Jocasta Nu",
+     "tier": 2
+    },
+    {
+     "name": "Quinlan Vos",
+     "tier": 2
+    },
+    {
+     "name": "Kyle Katarn",
+     "tier": 2
+    },
+    {
+     "name": "Mara Jade",
+     "tier": 2,
+     "aliases": [
+      "Mara Jade Skywalker"
+     ]
+    },
+    {
+     "name": "Corran Horn",
+     "tier": 2
+    },
+    {
+     "name": "Jacen Solo",
+     "tier": 2
+    },
+    {
+     "name": "Jaina Solo",
+     "tier": 2
+    },
+    {
+     "name": "Anakin Solo",
+     "tier": 2
+    },
+    {
+     "name": "Kyp Durron",
+     "tier": 2
+    },
+    {
+     "name": "Revan",
+     "tier": 2
+    },
+    {
+     "name": "Bastila Shan",
+     "tier": 3
+    },
+    {
+     "name": "Nomi Sunrider",
+     "tier": 3
+    },
+    {
+     "name": "Ulic Qel-Droma",
+     "tier": 3
+    },
+    {
+     "name": "Grogu",
+     "tier": 3,
+     "aliases": [
+      "Baby Yoda",
+      "Din Grogu"
+     ]
+    },
+    {
+     "name": "Ben Solo",
+     "tier": 3
+    },
+    {
+     "name": "Leia Organa",
+     "tier": 3,
+     "aliases": [
+      "Leia",
+      "Princess Leia"
+     ]
+    },
+    {
+     "name": "Sol",
+     "tier": 3,
+     "aliases": [
+      "Master Sol"
+     ]
+    },
+    {
+     "name": "Indara",
+     "tier": 3
+    },
+    {
+     "name": "Osha Aniseya",
+     "tier": 3,
+     "aliases": [
+      "Osha"
+     ]
+    },
+    {
+     "name": "Vernestra Rwoh",
+     "tier": 3
+    },
+    {
+     "name": "Avar Kriss",
+     "tier": 3
+    },
+    {
+     "name": "Stellan Gios",
+     "tier": 3
+    },
+    {
+     "name": "Oppo Rancisis",
+     "tier": 3
+    },
+    {
+     "name": "Even Piell",
+     "tier": 3
+    },
+    {
+     "name": "Adi Gallia",
+     "tier": 3
+    },
+    {
+     "name": "Stass Allie",
+     "tier": 3
+    },
+    {
+     "name": "Coleman Kcaj",
+     "tier": 3
+    },
+    {
+     "name": "Pong Krell",
+     "tier": 4
+    },
+    {
+     "name": "Tera Sinube",
+     "tier": 4
+    },
+    {
+     "name": "Cin Drallig",
+     "tier": 4
+    },
+    {
+     "name": "Dass Jennir",
+     "tier": 4
+    },
+    {
+     "name": "Kreia",
+     "tier": 4
+    },
+    {
+     "name": "Jolee Bindo",
+     "tier": 4
+    },
+    {
+     "name": "Juhani",
+     "tier": 4
+    },
+    {
+     "name": "Zayne Carrick",
+     "tier": 4
+    },
+    {
+     "name": "Cade Skywalker",
+     "tier": 4
+    },
+    {
+     "name": "Ben Skywalker",
+     "tier": 4
+    },
+    {
+     "name": "Vima Sunrider",
+     "tier": 4
+    },
+    {
+     "name": "Arca Jeth",
+     "tier": 4
+    },
+    {
+     "name": "Vodo-Siosk Baas",
+     "tier": 4
+    },
+    {
+     "name": "Tsui Choi",
+     "tier": 4
+    },
+    {
+     "name": "Ferus Olin",
+     "tier": 4
+    },
+    {
+     "name": "Kam Solusar",
+     "tier": 4
+    },
+    {
+     "name": "Tionne Solusar",
+     "tier": 4,
+     "aliases": [
+      "Tionne"
+     ]
+    },
+    {
+     "name": "Cilghal",
+     "tier": 4
+    },
+    {
+     "name": "Rahm Kota",
+     "tier": 5
+    },
+    {
+     "name": "Trilla Suduri",
+     "tier": 5
+    },
+    {
+     "name": "Taron Malicos",
+     "tier": 5
+    },
+    {
+     "name": "Eno Cordova",
+     "tier": 5
+    },
+    {
+     "name": "Bode Akuna",
+     "tier": 5
+    },
+    {
+     "name": "Keeve Trennis",
+     "tier": 5
+    },
+    {
+     "name": "Reath Silas",
+     "tier": 5
+    },
+    {
+     "name": "Elzar Mann",
+     "tier": 5
+    },
+    {
+     "name": "Porter Engle",
+     "tier": 5
+    },
+    {
+     "name": "Sskeer",
+     "tier": 5
+    },
+    {
+     "name": "Ky Narec",
+     "tier": 5
+    }
+   ],
+   "cat": "characters"
+  },
+  {
+   "id": "sw-sith",
+   "text": "Name a Sith (canon or Legends).",
+   "answers": [
+    {
+     "name": "Darth Vader",
+     "tier": 0,
+     "aliases": [
+      "Vader"
+     ]
+    },
+    {
+     "name": "Darth Sidious",
+     "tier": 0,
+     "aliases": [
+      "Sidious",
+      "Palpatine",
+      "Emperor Palpatine",
+      "Sheev Palpatine",
+      "The Emperor"
+     ]
+    },
+    {
+     "name": "Darth Maul",
+     "tier": 0,
+     "aliases": [
+      "Maul"
+     ]
+    },
+    {
+     "name": "Count Dooku",
+     "tier": 0,
+     "aliases": [
+      "Darth Tyranus",
+      "Dooku",
+      "Tyranus"
+     ]
+    },
+    {
+     "name": "Darth Plagueis",
+     "tier": 0,
+     "aliases": [
+      "Plagueis"
+     ]
+    },
+    {
+     "name": "Darth Bane",
+     "tier": 0,
+     "aliases": [
+      "Bane"
+     ]
+    },
+    {
+     "name": "Darth Revan",
+     "tier": 1,
+     "aliases": [
+      "Revan"
+     ]
+    },
+    {
+     "name": "Darth Malak",
+     "tier": 1,
+     "aliases": [
+      "Malak"
+     ]
+    },
+    {
+     "name": "Darth Nihilus",
+     "tier": 1,
+     "aliases": [
+      "Nihilus"
+     ]
+    },
+    {
+     "name": "Darth Sion",
+     "tier": 1,
+     "aliases": [
+      "Sion"
+     ]
+    },
+    {
+     "name": "Darth Traya",
+     "tier": 1,
+     "aliases": [
+      "Traya",
+      "Kreia"
+     ]
+    },
+    {
+     "name": "Darth Zannah",
+     "tier": 1,
+     "aliases": [
+      "Zannah"
+     ]
+    },
+    {
+     "name": "Exar Kun",
+     "tier": 2
+    },
+    {
+     "name": "Marka Ragnos",
+     "tier": 2
+    },
+    {
+     "name": "Naga Sadow",
+     "tier": 2
+    },
+    {
+     "name": "Freedon Nadd",
+     "tier": 2
+    },
+    {
+     "name": "Darth Krayt",
+     "tier": 2,
+     "aliases": [
+      "Krayt"
+     ]
+    },
+    {
+     "name": "Darth Caedus",
+     "tier": 2,
+     "aliases": [
+      "Caedus"
+     ]
+    },
+    {
+     "name": "Darth Talon",
+     "tier": 2,
+     "aliases": [
+      "Talon"
+     ]
+    },
+    {
+     "name": "Darth Andeddu",
+     "tier": 2
+    },
+    {
+     "name": "Darth Malgus",
+     "tier": 2,
+     "aliases": [
+      "Malgus"
+     ]
+    },
+    {
+     "name": "Vitiate",
+     "tier": 2,
+     "aliases": [
+      "Valkorion",
+      "Sith Emperor"
+     ]
+    },
+    {
+     "name": "Darth Desolous",
+     "tier": 3
+    },
+    {
+     "name": "Darth Phobos",
+     "tier": 3
+    },
+    {
+     "name": "Darth Maladi",
+     "tier": 3
+    },
+    {
+     "name": "Darth Wyyrlok",
+     "tier": 3
+    },
+    {
+     "name": "Darth Nihl",
+     "tier": 3
+    },
+    {
+     "name": "Darth Cognus",
+     "tier": 3
+    },
+    {
+     "name": "Darth Gravid",
+     "tier": 3
+    },
+    {
+     "name": "Darth Tenebrous",
+     "tier": 3
+    },
+    {
+     "name": "Darth Ruyn",
+     "tier": 3
+    },
+    {
+     "name": "Darth Momin",
+     "tier": 3
+    },
+    {
+     "name": "Savage Opress",
+     "tier": 3
+    },
+    {
+     "name": "Asajj Ventress",
+     "tier": 4,
+     "aliases": [
+      "Ventress"
+     ]
+    },
+    {
+     "name": "Starkiller",
+     "tier": 4,
+     "aliases": [
+      "Galen Marek",
+      "Darth Starkiller"
+     ]
+    },
+    {
+     "name": "Lumiya",
+     "tier": 4
+    },
+    {
+     "name": "Darth Atrius",
+     "tier": 4
+    },
+    {
+     "name": "Darth Rivan",
+     "tier": 4
+    },
+    {
+     "name": "Darth Scabrous",
+     "tier": 4
+    },
+    {
+     "name": "Darth Millennial",
+     "tier": 4
+    },
+    {
+     "name": "Darth Zash",
+     "tier": 4
+    },
+    {
+     "name": "Darth Baras",
+     "tier": 4
+    },
+    {
+     "name": "Darth Marr",
+     "tier": 4
+    },
+    {
+     "name": "Darth Jadus",
+     "tier": 4
+    },
+    {
+     "name": "Darth Thanaton",
+     "tier": 5
+    },
+    {
+     "name": "Darth Angral",
+     "tier": 5
+    },
+    {
+     "name": "Ajunta Pall",
+     "tier": 5
+    },
+    {
+     "name": "XoXaan",
+     "tier": 5
+    },
+    {
+     "name": "Tulak Hord",
+     "tier": 5
+    },
+    {
+     "name": "Lord Kaan",
+     "tier": 5,
+     "aliases": [
+      "Skere Kaan"
+     ]
+    },
+    {
+     "name": "Darth Ruin",
+     "tier": 5
+    }
+   ],
+   "cat": "characters"
+  },
+  {
+   "id": "sw-planet",
+   "text": "Name a planet or moon in Star Wars.",
+   "answers": [
+    {
+     "name": "Tatooine",
+     "tier": 0
+    },
+    {
+     "name": "Hoth",
+     "tier": 0
+    },
+    {
+     "name": "Endor",
+     "tier": 0,
+     "aliases": [
+      "Forest Moon of Endor"
+     ]
+    },
+    {
+     "name": "Naboo",
+     "tier": 0
+    },
+    {
+     "name": "Coruscant",
+     "tier": 0
+    },
+    {
+     "name": "Dagobah",
+     "tier": 0
+    },
+    {
+     "name": "Alderaan",
+     "tier": 0
+    },
+    {
+     "name": "Bespin",
+     "tier": 0
+    },
+    {
+     "name": "Kashyyyk",
+     "tier": 0
+    },
+    {
+     "name": "Mustafar",
+     "tier": 0
+    },
+    {
+     "name": "Kamino",
+     "tier": 0
+    },
+    {
+     "name": "Geonosis",
+     "tier": 0
+    },
+    {
+     "name": "Jakku",
+     "tier": 0
+    },
+    {
+     "name": "Yavin 4",
+     "tier": 1,
+     "aliases": [
+      "Yavin IV",
+      "Yavin"
+     ]
+    },
+    {
+     "name": "Mandalore",
+     "tier": 1
+    },
+    {
+     "name": "Lothal",
+     "tier": 1
+    },
+    {
+     "name": "Utapau",
+     "tier": 1
+    },
+    {
+     "name": "Felucia",
+     "tier": 1
+    },
+    {
+     "name": "Mygeeto",
+     "tier": 1
+    },
+    {
+     "name": "Saleucami",
+     "tier": 1
+    },
+    {
+     "name": "Cato Neimoidia",
+     "tier": 1
+    },
+    {
+     "name": "Dantooine",
+     "tier": 1
+    },
+    {
+     "name": "Scarif",
+     "tier": 1
+    },
+    {
+     "name": "Jedha",
+     "tier": 1
+    },
+    {
+     "name": "Exegol",
+     "tier": 1
+    },
+    {
+     "name": "Crait",
+     "tier": 1
+    },
+    {
+     "name": "Starkiller Base",
+     "tier": 1,
+     "aliases": [
+      "Ilum"
+     ]
+    },
+    {
+     "name": "Takodana",
+     "tier": 2
+    },
+    {
+     "name": "D'Qar",
+     "tier": 2
+    },
+    {
+     "name": "Ahch-To",
+     "tier": 2
+    },
+    {
+     "name": "Cantonica",
+     "tier": 2,
+     "aliases": [
+      "Canto Bight"
+     ]
+    },
+    {
+     "name": "Ryloth",
+     "tier": 2
+    },
+    {
+     "name": "Dathomir",
+     "tier": 2
+    },
+    {
+     "name": "Kessel",
+     "tier": 2
+    },
+    {
+     "name": "Corellia",
+     "tier": 2
+    },
+    {
+     "name": "Mon Cala",
+     "tier": 2,
+     "aliases": [
+      "Dac"
+     ]
+    },
+    {
+     "name": "Christophsis",
+     "tier": 2
+    },
+    {
+     "name": "Umbara",
+     "tier": 2
+    },
+    {
+     "name": "Ord Mantell",
+     "tier": 2
+    },
+    {
+     "name": "Bogano",
+     "tier": 2
+    },
+    {
+     "name": "Zeffo",
+     "tier": 2
+    },
+    {
+     "name": "Nevarro",
+     "tier": 2
+    },
+    {
+     "name": "Sorgan",
+     "tier": 2
+    },
+    {
+     "name": "Arvala-7",
+     "tier": 2
+    },
+    {
+     "name": "Trask",
+     "tier": 2
+    },
+    {
+     "name": "Tython",
+     "tier": 2
+    },
+    {
+     "name": "Korriban",
+     "tier": 2,
+     "aliases": [
+      "Moraband"
+     ]
+    },
+    {
+     "name": "Malachor",
+     "tier": 2
+    },
+    {
+     "name": "Lah'mu",
+     "tier": 2
+    },
+    {
+     "name": "Eadu",
+     "tier": 2
+    },
+    {
+     "name": "Wobani",
+     "tier": 2
+    },
+    {
+     "name": "Savareen",
+     "tier": 3
+    },
+    {
+     "name": "Vandor",
+     "tier": 3
+    },
+    {
+     "name": "Pasaana",
+     "tier": 3
+    },
+    {
+     "name": "Kijimi",
+     "tier": 3
+    },
+    {
+     "name": "Kef Bir",
+     "tier": 3
+    },
+    {
+     "name": "Ajan Kloss",
+     "tier": 3
+    },
+    {
+     "name": "Batuu",
+     "tier": 3
+    },
+    {
+     "name": "Bracca",
+     "tier": 3
+    },
+    {
+     "name": "Atollon",
+     "tier": 3
+    },
+    {
+     "name": "Ferrix",
+     "tier": 3
+    },
+    {
+     "name": "Aldhani",
+     "tier": 3
+    },
+    {
+     "name": "Morlana One",
+     "tier": 3
+    },
+    {
+     "name": "Niamos",
+     "tier": 3
+    },
+    {
+     "name": "Narkina 5",
+     "tier": 3
+    },
+    {
+     "name": "Mina-Rau",
+     "tier": 3
+    },
+    {
+     "name": "Kenari",
+     "tier": 3
+    },
+    {
+     "name": "Ghorman",
+     "tier": 3
+    },
+    {
+     "name": "Rattatak",
+     "tier": 3
+    },
+    {
+     "name": "Dxun",
+     "tier": 3
+    },
+    {
+     "name": "Onderon",
+     "tier": 3
+    },
+    {
+     "name": "Taris",
+     "tier": 3
+    },
+    {
+     "name": "Manaan",
+     "tier": 3
+    },
+    {
+     "name": "Telos",
+     "tier": 3
+    },
+    {
+     "name": "Nar Shaddaa",
+     "tier": 3
+    },
+    {
+     "name": "Nal Hutta",
+     "tier": 3
+    },
+    {
+     "name": "Bakura",
+     "tier": 3
+    },
+    {
+     "name": "Byss",
+     "tier": 3
+    },
+    {
+     "name": "Wayland",
+     "tier": 4
+    },
+    {
+     "name": "Myrkr",
+     "tier": 4
+    },
+    {
+     "name": "Thyferra",
+     "tier": 4
+    },
+    {
+     "name": "Kuat",
+     "tier": 4
+    },
+    {
+     "name": "Fondor",
+     "tier": 4
+    },
+    {
+     "name": "Bothawui",
+     "tier": 4
+    },
+    {
+     "name": "Sullust",
+     "tier": 4
+    },
+    {
+     "name": "Rodia",
+     "tier": 4
+    },
+    {
+     "name": "Kalee",
+     "tier": 4
+    },
+    {
+     "name": "Zonama Sekot",
+     "tier": 4
+    },
+    {
+     "name": "Hapes",
+     "tier": 4
+    },
+    {
+     "name": "Ithor",
+     "tier": 4
+    },
+    {
+     "name": "Polis Massa",
+     "tier": 4
+    },
+    {
+     "name": "Florrum",
+     "tier": 4
+    },
+    {
+     "name": "Jabiim",
+     "tier": 4
+    },
+    {
+     "name": "Rhen Var",
+     "tier": 4
+    },
+    {
+     "name": "Koboh",
+     "tier": 4
+    },
+    {
+     "name": "Jedha City",
+     "tier": 4
+    },
+    {
+     "name": "Peridea",
+     "tier": 4
+    },
+    {
+     "name": "Seatos",
+     "tier": 4
+    },
+    {
+     "name": "Corvus",
+     "tier": 4
+    },
+    {
+     "name": "Tanalorr",
+     "tier": 4
+    },
+    {
+     "name": "Morak",
+     "tier": 4
+    },
+    {
+     "name": "Plazir-15",
+     "tier": 4
+    },
+    {
+     "name": "Glavis",
+     "tier": 4
+    },
+    {
+     "name": "Abafar",
+     "tier": 4
+    },
+    {
+     "name": "Mortis",
+     "tier": 4
+    },
+    {
+     "name": "Zygerria",
+     "tier": 5
+    },
+    {
+     "name": "Rishi",
+     "tier": 5
+    },
+    {
+     "name": "Lola Sayu",
+     "tier": 5
+    },
+    {
+     "name": "Vanqor",
+     "tier": 5
+    },
+    {
+     "name": "Raxus",
+     "tier": 5
+    },
+    {
+     "name": "Serenno",
+     "tier": 5
+    },
+    {
+     "name": "Toydaria",
+     "tier": 5
+    },
+    {
+     "name": "Iego",
+     "tier": 5
+    },
+    {
+     "name": "Ansion",
+     "tier": 5
+    },
+    {
+     "name": "Cerea",
+     "tier": 5
+    },
+    {
+     "name": "Shili",
+     "tier": 5
+    },
+    {
+     "name": "Iridonia",
+     "tier": 5
+    },
+    {
+     "name": "Chandrila",
+     "tier": 5
+    },
+    {
+     "name": "Hosnian Prime",
+     "tier": 5
+    },
+    {
+     "name": "Mimban",
+     "tier": 5
+    },
+    {
+     "name": "Numidian Prime",
+     "tier": 5
+    }
+   ],
+   "cat": "planets"
+  },
+  {
+   "id": "sw-species",
+   "text": "Name an alien species in Star Wars.",
+   "answers": [
+    {
+     "name": "Wookiee",
+     "tier": 0,
+     "aliases": [
+      "Wookie",
+      "Wookiees"
+     ]
+    },
+    {
+     "name": "Ewok",
+     "tier": 0,
+     "aliases": [
+      "Ewoks"
+     ]
+    },
+    {
+     "name": "Hutt",
+     "tier": 0,
+     "aliases": [
+      "Hutts"
+     ]
+    },
+    {
+     "name": "Rodian",
+     "tier": 0
+    },
+    {
+     "name": "Twi'lek",
+     "tier": 0,
+     "aliases": [
+      "Twilek"
+     ]
+    },
+    {
+     "name": "Tusken Raider",
+     "tier": 0,
+     "aliases": [
+      "Tusken",
+      "Sand People"
+     ]
+    },
+    {
+     "name": "Gungan",
+     "tier": 0
+    },
+    {
+     "name": "Mon Calamari",
+     "tier": 0,
+     "aliases": [
+      "Mon Cala"
+     ]
+    },
+    {
+     "name": "Sullustan",
+     "tier": 0
+    },
+    {
+     "name": "Bothan",
+     "tier": 0
+    },
+    {
+     "name": "Trandoshan",
+     "tier": 1
+    },
+    {
+     "name": "Togruta",
+     "tier": 1
+    },
+    {
+     "name": "Zabrak",
+     "tier": 1
+    },
+    {
+     "name": "Chiss",
+     "tier": 1
+    },
+    {
+     "name": "Gamorrean",
+     "tier": 1
+    },
+    {
+     "name": "Ithorian",
+     "tier": 1,
+     "aliases": [
+      "Hammerhead"
+     ]
+    },
+    {
+     "name": "Kel Dor",
+     "tier": 1
+    },
+    {
+     "name": "Nautolan",
+     "tier": 1
+    },
+    {
+     "name": "Duros",
+     "tier": 1
+    },
+    {
+     "name": "Geonosian",
+     "tier": 1
+    },
+    {
+     "name": "Kaminoan",
+     "tier": 1
+    },
+    {
+     "name": "Neimoidian",
+     "tier": 2
+    },
+    {
+     "name": "Toydarian",
+     "tier": 2
+    },
+    {
+     "name": "Dug",
+     "tier": 2
+    },
+    {
+     "name": "Weequay",
+     "tier": 2
+    },
+    {
+     "name": "Ugnaught",
+     "tier": 2
+    },
+    {
+     "name": "Lasat",
+     "tier": 2
+    },
+    {
+     "name": "Pau'an",
+     "tier": 2
+    },
+    {
+     "name": "Utai",
+     "tier": 2
+    },
+    {
+     "name": "Besalisk",
+     "tier": 2
+    },
+    {
+     "name": "Cerean",
+     "tier": 2
+    },
+    {
+     "name": "Iktotchi",
+     "tier": 2
+    },
+    {
+     "name": "Quarren",
+     "tier": 2
+    },
+    {
+     "name": "Mirialan",
+     "tier": 2
+    },
+    {
+     "name": "Clawdite",
+     "tier": 2
+    },
+    {
+     "name": "Zygerrian",
+     "tier": 2
+    },
+    {
+     "name": "Kaleesh",
+     "tier": 2
+    },
+    {
+     "name": "Aqualish",
+     "tier": 2
+    },
+    {
+     "name": "Abednedo",
+     "tier": 2
+    },
+    {
+     "name": "Talz",
+     "tier": 3
+    },
+    {
+     "name": "Gran",
+     "tier": 3
+    },
+    {
+     "name": "Ortolan",
+     "tier": 3
+    },
+    {
+     "name": "Aleena",
+     "tier": 3
+    },
+    {
+     "name": "Gotal",
+     "tier": 3
+    },
+    {
+     "name": "Devaronian",
+     "tier": 3
+    },
+    {
+     "name": "Nikto",
+     "tier": 3
+    },
+    {
+     "name": "Skakoan",
+     "tier": 3
+    },
+    {
+     "name": "Muun",
+     "tier": 3
+    },
+    {
+     "name": "Umbaran",
+     "tier": 3
+    },
+    {
+     "name": "Lurmen",
+     "tier": 3
+    },
+    {
+     "name": "Anzellan",
+     "tier": 3
+    },
+    {
+     "name": "Dathomirian",
+     "tier": 3
+    },
+    {
+     "name": "Kyuzo",
+     "tier": 3
+    },
+    {
+     "name": "Ongree",
+     "tier": 3
+    },
+    {
+     "name": "Selkath",
+     "tier": 3
+    },
+    {
+     "name": "Yuuzhan Vong",
+     "tier": 3
+    },
+    {
+     "name": "Ssi-ruuk",
+     "tier": 3
+    },
+    {
+     "name": "Noghri",
+     "tier": 3
+    },
+    {
+     "name": "Barabel",
+     "tier": 3
+    },
+    {
+     "name": "Yevetha",
+     "tier": 4
+    },
+    {
+     "name": "Vratix",
+     "tier": 4
+    },
+    {
+     "name": "Kubaz",
+     "tier": 4
+    },
+    {
+     "name": "Pyke",
+     "tier": 4
+    },
+    {
+     "name": "Mustafarian",
+     "tier": 4
+    },
+    {
+     "name": "Grindalid",
+     "tier": 4
+    },
+    {
+     "name": "Mythrol",
+     "tier": 4
+    },
+    {
+     "name": "Anomid",
+     "tier": 4
+    },
+    {
+     "name": "Arcona",
+     "tier": 4
+    },
+    {
+     "name": "Bith",
+     "tier": 4
+    },
+    {
+     "name": "Chadra-Fan",
+     "tier": 4
+    },
+    {
+     "name": "Dowutin",
+     "tier": 4
+    },
+    {
+     "name": "Drall",
+     "tier": 4
+    },
+    {
+     "name": "Falleen",
+     "tier": 4
+    },
+    {
+     "name": "Givin",
+     "tier": 4
+    },
+    {
+     "name": "Herglic",
+     "tier": 4
+    },
+    {
+     "name": "Kowakian monkey-lizard",
+     "tier": 4
+    },
+    {
+     "name": "Lannik",
+     "tier": 4
+    },
+    {
+     "name": "Melitto",
+     "tier": 4
+    },
+    {
+     "name": "Nosaurian",
+     "tier": 4
+    },
+    {
+     "name": "Ovissian",
+     "tier": 4
+    },
+    {
+     "name": "Patrolian",
+     "tier": 5
+    },
+    {
+     "name": "Quermian",
+     "tier": 5
+    },
+    {
+     "name": "Rakata",
+     "tier": 5
+    },
+    {
+     "name": "Shistavanen",
+     "tier": 5
+    },
+    {
+     "name": "Snivvian",
+     "tier": 5
+    },
+    {
+     "name": "Sakiyan",
+     "tier": 5
+    },
+    {
+     "name": "Tognath",
+     "tier": 5
+    },
+    {
+     "name": "Trianii",
+     "tier": 5
+    },
+    {
+     "name": "Vurk",
+     "tier": 5
+    },
+    {
+     "name": "Xexto",
+     "tier": 5
+    },
+    {
+     "name": "Yarkora",
+     "tier": 5
+    },
+    {
+     "name": "Zeltron",
+     "tier": 5
+    }
+   ],
+   "cat": "races"
+  },
+  {
+   "id": "sw-faction",
+   "text": "Name a faction or organization in Star Wars.",
+   "answers": [
+    {
+     "name": "Galactic Empire",
+     "tier": 0,
+     "aliases": [
+      "Empire",
+      "The Empire"
+     ]
+    },
+    {
+     "name": "Rebel Alliance",
+     "tier": 0,
+     "aliases": [
+      "Rebellion",
+      "Rebels",
+      "Alliance to Restore the Republic"
+     ]
+    },
+    {
+     "name": "Galactic Republic",
+     "tier": 0,
+     "aliases": [
+      "Republic",
+      "Old Republic"
+     ]
+    },
+    {
+     "name": "Jedi Order",
+     "tier": 0,
+     "aliases": [
+      "Jedi"
+     ]
+    },
+    {
+     "name": "Sith",
+     "tier": 0,
+     "aliases": [
+      "Sith Order"
+     ]
+    },
+    {
+     "name": "First Order",
+     "tier": 0
+    },
+    {
+     "name": "Resistance",
+     "tier": 0
+    },
+    {
+     "name": "Separatists",
+     "tier": 1,
+     "aliases": [
+      "CIS",
+      "Confederacy of Independent Systems",
+      "Separatist Alliance"
+     ]
+    },
+    {
+     "name": "Trade Federation",
+     "tier": 1
+    },
+    {
+     "name": "Hutt Cartel",
+     "tier": 1,
+     "aliases": [
+      "Hutt Clan",
+      "Hutts"
+     ]
+    },
+    {
+     "name": "Mandalorians",
+     "tier": 1,
+     "aliases": [
+      "Mandalorian"
+     ]
+    },
+    {
+     "name": "Death Watch",
+     "tier": 1
+    },
+    {
+     "name": "Crimson Dawn",
+     "tier": 1
+    },
+    {
+     "name": "Black Sun",
+     "tier": 1
+    },
+    {
+     "name": "Pyke Syndicate",
+     "tier": 1,
+     "aliases": [
+      "Pykes"
+     ]
+    },
+    {
+     "name": "InterGalactic Banking Clan",
+     "tier": 1,
+     "aliases": [
+      "Banking Clan"
+     ]
+    },
+    {
+     "name": "Techno Union",
+     "tier": 2
+    },
+    {
+     "name": "New Republic",
+     "tier": 2
+    },
+    {
+     "name": "Knights of Ren",
+     "tier": 2
+    },
+    {
+     "name": "Inquisitorius",
+     "tier": 2,
+     "aliases": [
+      "Inquisitors"
+     ]
+    },
+    {
+     "name": "Nightsisters",
+     "tier": 2
+    },
+    {
+     "name": "Partisans",
+     "tier": 2,
+     "aliases": [
+      "Saw Gerrera's Partisans"
+     ]
+    },
+    {
+     "name": "Imperial Remnant",
+     "tier": 2
+    },
+    {
+     "name": "Shadow Collective",
+     "tier": 2
+    },
+    {
+     "name": "Bounty Hunters' Guild",
+     "tier": 2,
+     "aliases": [
+      "Bounty Hunters Guild",
+      "Guild"
+     ]
+    },
+    {
+     "name": "Phoenix Squadron",
+     "tier": 2
+    },
+    {
+     "name": "Rogue Squadron",
+     "tier": 2
+    },
+    {
+     "name": "Clone Force 99",
+     "tier": 2,
+     "aliases": [
+      "Bad Batch"
+     ]
+    },
+    {
+     "name": "501st Legion",
+     "tier": 2,
+     "aliases": [
+      "501st"
+     ]
+    },
+    {
+     "name": "Galactic Alliance",
+     "tier": 3
+    },
+    {
+     "name": "Chiss Ascendancy",
+     "tier": 3
+    },
+    {
+     "name": "One Sith",
+     "tier": 3
+    },
+    {
+     "name": "Sith Empire",
+     "tier": 3
+    },
+    {
+     "name": "Galactic Senate",
+     "tier": 3,
+     "aliases": [
+      "Senate"
+     ]
+    },
+    {
+     "name": "Imperial Security Bureau",
+     "tier": 3,
+     "aliases": [
+      "ISB"
+     ]
+    },
+    {
+     "name": "Grand Army of the Republic",
+     "tier": 3,
+     "aliases": [
+      "Clone Army",
+      "GAR"
+     ]
+    },
+    {
+     "name": "Corporate Sector Authority",
+     "tier": 3
+    },
+    {
+     "name": "Zann Consortium",
+     "tier": 3
+    },
+    {
+     "name": "Hapes Consortium",
+     "tier": 3
+    },
+    {
+     "name": "Sith Eternal",
+     "tier": 3
+    },
+    {
+     "name": "Final Order",
+     "tier": 3
+    },
+    {
+     "name": "Nihil",
+     "tier": 3
+    },
+    {
+     "name": "Path of the Open Hand",
+     "tier": 3
+    },
+    {
+     "name": "Children of the Watch",
+     "tier": 3,
+     "aliases": [
+      "The Watch",
+      "Tribe"
+     ]
+    },
+    {
+     "name": "Royal Guard",
+     "tier": 3,
+     "aliases": [
+      "Imperial Royal Guard"
+     ]
+    },
+    {
+     "name": "Jedi Temple Guard",
+     "tier": 4
+    },
+    {
+     "name": "Commerce Guild",
+     "tier": 4
+    },
+    {
+     "name": "Kanjiklub",
+     "tier": 4
+    },
+    {
+     "name": "Guavian Death Gang",
+     "tier": 4
+    },
+    {
+     "name": "Cloud-Riders",
+     "tier": 4,
+     "aliases": [
+      "Enfys Nest's gang"
+     ]
+    },
+    {
+     "name": "Spectres",
+     "tier": 4
+    },
+    {
+     "name": "Ghost crew",
+     "tier": 4
+    },
+    {
+     "name": "Red Squadron",
+     "tier": 4
+    },
+    {
+     "name": "Gold Squadron",
+     "tier": 4
+    },
+    {
+     "name": "Wraith Squadron",
+     "tier": 4
+    },
+    {
+     "name": "Black Squadron",
+     "tier": 4
+    },
+    {
+     "name": "Ohnaka Gang",
+     "tier": 4,
+     "aliases": [
+      "Hondo's pirates"
+     ]
+    },
+    {
+     "name": "Mandalorian Neo-Crusaders",
+     "tier": 4
+    },
+    {
+     "name": "New Sith Order",
+     "tier": 4,
+     "aliases": [
+      "New Sith"
+     ]
+    },
+    {
+     "name": "Brotherhood of Darkness",
+     "tier": 4
+    },
+    {
+     "name": "True Mandalorians",
+     "tier": 5
+    },
+    {
+     "name": "Peace Brigade",
+     "tier": 5
+    },
+    {
+     "name": "Bothan Spynet",
+     "tier": 5
+    },
+    {
+     "name": "Rebel Alliance Intelligence",
+     "tier": 5
+    },
+    {
+     "name": "Imperial Navy",
+     "tier": 5
+    },
+    {
+     "name": "Imperial Army",
+     "tier": 5
+    },
+    {
+     "name": "Stormtrooper Corps",
+     "tier": 5
+    },
+    {
+     "name": "Coruscant Guard",
+     "tier": 5
+    },
+    {
+     "name": "Shadow Council",
+     "tier": 5
+    }
+   ],
+   "cat": "factions"
+  },
+  {
+   "id": "sw-ship",
+   "text": "Name a starship or class of starship in Star Wars.",
+   "answers": [
+    {
+     "name": "Millennium Falcon",
+     "tier": 0,
+     "aliases": [
+      "Falcon"
+     ]
+    },
+    {
+     "name": "X-wing",
+     "tier": 0,
+     "aliases": [
+      "X wing"
+     ]
+    },
+    {
+     "name": "TIE fighter",
+     "tier": 0,
+     "aliases": [
+      "TIE"
+     ]
+    },
+    {
+     "name": "Star Destroyer",
+     "tier": 0,
+     "aliases": [
+      "Imperial Star Destroyer"
+     ]
+    },
+    {
+     "name": "Death Star",
+     "tier": 0
+    },
+    {
+     "name": "Slave I",
+     "tier": 0,
+     "aliases": [
+      "Slave 1",
+      "Firespray"
+     ]
+    },
+    {
+     "name": "A-wing",
+     "tier": 0
+    },
+    {
+     "name": "Y-wing",
+     "tier": 0
+    },
+    {
+     "name": "B-wing",
+     "tier": 0
+    },
+    {
+     "name": "Executor",
+     "tier": 1,
+     "aliases": [
+      "Super Star Destroyer"
+     ]
+    },
+    {
+     "name": "TIE Interceptor",
+     "tier": 1
+    },
+    {
+     "name": "TIE Advanced",
+     "tier": 1,
+     "aliases": [
+      "TIE Advanced x1"
+     ]
+    },
+    {
+     "name": "Naboo starfighter",
+     "tier": 1,
+     "aliases": [
+      "N-1",
+      "N-1 starfighter"
+     ]
+    },
+    {
+     "name": "Jedi starfighter",
+     "tier": 1,
+     "aliases": [
+      "Delta-7",
+      "Delta-7 Aethersprite"
+     ]
+    },
+    {
+     "name": "Ghost",
+     "tier": 1
+    },
+    {
+     "name": "Razor Crest",
+     "tier": 1
+    },
+    {
+     "name": "Tantive IV",
+     "tier": 1,
+     "aliases": [
+      "Tantive 4",
+      "Blockade runner"
+     ]
+    },
+    {
+     "name": "Home One",
+     "tier": 1
+    },
+    {
+     "name": "Snowspeeder",
+     "tier": 1
+    },
+    {
+     "name": "Lambda-class shuttle",
+     "tier": 2,
+     "aliases": [
+      "Imperial shuttle",
+      "Lambda shuttle"
+     ]
+    },
+    {
+     "name": "LAAT",
+     "tier": 2,
+     "aliases": [
+      "Republic gunship",
+      "LAAT gunship"
+     ]
+    },
+    {
+     "name": "Venator",
+     "tier": 2,
+     "aliases": [
+      "Venator-class Star Destroyer"
+     ]
+    },
+    {
+     "name": "Acclamator",
+     "tier": 2
+    },
+    {
+     "name": "Mon Calamari cruiser",
+     "tier": 2,
+     "aliases": [
+      "MC80"
+     ]
+    },
+    {
+     "name": "Nebulon-B frigate",
+     "tier": 2,
+     "aliases": [
+      "Nebulon-B"
+     ]
+    },
+    {
+     "name": "CR90 corvette",
+     "tier": 2,
+     "aliases": [
+      "Corellian corvette",
+      "CR90"
+     ]
+    },
+    {
+     "name": "Gozanti",
+     "tier": 2
+    },
+    {
+     "name": "U-wing",
+     "tier": 2
+    },
+    {
+     "name": "TIE Silencer",
+     "tier": 2
+    },
+    {
+     "name": "Supremacy",
+     "tier": 2
+    },
+    {
+     "name": "Raddus",
+     "tier": 2
+    },
+    {
+     "name": "Phantom",
+     "tier": 2
+    },
+    {
+     "name": "Ebon Hawk",
+     "tier": 2
+    },
+    {
+     "name": "Outrider",
+     "tier": 2
+    },
+    {
+     "name": "Rogue Shadow",
+     "tier": 2
+    },
+    {
+     "name": "Virago",
+     "tier": 2
+    },
+    {
+     "name": "Hound's Tooth",
+     "tier": 3
+    },
+    {
+     "name": "Scimitar",
+     "tier": 3,
+     "aliases": [
+      "Sith Infiltrator"
+     ]
+    },
+    {
+     "name": "Solar sailer",
+     "tier": 3,
+     "aliases": [
+      "Punworcca"
+     ]
+    },
+    {
+     "name": "Invisible Hand",
+     "tier": 3
+    },
+    {
+     "name": "Malevolence",
+     "tier": 3
+    },
+    {
+     "name": "Twilight",
+     "tier": 3
+    },
+    {
+     "name": "Havoc Marauder",
+     "tier": 3
+    },
+    {
+     "name": "Stinger Mantis",
+     "tier": 3,
+     "aliases": [
+      "Mantis"
+     ]
+    },
+    {
+     "name": "Upsilon-class shuttle",
+     "tier": 3,
+     "aliases": [
+      "Kylo Ren's shuttle"
+     ]
+    },
+    {
+     "name": "TIE Whisper",
+     "tier": 3
+    },
+    {
+     "name": "TIE Striker",
+     "tier": 3
+    },
+    {
+     "name": "TIE Bomber",
+     "tier": 3
+    },
+    {
+     "name": "TIE Defender",
+     "tier": 3
+    },
+    {
+     "name": "E-wing",
+     "tier": 3
+    },
+    {
+     "name": "K-wing",
+     "tier": 3
+    },
+    {
+     "name": "Z-95 Headhunter",
+     "tier": 3,
+     "aliases": [
+      "Headhunter"
+     ]
+    },
+    {
+     "name": "ARC-170",
+     "tier": 3
+    },
+    {
+     "name": "V-wing",
+     "tier": 3
+    },
+    {
+     "name": "Eta-2",
+     "tier": 3,
+     "aliases": [
+      "Eta-2 Actis"
+     ]
+    },
+    {
+     "name": "Vulture droid",
+     "tier": 4
+    },
+    {
+     "name": "Tri-fighter",
+     "tier": 4,
+     "aliases": [
+      "droid tri-fighter"
+     ]
+    },
+    {
+     "name": "Droid control ship",
+     "tier": 4,
+     "aliases": [
+      "Lucrehulk"
+     ]
+    },
+    {
+     "name": "Naboo Royal Starship",
+     "tier": 4
+    },
+    {
+     "name": "Lusankya",
+     "tier": 4
+    },
+    {
+     "name": "Chimaera",
+     "tier": 4
+    },
+    {
+     "name": "Dreadnought",
+     "tier": 4,
+     "aliases": [
+      "Mandator",
+      "Fulminatrix"
+     ]
+    },
+    {
+     "name": "Resurgent-class Star Destroyer",
+     "tier": 4,
+     "aliases": [
+      "Finalizer"
+     ]
+    },
+    {
+     "name": "Hammerhead corvette",
+     "tier": 4
+    },
+    {
+     "name": "GR-75 transport",
+     "tier": 4,
+     "aliases": [
+      "Rebel transport"
+     ]
+    },
+    {
+     "name": "Sentinel-class landing craft",
+     "tier": 4
+    },
+    {
+     "name": "Theta-class shuttle",
+     "tier": 4
+    },
+    {
+     "name": "Nu-class attack shuttle",
+     "tier": 4
+    },
+    {
+     "name": "Providence-class carrier",
+     "tier": 4
+    },
+    {
+     "name": "Munificent-class frigate",
+     "tier": 4
+    },
+    {
+     "name": "Recusant-class destroyer",
+     "tier": 4
+    },
+    {
+     "name": "Trade Federation battleship",
+     "tier": 4
+    },
+    {
+     "name": "Hyena bomber",
+     "tier": 4
+    },
+    {
+     "name": "Belbullab-22",
+     "tier": 4,
+     "aliases": [
+      "Soulless One"
+     ]
+    },
+    {
+     "name": "Gauntlet",
+     "tier": 5
+    },
+    {
+     "name": "Punishing One",
+     "tier": 5
+    },
+    {
+     "name": "IG-2000",
+     "tier": 5
+    },
+    {
+     "name": "Jade Shadow",
+     "tier": 5
+    },
+    {
+     "name": "Interdictor",
+     "tier": 5,
+     "aliases": [
+      "Interdictor-class"
+     ]
+    },
+    {
+     "name": "Arquitens",
+     "tier": 5
+    },
+    {
+     "name": "Fang fighter",
+     "tier": 5
+    },
+    {
+     "name": "YT-1300",
+     "tier": 5
+    },
+    {
+     "name": "YT-2400",
+     "tier": 5
+    },
+    {
+     "name": "VCX-100",
+     "tier": 5
+    },
+    {
+     "name": "HWK-290",
+     "tier": 5
+    }
+   ],
+   "cat": "ships"
+  },
+  {
+   "id": "sw-droid",
+   "text": "Name a droid or droid type in Star Wars.",
+   "answers": [
+    {
+     "name": "R2-D2",
+     "tier": 0,
+     "aliases": [
+      "R2",
+      "Artoo",
+      "R2D2"
+     ]
+    },
+    {
+     "name": "C-3PO",
+     "tier": 0,
+     "aliases": [
+      "C3PO",
+      "Threepio",
+      "3PO"
+     ]
+    },
+    {
+     "name": "BB-8",
+     "tier": 0,
+     "aliases": [
+      "BB8"
+     ]
+    },
+    {
+     "name": "K-2SO",
+     "tier": 0,
+     "aliases": [
+      "K2SO",
+      "K2"
+     ]
+    },
+    {
+     "name": "IG-88",
+     "tier": 0,
+     "aliases": [
+      "IG88"
+     ]
+    },
+    {
+     "name": "IG-11",
+     "tier": 0,
+     "aliases": [
+      "IG11"
+     ]
+    },
+    {
+     "name": "BD-1",
+     "tier": 1,
+     "aliases": [
+      "BD1"
+     ]
+    },
+    {
+     "name": "Chopper",
+     "tier": 1,
+     "aliases": [
+      "C1-10P"
+     ]
+    },
+    {
+     "name": "R5-D4",
+     "tier": 1,
+     "aliases": [
+      "R5"
+     ]
+    },
+    {
+     "name": "4-LOM",
+     "tier": 1
+    },
+    {
+     "name": "D-O",
+     "tier": 1
+    },
+    {
+     "name": "L3-37",
+     "tier": 1
+    },
+    {
+     "name": "HK-47",
+     "tier": 1
+    },
+    {
+     "name": "BT-1",
+     "tier": 2
+    },
+    {
+     "name": "0-0-0",
+     "tier": 2,
+     "aliases": [
+      "Triple-Zero"
+     ]
+    },
+    {
+     "name": "AP-5",
+     "tier": 2
+    },
+    {
+     "name": "Huyang",
+     "tier": 2
+    },
+    {
+     "name": "R4-P17",
+     "tier": 2
+    },
+    {
+     "name": "Battle droid",
+     "tier": 2,
+     "aliases": [
+      "B1 battle droid",
+      "B1",
+      "Roger roger"
+     ]
+    },
+    {
+     "name": "Droideka",
+     "tier": 2,
+     "aliases": [
+      "Destroyer droid"
+     ]
+    },
+    {
+     "name": "Super battle droid",
+     "tier": 2,
+     "aliases": [
+      "B2"
+     ]
+    },
+    {
+     "name": "MagnaGuard",
+     "tier": 2,
+     "aliases": [
+      "IG-100 MagnaGuard"
+     ]
+    },
+    {
+     "name": "Gonk droid",
+     "tier": 2,
+     "aliases": [
+      "GNK droid",
+      "Gonk"
+     ]
+    },
+    {
+     "name": "Mouse droid",
+     "tier": 2,
+     "aliases": [
+      "MSE-6"
+     ]
+    },
+    {
+     "name": "2-1B",
+     "tier": 2
+    },
+    {
+     "name": "EV-9D9",
+     "tier": 3
+    },
+    {
+     "name": "Zero",
+     "tier": 3,
+     "aliases": [
+      "Q9-0"
+     ]
+    },
+    {
+     "name": "WAC-47",
+     "tier": 3
+    },
+    {
+     "name": "B2EMO",
+     "tier": 3
+    },
+    {
+     "name": "Probe droid",
+     "tier": 3,
+     "aliases": [
+      "Viper probe droid"
+     ]
+    },
+    {
+     "name": "Medical droid",
+     "tier": 3
+    },
+    {
+     "name": "Protocol droid",
+     "tier": 3
+    },
+    {
+     "name": "Astromech",
+     "tier": 3,
+     "aliases": [
+      "Astromech droid"
+     ]
+    },
+    {
+     "name": "Assassin droid",
+     "tier": 3
+    },
+    {
+     "name": "Interrogation droid",
+     "tier": 3,
+     "aliases": [
+      "IT-O"
+     ]
+    },
+    {
+     "name": "KX-series security droid",
+     "tier": 3,
+     "aliases": [
+      "KX droid",
+      "security droid"
+     ]
+    },
+    {
+     "name": "Buzz droid",
+     "tier": 3
+    },
+    {
+     "name": "Spider droid",
+     "tier": 3,
+     "aliases": [
+      "Dwarf spider droid"
+     ]
+    },
+    {
+     "name": "Tactical droid",
+     "tier": 4
+    },
+    {
+     "name": "Commando droid",
+     "tier": 4
+    },
+    {
+     "name": "Seeker droid",
+     "tier": 4
+    },
+    {
+     "name": "Pit droid",
+     "tier": 4
+    },
+    {
+     "name": "Power droid",
+     "tier": 4
+    },
+    {
+     "name": "Treadwell droid",
+     "tier": 4
+    },
+    {
+     "name": "Labor droid",
+     "tier": 4
+    },
+    {
+     "name": "R4-G9",
+     "tier": 4
+    },
+    {
+     "name": "R3-S6",
+     "tier": 4,
+     "aliases": [
+      "Goldie"
+     ]
+    },
+    {
+     "name": "Q-7N",
+     "tier": 4
+    },
+    {
+     "name": "T3-M4",
+     "tier": 4
+    },
+    {
+     "name": "G0-T0",
+     "tier": 4
+    },
+    {
+     "name": "BB-9E",
+     "tier": 4
+    },
+    {
+     "name": "SM-33",
+     "tier": 5
+    },
+    {
+     "name": "R0-4LO",
+     "tier": 5
+    },
+    {
+     "name": "PZ-4CO",
+     "tier": 5
+    },
+    {
+     "name": "R2-Q5",
+     "tier": 5
+    },
+    {
+     "name": "TC-14",
+     "tier": 5
+    },
+    {
+     "name": "RA-7",
+     "tier": 5
+    },
+    {
+     "name": "8D8",
+     "tier": 5
+    },
+    {
+     "name": "U9-C4",
+     "tier": 5
+    }
+   ],
+   "cat": "characters"
+  },
+  {
+   "id": "sw-bounty-hunter",
+   "text": "Name a bounty hunter in Star Wars.",
+   "answers": [
+    {
+     "name": "Boba Fett",
+     "tier": 0,
+     "aliases": [
+      "Boba"
+     ]
+    },
+    {
+     "name": "Jango Fett",
+     "tier": 0,
+     "aliases": [
+      "Jango"
+     ]
+    },
+    {
+     "name": "Din Djarin",
+     "tier": 0,
+     "aliases": [
+      "Mando",
+      "The Mandalorian"
+     ]
+    },
+    {
+     "name": "IG-88",
+     "tier": 1
+    },
+    {
+     "name": "Greedo",
+     "tier": 1
+    },
+    {
+     "name": "Cad Bane",
+     "tier": 1
+    },
+    {
+     "name": "Dengar",
+     "tier": 2
+    },
+    {
+     "name": "Zuckuss",
+     "tier": 2
+    },
+    {
+     "name": "4-LOM",
+     "tier": 2
+    },
+    {
+     "name": "Aurra Sing",
+     "tier": 2
+    },
+    {
+     "name": "Fennec Shand",
+     "tier": 2
+    },
+    {
+     "name": "Zam Wesell",
+     "tier": 3
+    },
+    {
+     "name": "Embo",
+     "tier": 3
+    },
+    {
+     "name": "Sugi",
+     "tier": 3
+    },
+    {
+     "name": "Latts Razzi",
+     "tier": 3
+    },
+    {
+     "name": "Asajj Ventress",
+     "tier": 3,
+     "aliases": [
+      "Ventress"
+     ]
+    },
+    {
+     "name": "Black Krrsantan",
+     "tier": 4,
+     "aliases": [
+      "Krrsantan"
+     ]
+    },
+    {
+     "name": "Durge",
+     "tier": 4
+    },
+    {
+     "name": "IG-11",
+     "tier": 4
+    },
+    {
+     "name": "Toro Calican",
+     "tier": 4
+    },
+    {
+     "name": "Bazine Netal",
+     "tier": 4
+    },
+    {
+     "name": "Ketsu Onyo",
+     "tier": 5
+    },
+    {
+     "name": "Beilert Valance",
+     "tier": 5,
+     "aliases": [
+      "Valance"
+     ]
+    },
+    {
+     "name": "Jodo Kast",
+     "tier": 5
+    }
+   ],
+   "cat": "characters"
+  },
+  {
+   "id": "sw-movie",
+   "text": "Name a Star Wars movie.",
+   "answers": [
+    {
+     "name": "A New Hope",
+     "tier": 0,
+     "aliases": [
+      "Star Wars",
+      "Episode IV",
+      "Episode 4"
+     ]
+    },
+    {
+     "name": "The Empire Strikes Back",
+     "tier": 0,
+     "aliases": [
+      "Empire Strikes Back",
+      "Episode V",
+      "Episode 5"
+     ]
+    },
+    {
+     "name": "Return of the Jedi",
+     "tier": 1,
+     "aliases": [
+      "Episode VI",
+      "Episode 6"
+     ]
+    },
+    {
+     "name": "The Phantom Menace",
+     "tier": 1,
+     "aliases": [
+      "Phantom Menace",
+      "Episode I",
+      "Episode 1"
+     ]
+    },
+    {
+     "name": "Attack of the Clones",
+     "tier": 2,
+     "aliases": [
+      "Episode II",
+      "Episode 2"
+     ]
+    },
+    {
+     "name": "Revenge of the Sith",
+     "tier": 2,
+     "aliases": [
+      "Episode III",
+      "Episode 3"
+     ]
+    },
+    {
+     "name": "The Force Awakens",
+     "tier": 2,
+     "aliases": [
+      "Force Awakens",
+      "Episode VII",
+      "Episode 7"
+     ]
+    },
+    {
+     "name": "The Last Jedi",
+     "tier": 3,
+     "aliases": [
+      "Last Jedi",
+      "Episode VIII",
+      "Episode 8"
+     ]
+    },
+    {
+     "name": "The Rise of Skywalker",
+     "tier": 3,
+     "aliases": [
+      "Rise of Skywalker",
+      "Episode IX",
+      "Episode 9"
+     ]
+    },
+    {
+     "name": "Rogue One",
+     "tier": 3,
+     "aliases": [
+      "Rogue One: A Star Wars Story"
+     ]
+    },
+    {
+     "name": "Solo",
+     "tier": 3,
+     "aliases": [
+      "Solo: A Star Wars Story"
+     ]
+    },
+    {
+     "name": "The Clone Wars",
+     "tier": 4,
+     "aliases": [
+      "Clone Wars movie"
+     ]
+    },
+    {
+     "name": "The Mandalorian and Grogu",
+     "tier": 4,
+     "aliases": [
+      "Mandalorian and Grogu"
+     ]
+    },
+    {
+     "name": "The Ewok Adventure",
+     "tier": 4,
+     "aliases": [
+      "Caravan of Courage"
+     ]
+    },
+    {
+     "name": "Ewoks: The Battle for Endor",
+     "tier": 5,
+     "aliases": [
+      "Battle for Endor"
+     ]
+    },
+    {
+     "name": "Star Wars Holiday Special",
+     "tier": 5,
+     "aliases": [
+      "Holiday Special"
+     ]
+    }
+   ],
+   "cat": "films"
+  },
+  {
+   "id": "sw-series",
+   "text": "Name a Star Wars TV series.",
+   "answers": [
+    {
+     "name": "The Mandalorian",
+     "tier": 0,
+     "aliases": [
+      "Mandalorian"
+     ]
+    },
+    {
+     "name": "The Clone Wars",
+     "tier": 0,
+     "aliases": [
+      "Clone Wars"
+     ]
+    },
+    {
+     "name": "Andor",
+     "tier": 0
+    },
+    {
+     "name": "Ahsoka",
+     "tier": 1
+    },
+    {
+     "name": "The Book of Boba Fett",
+     "tier": 1,
+     "aliases": [
+      "Book of Boba Fett"
+     ]
+    },
+    {
+     "name": "Obi-Wan Kenobi",
+     "tier": 1
+    },
+    {
+     "name": "Rebels",
+     "tier": 2,
+     "aliases": [
+      "Star Wars Rebels"
+     ]
+    },
+    {
+     "name": "The Bad Batch",
+     "tier": 2,
+     "aliases": [
+      "Bad Batch"
+     ]
+    },
+    {
+     "name": "The Acolyte",
+     "tier": 2,
+     "aliases": [
+      "Acolyte"
+     ]
+    },
+    {
+     "name": "Skeleton Crew",
+     "tier": 2
+    },
+    {
+     "name": "Resistance",
+     "tier": 2,
+     "aliases": [
+      "Star Wars Resistance"
+     ]
+    },
+    {
+     "name": "Visions",
+     "tier": 3,
+     "aliases": [
+      "Star Wars: Visions"
+     ]
+    },
+    {
+     "name": "Tales of the Jedi",
+     "tier": 3
+    },
+    {
+     "name": "Tales of the Empire",
+     "tier": 3
+    },
+    {
+     "name": "Tales of the Underworld",
+     "tier": 3
+    },
+    {
+     "name": "Clone Wars (2003)",
+     "tier": 3,
+     "aliases": [
+      "Genndy Tartakovsky's Clone Wars",
+      "Star Wars: Clone Wars"
+     ]
+    },
+    {
+     "name": "Droids",
+     "tier": 3
+    },
+    {
+     "name": "Ewoks",
+     "tier": 4
+    },
+    {
+     "name": "Forces of Destiny",
+     "tier": 4
+    },
+    {
+     "name": "Young Jedi Adventures",
+     "tier": 4
+    },
+    {
+     "name": "Lego Star Wars: The Freemaker Adventures",
+     "tier": 4,
+     "aliases": [
+      "Freemaker Adventures"
+     ]
+    },
+    {
+     "name": "Lego Star Wars: Rebuild the Galaxy",
+     "tier": 4,
+     "aliases": [
+      "Rebuild the Galaxy"
+     ]
+    },
+    {
+     "name": "Galaxy of Adventures",
+     "tier": 4
+    },
+    {
+     "name": "Lego Star Wars: The Yoda Chronicles",
+     "tier": 5,
+     "aliases": [
+      "Yoda Chronicles"
+     ]
+    },
+    {
+     "name": "Lego Star Wars: All-Stars",
+     "tier": 5
+    },
+    {
+     "name": "Detours",
+     "tier": 5
+    }
+   ],
+   "cat": "films"
+  },
+  {
+   "id": "sw-game",
+   "text": "Name a Star Wars video game.",
+   "answers": [
+    {
+     "name": "Battlefront",
+     "tier": 0,
+     "aliases": [
+      "Star Wars Battlefront"
+     ]
+    },
+    {
+     "name": "Battlefront II",
+     "tier": 0,
+     "aliases": [
+      "Battlefront 2"
+     ]
+    },
+    {
+     "name": "Knights of the Old Republic",
+     "tier": 0,
+     "aliases": [
+      "KOTOR"
+     ]
+    },
+    {
+     "name": "Jedi: Fallen Order",
+     "tier": 0,
+     "aliases": [
+      "Fallen Order"
+     ]
+    },
+    {
+     "name": "Jedi: Survivor",
+     "tier": 0,
+     "aliases": [
+      "Survivor"
+     ]
+    },
+    {
+     "name": "The Force Unleashed",
+     "tier": 0,
+     "aliases": [
+      "Force Unleashed"
+     ]
+    },
+    {
+     "name": "Lego Star Wars: The Skywalker Saga",
+     "tier": 1,
+     "aliases": [
+      "Skywalker Saga"
+     ]
+    },
+    {
+     "name": "Lego Star Wars",
+     "tier": 1,
+     "aliases": [
+      "Lego Star Wars: The Video Game"
+     ]
+    },
+    {
+     "name": "Lego Star Wars: The Complete Saga",
+     "tier": 1,
+     "aliases": [
+      "Complete Saga"
+     ]
+    },
+    {
+     "name": "Squadrons",
+     "tier": 1,
+     "aliases": [
+      "Star Wars: Squadrons"
+     ]
+    },
+    {
+     "name": "Star Wars Outlaws",
+     "tier": 1,
+     "aliases": [
+      "Outlaws"
+     ]
+    },
+    {
+     "name": "The Old Republic",
+     "tier": 1,
+     "aliases": [
+      "SWTOR"
+     ]
+    },
+    {
+     "name": "Knights of the Old Republic II",
+     "tier": 2,
+     "aliases": [
+      "KOTOR 2",
+      "The Sith Lords"
+     ]
+    },
+    {
+     "name": "The Force Unleashed II",
+     "tier": 2,
+     "aliases": [
+      "Force Unleashed 2"
+     ]
+    },
+    {
+     "name": "Republic Commando",
+     "tier": 2
+    },
+    {
+     "name": "Empire at War",
+     "tier": 2
+    },
+    {
+     "name": "Jedi Academy",
+     "tier": 2,
+     "aliases": [
+      "Jedi Knight: Jedi Academy"
+     ]
+    },
+    {
+     "name": "Jedi Outcast",
+     "tier": 2,
+     "aliases": [
+      "Jedi Knight II"
+     ]
+    },
+    {
+     "name": "Dark Forces",
+     "tier": 2
+    },
+    {
+     "name": "Rogue Squadron",
+     "tier": 2
+    },
+    {
+     "name": "Rogue Leader",
+     "tier": 2,
+     "aliases": [
+      "Rogue Squadron II"
+     ]
+    },
+    {
+     "name": "Rebel Strike",
+     "tier": 2,
+     "aliases": [
+      "Rogue Squadron III"
+     ]
+    },
+    {
+     "name": "Shadows of the Empire",
+     "tier": 2
+    },
+    {
+     "name": "TIE Fighter",
+     "tier": 3
+    },
+    {
+     "name": "X-Wing",
+     "tier": 3
+    },
+    {
+     "name": "X-Wing Alliance",
+     "tier": 3
+    },
+    {
+     "name": "X-Wing vs. TIE Fighter",
+     "tier": 3
+    },
+    {
+     "name": "Galaxies",
+     "tier": 3,
+     "aliases": [
+      "Star Wars Galaxies"
+     ]
+    },
+    {
+     "name": "Episode I: Racer",
+     "tier": 3,
+     "aliases": [
+      "Racer",
+      "Pod Racer"
+     ]
+    },
+    {
+     "name": "Bounty Hunter",
+     "tier": 3
+    },
+    {
+     "name": "Jedi Power Battles",
+     "tier": 3
+    },
+    {
+     "name": "Galaxy of Heroes",
+     "tier": 3
+    },
+    {
+     "name": "Hunters",
+     "tier": 3,
+     "aliases": [
+      "Star Wars: Hunters"
+     ]
+    },
+    {
+     "name": "Starfighter",
+     "tier": 3
+    },
+    {
+     "name": "Clone Wars Adventures",
+     "tier": 4
+    },
+    {
+     "name": "Force Commander",
+     "tier": 4
+    },
+    {
+     "name": "Rebellion",
+     "tier": 4
+    },
+    {
+     "name": "Masters of Teräs Käsi",
+     "tier": 4,
+     "aliases": [
+      "Masters of Teras Kasi"
+     ]
+    },
+    {
+     "name": "Demolition",
+     "tier": 4
+    },
+    {
+     "name": "Super Star Wars",
+     "tier": 4
+    },
+    {
+     "name": "Rebel Assault",
+     "tier": 4
+    },
+    {
+     "name": "Jedi Knight",
+     "tier": 4,
+     "aliases": [
+      "Dark Forces II"
+     ]
+    },
+    {
+     "name": "Lego Star Wars III: The Clone Wars",
+     "tier": 4
+    },
+    {
+     "name": "Lego Star Wars II: The Original Trilogy",
+     "tier": 4
+    },
+    {
+     "name": "Kinect Star Wars",
+     "tier": 4
+    },
+    {
+     "name": "Tales from the Galaxy's Edge",
+     "tier": 4
+    },
+    {
+     "name": "The Clone Wars: Republic Heroes",
+     "tier": 5,
+     "aliases": [
+      "Republic Heroes"
+     ]
+    },
+    {
+     "name": "Elite Squadron",
+     "tier": 5
+    },
+    {
+     "name": "Renegade Squadron",
+     "tier": 5
+    },
+    {
+     "name": "Jedi Starfighter",
+     "tier": 5
+    },
+    {
+     "name": "Angry Birds Star Wars",
+     "tier": 5
+    },
+    {
+     "name": "Star Wars: Tiny Death Star",
+     "tier": 5
+    },
+    {
+     "name": "Star Wars: Commander",
+     "tier": 5
+    }
+   ],
+   "cat": "games"
+  },
+  {
+   "id": "sw-skywalker",
+   "text": "Name a member of the Skywalker family (by blood, marriage or adoption, canon or Legends).",
+   "answers": [
+    {
+     "name": "Luke Skywalker",
+     "tier": 0,
+     "aliases": [
+      "Luke"
+     ]
+    },
+    {
+     "name": "Anakin Skywalker",
+     "tier": 0,
+     "aliases": [
+      "Anakin",
+      "Darth Vader",
+      "Vader"
+     ]
+    },
+    {
+     "name": "Leia Organa",
+     "tier": 1,
+     "aliases": [
+      "Leia",
+      "Princess Leia"
+     ]
+    },
+    {
+     "name": "Shmi Skywalker",
+     "tier": 1,
+     "aliases": [
+      "Shmi"
+     ]
+    },
+    {
+     "name": "Ben Solo",
+     "tier": 2,
+     "aliases": [
+      "Kylo Ren"
+     ]
+    },
+    {
+     "name": "Padmé Amidala",
+     "tier": 2,
+     "aliases": [
+      "Padme",
+      "Padmé",
+      "Padme Amidala"
+     ]
+    },
+    {
+     "name": "Han Solo",
+     "tier": 2,
+     "aliases": [
+      "Han"
+     ]
+    },
+    {
+     "name": "Rey",
+     "tier": 2,
+     "aliases": [
+      "Rey Skywalker"
+     ]
+    },
+    {
+     "name": "Owen Lars",
+     "tier": 3,
+     "aliases": [
+      "Uncle Owen"
+     ]
+    },
+    {
+     "name": "Beru Lars",
+     "tier": 3,
+     "aliases": [
+      "Beru Whitesun",
+      "Aunt Beru"
+     ]
+    },
+    {
+     "name": "Mara Jade",
+     "tier": 3,
+     "aliases": [
+      "Mara Jade Skywalker"
+     ]
+    },
+    {
+     "name": "Ben Skywalker",
+     "tier": 4
+    },
+    {
+     "name": "Cade Skywalker",
+     "tier": 4
+    },
+    {
+     "name": "Jaina Solo",
+     "tier": 4
+    },
+    {
+     "name": "Jacen Solo",
+     "tier": 4,
+     "aliases": [
+      "Darth Caedus"
+     ]
+    },
+    {
+     "name": "Anakin Solo",
+     "tier": 5
+    },
+    {
+     "name": "Allana Solo",
+     "tier": 5,
+     "aliases": [
+      "Allana"
+     ]
+    }
+   ],
+   "cat": "characters"
+  },
+  {
+   "id": "sw-villain",
+   "text": "Name a Star Wars villain who is not a Sith.",
+   "answers": [
+    {
+     "name": "Jabba the Hutt",
+     "tier": 0,
+     "aliases": [
+      "Jabba"
+     ]
+    },
+    {
+     "name": "Grand Moff Tarkin",
+     "tier": 0,
+     "aliases": [
+      "Tarkin"
+     ]
+    },
+    {
+     "name": "General Grievous",
+     "tier": 0,
+     "aliases": [
+      "Grievous"
+     ]
+    },
+    {
+     "name": "Kylo Ren",
+     "tier": 0,
+     "aliases": [
+      "Ben Solo"
+     ]
+    },
+    {
+     "name": "Snoke",
+     "tier": 0,
+     "aliases": [
+      "Supreme Leader Snoke"
+     ]
+    },
+    {
+     "name": "General Hux",
+     "tier": 1,
+     "aliases": [
+      "Hux",
+      "Armitage Hux"
+     ]
+    },
+    {
+     "name": "Captain Phasma",
+     "tier": 1,
+     "aliases": [
+      "Phasma"
+     ]
+    },
+    {
+     "name": "Moff Gideon",
+     "tier": 1,
+     "aliases": [
+      "Gideon"
+     ]
+    },
+    {
+     "name": "Director Krennic",
+     "tier": 1,
+     "aliases": [
+      "Orson Krennic",
+      "Krennic"
+     ]
+    },
+    {
+     "name": "Grand Inquisitor",
+     "tier": 1
+    },
+    {
+     "name": "Asajj Ventress",
+     "tier": 2,
+     "aliases": [
+      "Ventress"
+     ]
+    },
+    {
+     "name": "Cad Bane",
+     "tier": 2
+    },
+    {
+     "name": "Nute Gunray",
+     "tier": 2,
+     "aliases": [
+      "Gunray"
+     ]
+    },
+    {
+     "name": "Wat Tambor",
+     "tier": 2
+    },
+    {
+     "name": "Admiral Piett",
+     "tier": 2,
+     "aliases": [
+      "Piett"
+     ]
+    },
+    {
+     "name": "Admiral Ozzel",
+     "tier": 2,
+     "aliases": [
+      "Ozzel"
+     ]
+    },
+    {
+     "name": "Governor Pryce",
+     "tier": 2,
+     "aliases": [
+      "Arihnda Pryce"
+     ]
+    },
+    {
+     "name": "Agent Kallus",
+     "tier": 2,
+     "aliases": [
+      "Kallus"
+     ]
+    },
+    {
+     "name": "Seventh Sister",
+     "tier": 3
+    },
+    {
+     "name": "Reva",
+     "tier": 3,
+     "aliases": [
+      "Third Sister"
+     ]
+    },
+    {
+     "name": "Fifth Brother",
+     "tier": 3
+    },
+    {
+     "name": "Second Sister",
+     "tier": 3,
+     "aliases": [
+      "Trilla Suduri"
+     ]
+    },
+    {
+     "name": "Dryden Vos",
+     "tier": 3
+    },
+    {
+     "name": "Lady Proxima",
+     "tier": 3,
+     "aliases": [
+      "Proxima"
+     ]
+    },
+    {
+     "name": "Allegiant General Pryde",
+     "tier": 3,
+     "aliases": [
+      "Pryde"
+     ]
+    },
+    {
+     "name": "Ziro the Hutt",
+     "tier": 3,
+     "aliases": [
+      "Ziro"
+     ]
+    },
+    {
+     "name": "Dr. Evazan",
+     "tier": 3,
+     "aliases": [
+      "Cornelius Evazan",
+      "Evazan"
+     ]
+    },
+    {
+     "name": "Ponda Baba",
+     "tier": 4
+    },
+    {
+     "name": "Bib Fortuna",
+     "tier": 4
+    },
+    {
+     "name": "Dedra Meero",
+     "tier": 4,
+     "aliases": [
+      "Dedra"
+     ]
+    },
+    {
+     "name": "Morgan Elsbeth",
+     "tier": 4
+    },
+    {
+     "name": "Moff Jerjerrod",
+     "tier": 4,
+     "aliases": [
+      "Jerjerrod"
+     ]
+    },
+    {
+     "name": "Mas Amedda",
+     "tier": 4
+    },
+    {
+     "name": "General Veers",
+     "tier": 4,
+     "aliases": [
+      "Veers"
+     ]
+    },
+    {
+     "name": "Pre Vizsla",
+     "tier": 4,
+     "aliases": [
+      "Vizsla"
+     ]
+    },
+    {
+     "name": "Admiral Daala",
+     "tier": 4,
+     "aliases": [
+      "Natasi Daala",
+      "Daala"
+     ]
+    },
+    {
+     "name": "Ysanne Isard",
+     "tier": 4,
+     "aliases": [
+      "Isard"
+     ]
+    },
+    {
+     "name": "Prince Xizor",
+     "tier": 5,
+     "aliases": [
+      "Xizor"
+     ]
+    },
+    {
+     "name": "Tsavong Lah",
+     "tier": 5
+    },
+    {
+     "name": "Joruus C'baoth",
+     "tier": 5,
+     "aliases": [
+      "C'baoth"
+     ]
+    },
+    {
+     "name": "Captain Needa",
+     "tier": 5,
+     "aliases": [
+      "Needa"
+     ]
+    },
+    {
+     "name": "The Stranger",
+     "tier": 5,
+     "aliases": [
+      "Qimir"
+     ]
+    }
+   ],
+   "cat": "characters"
+  },
+  {
+   "id": "sw-character-ot",
+   "text": "Name a character who appears in the original Star Wars trilogy (Episodes IV–VI).",
+   "answers": [
+    {
+     "name": "Luke Skywalker",
+     "tier": 0,
+     "aliases": [
+      "Luke"
+     ]
+    },
+    {
+     "name": "Han Solo",
+     "tier": 0,
+     "aliases": [
+      "Han"
+     ]
+    },
+    {
+     "name": "Princess Leia",
+     "tier": 0,
+     "aliases": [
+      "Leia",
+      "Leia Organa"
+     ]
+    },
+    {
+     "name": "Darth Vader",
+     "tier": 0,
+     "aliases": [
+      "Vader"
+     ]
+    },
+    {
+     "name": "Chewbacca",
+     "tier": 1,
+     "aliases": [
+      "Chewie"
+     ]
+    },
+    {
+     "name": "Obi-Wan Kenobi",
+     "tier": 1,
+     "aliases": [
+      "Obi-Wan",
+      "Ben Kenobi"
+     ]
+    },
+    {
+     "name": "Yoda",
+     "tier": 1
+    },
+    {
+     "name": "R2-D2",
+     "tier": 1,
+     "aliases": [
+      "R2"
+     ]
+    },
+    {
+     "name": "C-3PO",
+     "tier": 1,
+     "aliases": [
+      "C3PO",
+      "Threepio"
+     ]
+    },
+    {
+     "name": "Emperor Palpatine",
+     "tier": 2,
+     "aliases": [
+      "Palpatine",
+      "The Emperor"
+     ]
+    },
+    {
+     "name": "Lando Calrissian",
+     "tier": 2,
+     "aliases": [
+      "Lando"
+     ]
+    },
+    {
+     "name": "Boba Fett",
+     "tier": 2
+    },
+    {
+     "name": "Jabba the Hutt",
+     "tier": 2,
+     "aliases": [
+      "Jabba"
+     ]
+    },
+    {
+     "name": "Grand Moff Tarkin",
+     "tier": 2,
+     "aliases": [
+      "Tarkin"
+     ]
+    },
+    {
+     "name": "Wedge Antilles",
+     "tier": 2,
+     "aliases": [
+      "Wedge"
+     ]
+    },
+    {
+     "name": "Admiral Ackbar",
+     "tier": 2,
+     "aliases": [
+      "Ackbar"
+     ]
+    },
+    {
+     "name": "Greedo",
+     "tier": 2
+    },
+    {
+     "name": "Wicket",
+     "tier": 3,
+     "aliases": [
+      "Wicket W. Warrick"
+     ]
+    },
+    {
+     "name": "Owen Lars",
+     "tier": 3,
+     "aliases": [
+      "Uncle Owen"
+     ]
+    },
+    {
+     "name": "Beru Lars",
+     "tier": 3,
+     "aliases": [
+      "Aunt Beru"
+     ]
+    },
+    {
+     "name": "Biggs Darklighter",
+     "tier": 3,
+     "aliases": [
+      "Biggs"
+     ]
+    },
+    {
+     "name": "Mon Mothma",
+     "tier": 3
+    },
+    {
+     "name": "Admiral Piett",
+     "tier": 3,
+     "aliases": [
+      "Piett"
+     ]
+    },
+    {
+     "name": "Lobot",
+     "tier": 3
+    },
+    {
+     "name": "Bib Fortuna",
+     "tier": 3
+    },
+    {
+     "name": "Bossk",
+     "tier": 4
+    },
+    {
+     "name": "IG-88",
+     "tier": 4
+    },
+    {
+     "name": "Dengar",
+     "tier": 4
+    },
+    {
+     "name": "4-LOM",
+     "tier": 4
+    },
+    {
+     "name": "Zuckuss",
+     "tier": 4
+    },
+    {
+     "name": "General Veers",
+     "tier": 4,
+     "aliases": [
+      "Veers"
+     ]
+    },
+    {
+     "name": "Admiral Ozzel",
+     "tier": 4,
+     "aliases": [
+      "Ozzel"
+     ]
+    },
+    {
+     "name": "Captain Needa",
+     "tier": 4,
+     "aliases": [
+      "Needa"
+     ]
+    },
+    {
+     "name": "Moff Jerjerrod",
+     "tier": 4,
+     "aliases": [
+      "Jerjerrod"
+     ]
+    },
+    {
+     "name": "Nien Nunb",
+     "tier": 5
+    },
+    {
+     "name": "General Madine",
+     "tier": 5,
+     "aliases": [
+      "Madine"
+     ]
+    },
+    {
+     "name": "General Dodonna",
+     "tier": 5,
+     "aliases": [
+      "Dodonna"
+     ]
+    },
+    {
+     "name": "Ponda Baba",
+     "tier": 5
+    },
+    {
+     "name": "Dr. Evazan",
+     "tier": 5,
+     "aliases": [
+      "Evazan"
+     ]
+    }
+   ],
+   "cat": "characters"
+  },
+  {
+   "id": "sw-legends-char",
+   "text": "Name a character from Star Wars Legends (the old Expanded Universe).",
+   "answers": [
+    {
+     "name": "Mara Jade",
+     "tier": 0,
+     "aliases": [
+      "Mara Jade Skywalker"
+     ]
+    },
+    {
+     "name": "Grand Admiral Thrawn",
+     "tier": 0,
+     "aliases": [
+      "Thrawn"
+     ]
+    },
+    {
+     "name": "Kyle Katarn",
+     "tier": 0
+    },
+    {
+     "name": "Revan",
+     "tier": 0,
+     "aliases": [
+      "Darth Revan"
+     ]
+    },
+    {
+     "name": "Jacen Solo",
+     "tier": 0,
+     "aliases": [
+      "Darth Caedus"
+     ]
+    },
+    {
+     "name": "Jaina Solo",
+     "tier": 0
+    },
+    {
+     "name": "Starkiller",
+     "tier": 0,
+     "aliases": [
+      "Galen Marek"
+     ]
+    },
+    {
+     "name": "Darth Bane",
+     "tier": 1,
+     "aliases": [
+      "Bane"
+     ]
+    },
+    {
+     "name": "Corran Horn",
+     "tier": 1
+    },
+    {
+     "name": "Kyp Durron",
+     "tier": 1
+    },
+    {
+     "name": "Talon Karrde",
+     "tier": 1,
+     "aliases": [
+      "Karrde"
+     ]
+    },
+    {
+     "name": "Prince Xizor",
+     "tier": 1,
+     "aliases": [
+      "Xizor"
+     ]
+    },
+    {
+     "name": "Dash Rendar",
+     "tier": 1
+    },
+    {
+     "name": "Borsk Fey'lya",
+     "tier": 1
+    },
+    {
+     "name": "Gilad Pellaeon",
+     "tier": 1,
+     "aliases": [
+      "Pellaeon"
+     ]
+    },
+    {
+     "name": "Natasi Daala",
+     "tier": 2,
+     "aliases": [
+      "Daala"
+     ]
+    },
+    {
+     "name": "Bastila Shan",
+     "tier": 2
+    },
+    {
+     "name": "Darth Malak",
+     "tier": 2,
+     "aliases": [
+      "Malak"
+     ]
+    },
+    {
+     "name": "HK-47",
+     "tier": 2
+    },
+    {
+     "name": "Carth Onasi",
+     "tier": 2
+    },
+    {
+     "name": "Canderous Ordo",
+     "tier": 2
+    },
+    {
+     "name": "Mission Vao",
+     "tier": 2
+    },
+    {
+     "name": "Zaalbar",
+     "tier": 2
+    },
+    {
+     "name": "Jolee Bindo",
+     "tier": 2
+    },
+    {
+     "name": "Juhani",
+     "tier": 2
+    },
+    {
+     "name": "Kreia",
+     "tier": 2,
+     "aliases": [
+      "Darth Traya"
+     ]
+    },
+    {
+     "name": "Atton Rand",
+     "tier": 2
+    },
+    {
+     "name": "Visas Marr",
+     "tier": 2
+    },
+    {
+     "name": "Darth Nihilus",
+     "tier": 2
+    },
+    {
+     "name": "Darth Sion",
+     "tier": 3
+    },
+    {
+     "name": "Exar Kun",
+     "tier": 3
+    },
+    {
+     "name": "Ulic Qel-Droma",
+     "tier": 3
+    },
+    {
+     "name": "Nomi Sunrider",
+     "tier": 3
+    },
+    {
+     "name": "Cade Skywalker",
+     "tier": 3
+    },
+    {
+     "name": "Darth Krayt",
+     "tier": 3
+    },
+    {
+     "name": "Ben Skywalker",
+     "tier": 3
+    },
+    {
+     "name": "Anakin Solo",
+     "tier": 3
+    },
+    {
+     "name": "Tenel Ka",
+     "tier": 3
+    },
+    {
+     "name": "Jagged Fel",
+     "tier": 3,
+     "aliases": [
+      "Jag Fel"
+     ]
+    },
+    {
+     "name": "Ysanne Isard",
+     "tier": 3
+    },
+    {
+     "name": "Joruus C'baoth",
+     "tier": 3
+    },
+    {
+     "name": "Tsavong Lah",
+     "tier": 3
+    },
+    {
+     "name": "Vergere",
+     "tier": 3
+    },
+    {
+     "name": "Lumiya",
+     "tier": 3
+    },
+    {
+     "name": "Juno Eclipse",
+     "tier": 4
+    },
+    {
+     "name": "Rahm Kota",
+     "tier": 4
+    },
+    {
+     "name": "Kir Kanos",
+     "tier": 4
+    },
+    {
+     "name": "Tycho Celchu",
+     "tier": 4
+    },
+    {
+     "name": "Garik Loran",
+     "tier": 4,
+     "aliases": [
+      "Face Loran"
+     ]
+    },
+    {
+     "name": "Darth Zannah",
+     "tier": 4
+    },
+    {
+     "name": "Zayne Carrick",
+     "tier": 4
+    },
+    {
+     "name": "Marn Hierogryph",
+     "tier": 4,
+     "aliases": [
+      "Gryph"
+     ]
+    },
+    {
+     "name": "Darth Malgus",
+     "tier": 4
+    },
+    {
+     "name": "Satele Shan",
+     "tier": 4
+    },
+    {
+     "name": "Vitiate",
+     "tier": 4,
+     "aliases": [
+      "Valkorion"
+     ]
+    },
+    {
+     "name": "A'Sharad Hett",
+     "tier": 4
+    },
+    {
+     "name": "Alema Rar",
+     "tier": 4
+    },
+    {
+     "name": "Kam Solusar",
+     "tier": 4
+    },
+    {
+     "name": "Cilghal",
+     "tier": 4
+    },
+    {
+     "name": "Ganner Rhysode",
+     "tier": 5
+    },
+    {
+     "name": "Danni Quee",
+     "tier": 5
+    },
+    {
+     "name": "Shimrra",
+     "tier": 5
+    },
+    {
+     "name": "Nom Anor",
+     "tier": 5
+    },
+    {
+     "name": "Baron Soontir Fel",
+     "tier": 5,
+     "aliases": [
+      "Soontir Fel"
+     ]
+    },
+    {
+     "name": "Tahiri Veila",
+     "tier": 5
+    },
+    {
+     "name": "Raynar Thul",
+     "tier": 5
+    },
+    {
+     "name": "Lowbacca",
+     "tier": 5
+    },
+    {
+     "name": "Zekk",
+     "tier": 5
+    }
+   ],
+   "cat": "characters"
+  }
+ ]
+}

@@ -1,1 +1,162 @@
-# My-Krillion-Variants
+# Daily Deep Cuts
+
+Seven themed daily rarity-trivia games, built from `Krillion_Variants_Design_Doc.md`:
+Hawaii, Smash Ultimate, European Geography, English, Star Wars, Chemistry and Kalani High School.
+Each day every game gives 7 prompts (Kalani: 5), 25 seconds each. Any correct answer scores;
+rarer answers score more.
+
+"Daily Deep Cuts" and the tier names are placeholders (see *Open decisions*).
+
+## Running it
+
+The site is static: plain HTML, CSS and ES modules, with no build step.
+
+```
+npm install          # only needed for the Claude-backed tools
+npm run serve        # http://localhost:8080 : serves the site and collects answers
+npm test             # matching rules + data checks
+```
+
+Any static host also works (GitHub Pages, Netlify, …). There, answers are only kept in the
+player's browser; the home page has a "Download answer log" link to export them.
+
+## Layout
+
+```
+index.html, css/, assets/fonts/   page, pixel UI, fonts (Press Start 2P, VT323; OFL)
+js/config.js     tiers, timer, time zone, game list, answer-collection URL
+js/match.js      spelling-forgiving matching, aliases, decoy rule
+js/daily.js      day key (Hawaii time), today's prompts, answers valid on a given day
+js/game.js       intro → prompts → feedback → results, stats, share grid
+js/themes.js     per-game colours and animated pixel backgrounds
+js/sprites.js    original pixel sprites
+data/<game>/prompts.json    answer lists (built; do not hand-edit except Kalani via its seed)
+data/<game>/schedule.json   which prompts are played on which day
+server/collect.mjs          static server + POST /collect → logs/answers.jsonl
+tools/                      data pipeline (below)
+```
+
+## How answers are matched
+
+Input is normalised (case, accents, ʻokina and apostrophes, punctuation, a leading "the/a/an").
+An exact match on a name or alias wins. Otherwise a small number of typos is allowed, scaled by
+length (none for 4 letters or fewer, 1 up to 7, 2 up to 12, then 3). If two answers are equally
+close, nothing is guessed.
+
+Every name known to a game (all its prompts' answers, plus a `vocab` list of non-answers such as
+non-European countries) is used as a decoy: if what you typed is closer to a wrong name than to a
+right one, it is rejected. This is what stops "Australia" from scoring as "Austria".
+
+Prompts marked `strict` (English word-pattern prompts) need exact spelling, since spelling is the point.
+
+## Data pipeline
+
+```
+tools/gen-*.mjs           → tools/seeds/<game>.json      (generated seeds: Europe, Chemistry, Smash, English)
+hand-written                tools/seeds/<game>.json      (Hawaii, Star Wars, Kalani, parts of the others)
+tools/build.mjs <game>    → data/<game>/prompts.json + tools/flags/<game>.build.json
+tools/schedule.mjs all    → data/<game>/schedule.json
+npm run build               all of the above for every game
+```
+
+**Seeds.** Each prompt lists its answers most-commonly-guessed first. An answer is a string, an
+array `[name, alias, …]`, or an object `{ name, aliases, wiki, tier, since }`. Sources:
+- Europe: a hand-checked fact table in `gen-europe.mjs` (EU, euro, Schengen and NATO lists checked against Wikipedia).
+- Chemistry: a 118-element table in `gen-chemistry.mjs` plus hand-written compound prompts.
+- Smash: the Ultimate roster in `gen-smash.mjs` plus hand-written prompts.
+- English: word-pattern prompts computed from the ENABLE word list, with the FrequencyWords list
+  for commonness; literature prompts are hand-written.
+- Hawaii, Star Wars: hand-written lists.
+
+**Rarity.** Two signals are blended: the seed order (a simulated crowd: how likely a player is to
+think of it) and, where an answer has a Wikipedia article, a year of pageviews (a popularity proxy).
+`proxyWeight` sets the blend per game or prompt. Answers are ranked and cut into tiers by
+percentile (10 / 22 / 42 / 64 / 86 / 100 % of the list). Short lists cannot reach the top tiers:
+a 4-answer list tops out at Rare. A `tier` in the seed pins an answer by hand.
+
+**Flags.** The build holds for review any answer where the two signals disagree strongly, and any
+answer whose expected Wikipedia article has no pageviews. Building prints counts only, never
+prompts or answers.
+
+**Freezing.** A rebuild never changes a prompt that is in today's game. Answers carry an optional
+`since` date and are not accepted before it, so additions apply from tomorrow.
+
+**Schedule.** Days are filled 60 days ahead. Each day draws from the prompts that have gone longest
+without being played, spread across categories. Past days and today are never rewritten. Prompts
+start repeating after the pool runs out: Star Wars 15, Smash 22, Hawaii 28, English 35,
+Chemistry 46, Europe 65 prompts.
+
+## Rejected answers
+
+Every submitted answer is logged (game, date, prompt, what was typed, what it matched).
+
+```
+npm run rejects                              # reads logs/answers.jsonl
+node tools/process-rejects.mjs --file answer-log-2026-12-05.json   # a browser export
+node tools/process-rejects.mjs --dry-run
+```
+
+For each answer that was not on the list, Claude (`claude-opus-5-5`, structured output) judges
+whether it is correct for the prompt:
+- valid with confidence ≥ 0.9 → added to `data/<game>/prompts.json` from tomorrow, at tier 4 (Deep Pull)
+- not valid with confidence ≥ 0.9 → recorded as wrong and not asked about again
+- anything else, a refusal, or an error → held in `tools/flags/<game>.rejects.json`
+
+The request uses server-side fallbacks (`fallbacks: "default"`), so if the model declines a request
+another model can complete it. If the whole chain declines, the item is held for review.
+
+Credentials: run `ant auth login` (a Claude Console account), or set `ANTHROPIC_API_KEY`. Without
+either, everything is held for review. If Claude Code warns that its own `/login` is expiring, run
+`/login` first, so Claude Code doesn't switch to the Console sign-in and bill that account.
+
+Added answers survive rebuilds. If a later seed lists the same answer, the seed's version wins.
+
+## Review without spoilers
+
+```
+npm run review               # interactive, all games
+node tools/review.mjs europe --list
+```
+
+Only items whose prompt has already been played on a day that has ended are shown. Everything
+else is shown only as a count. For a build flag you can keep its tier, set a tier, or remove the
+answer as wrong. Those decisions go in `tools/overrides/<game>.json`, which every rebuild applies.
+For a held rejected answer you can add it (choosing the name and tier) or reject it.
+
+## Kalani High School
+
+The Kalani game shows "Coming soon" until it has at least 5 prompts. To add them, write prompts in
+`tools/seeds/kalani.json`, using the shape in `tools/seeds/kalani.example.json`, then run:
+
+```
+node tools/build.mjs kalani --offline
+node tools/schedule.mjs kalani
+```
+
+Its `proxyWeight` is 0, so tiers come only from the order you list answers in, or from tiers you pin.
+
+## Open decisions
+
+These are choices made while building that you may want to change:
+- **Names.** "Daily Deep Cuts" and the tier names (Common, Clever, Sharp, Rare, Deep Pull, One of a
+  Kind) are placeholders. They avoid reusing Krillion's own names (Plankton … One in a Krillion).
+  The points, 10/15/30/60/85/100, follow the design doc.
+- **Day boundary.** New games start at midnight Hawaii time (`TIME_ZONE` in `js/config.js`).
+- **One app or separate sites.** Built as one app with a home page and a themed page per game.
+- **Europe borders.** Kosovo is excluded, so "borders Serbia/Montenegro/…" do not list it. Gibraltar
+  makes Spain and the UK neighbours; Akrotiri and Dhekelia make Cyprus and the UK neighbours.
+- **Rarity is approximate.** The crowd order was estimated by a model, and pageviews are only a proxy.
+  The doc expects hand-tuning; review flags and the rejected-answer log are where that starts.
+- **Added answers start at tier 4.** An answer that only turned up after players typed it was not
+  predicted by the list, so it is assumed rare.
+- **Collecting answers needs a host** that runs `server/collect.mjs`, or another endpoint set in `COLLECT_URL`.
+- **Small pools repeat soon.** Star Wars repeats after about 2 days of fresh prompts at 7 per day;
+  more prompts in the seeds fix this.
+
+## Credits
+
+- Fonts: Press Start 2P and VT323 (each © its Project Authors), SIL Open Font License; see `assets/fonts/`.
+- ENABLE word list (public domain).
+- FrequencyWords by Hermit Dave (MIT), from OpenSubtitles.
+- Wikipedia pageviews via the Wikimedia REST API.
+- Mechanics follow the style of Krillion; all names, art and code here are original.

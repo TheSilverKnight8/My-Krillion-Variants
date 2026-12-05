@@ -1,0 +1,2871 @@
+{
+ "game": "smash",
+ "proxyWeight": 0.3,
+ "vocab": [
+  [
+   "Mario"
+  ],
+  [
+   "Donkey Kong",
+   "DK"
+  ],
+  [
+   "Link"
+  ],
+  [
+   "Samus"
+  ],
+  [
+   "Dark Samus"
+  ],
+  [
+   "Yoshi"
+  ],
+  [
+   "Kirby"
+  ],
+  [
+   "Fox",
+   "Fox McCloud"
+  ],
+  [
+   "Pikachu"
+  ],
+  [
+   "Luigi"
+  ],
+  [
+   "Ness"
+  ],
+  [
+   "Captain Falcon",
+   "Falcon"
+  ],
+  [
+   "Jigglypuff",
+   "Puff"
+  ],
+  [
+   "Peach",
+   "Princess Peach"
+  ],
+  [
+   "Daisy",
+   "Princess Daisy"
+  ],
+  [
+   "Bowser"
+  ],
+  [
+   "Ice Climbers",
+   "Ice Climber",
+   "Popo",
+   "Nana"
+  ],
+  [
+   "Sheik"
+  ],
+  [
+   "Zelda",
+   "Princess Zelda"
+  ],
+  [
+   "Dr. Mario",
+   "Doctor Mario"
+  ],
+  [
+   "Pichu"
+  ],
+  [
+   "Falco",
+   "Falco Lombardi"
+  ],
+  [
+   "Marth"
+  ],
+  [
+   "Lucina"
+  ],
+  [
+   "Young Link"
+  ],
+  [
+   "Ganondorf",
+   "Ganon"
+  ],
+  [
+   "Mewtwo"
+  ],
+  [
+   "Roy"
+  ],
+  [
+   "Chrom"
+  ],
+  [
+   "Mr. Game & Watch",
+   "Game and Watch",
+   "Mr Game and Watch",
+   "G&W"
+  ],
+  [
+   "Meta Knight"
+  ],
+  [
+   "Pit"
+  ],
+  [
+   "Dark Pit",
+   "Pittoo"
+  ],
+  [
+   "Zero Suit Samus",
+   "ZSS"
+  ],
+  [
+   "Wario"
+  ],
+  [
+   "Snake",
+   "Solid Snake"
+  ],
+  [
+   "Ike"
+  ],
+  [
+   "Pokemon Trainer",
+   "Pokémon Trainer",
+   "PT"
+  ],
+  [
+   "Squirtle"
+  ],
+  [
+   "Ivysaur"
+  ],
+  [
+   "Charizard"
+  ],
+  [
+   "Diddy Kong",
+   "Diddy"
+  ],
+  [
+   "Lucas"
+  ],
+  [
+   "Sonic",
+   "Sonic the Hedgehog"
+  ],
+  [
+   "King Dedede",
+   "Dedede",
+   "DDD"
+  ],
+  [
+   "Olimar",
+   "Captain Olimar",
+   "Alph"
+  ],
+  [
+   "Lucario"
+  ],
+  [
+   "R.O.B.",
+   "ROB",
+   "Robot"
+  ],
+  [
+   "Toon Link"
+  ],
+  [
+   "Wolf",
+   "Wolf O'Donnell"
+  ],
+  [
+   "Villager"
+  ],
+  [
+   "Mega Man",
+   "Megaman"
+  ],
+  [
+   "Wii Fit Trainer"
+  ],
+  [
+   "Rosalina & Luma",
+   "Rosalina",
+   "Rosalina and Luma"
+  ],
+  [
+   "Little Mac",
+   "Mac"
+  ],
+  [
+   "Greninja"
+  ],
+  [
+   "Mii Brawler"
+  ],
+  [
+   "Mii Swordfighter"
+  ],
+  [
+   "Mii Gunner"
+  ],
+  [
+   "Palutena"
+  ],
+  [
+   "Pac-Man",
+   "Pacman"
+  ],
+  [
+   "Robin"
+  ],
+  [
+   "Shulk"
+  ],
+  [
+   "Bowser Jr.",
+   "Bowser Jr",
+   "Bowser Junior",
+   "Koopalings"
+  ],
+  [
+   "Duck Hunt",
+   "Duck Hunt Duo"
+  ],
+  [
+   "Ryu"
+  ],
+  [
+   "Ken"
+  ],
+  [
+   "Cloud",
+   "Cloud Strife"
+  ],
+  [
+   "Corrin"
+  ],
+  [
+   "Bayonetta"
+  ],
+  [
+   "Inkling"
+  ],
+  [
+   "Ridley"
+  ],
+  [
+   "Simon",
+   "Simon Belmont"
+  ],
+  [
+   "Richter",
+   "Richter Belmont"
+  ],
+  [
+   "King K. Rool",
+   "King K Rool",
+   "K. Rool",
+   "K Rool"
+  ],
+  [
+   "Isabelle"
+  ],
+  [
+   "Incineroar"
+  ],
+  [
+   "Piranha Plant"
+  ],
+  [
+   "Joker"
+  ],
+  [
+   "Hero"
+  ],
+  [
+   "Banjo & Kazooie",
+   "Banjo",
+   "Banjo and Kazooie",
+   "Banjo-Kazooie"
+  ],
+  [
+   "Terry",
+   "Terry Bogard"
+  ],
+  [
+   "Byleth"
+  ],
+  [
+   "Min Min"
+  ],
+  [
+   "Steve",
+   "Alex",
+   "Minecraft Steve"
+  ],
+  [
+   "Sephiroth"
+  ],
+  [
+   "Pyra/Mythra",
+   "Pyra",
+   "Mythra",
+   "Pyra and Mythra"
+  ],
+  [
+   "Kazuya",
+   "Kazuya Mishima"
+  ],
+  [
+   "Sora"
+  ],
+  "Brawl",
+  "Melee",
+  "Smash 4",
+  "Super Smash Bros. for Wii U",
+  "Master Hand",
+  "Crazy Hand"
+ ],
+ "prompts": [
+  {
+   "id": "ssb-fighter",
+   "cat": "fighters",
+   "text": "Name a playable fighter in Super Smash Bros. Ultimate.",
+   "answers": [
+    {
+     "name": "Mario",
+     "aliases": []
+    },
+    {
+     "name": "Pikachu",
+     "aliases": []
+    },
+    {
+     "name": "Link",
+     "aliases": []
+    },
+    {
+     "name": "Kirby",
+     "aliases": []
+    },
+    {
+     "name": "Fox",
+     "aliases": [
+      "Fox McCloud"
+     ]
+    },
+    {
+     "name": "Donkey Kong",
+     "aliases": [
+      "DK"
+     ]
+    },
+    {
+     "name": "Samus",
+     "aliases": []
+    },
+    {
+     "name": "Luigi",
+     "aliases": []
+    },
+    {
+     "name": "Bowser",
+     "aliases": []
+    },
+    {
+     "name": "Yoshi",
+     "aliases": []
+    },
+    {
+     "name": "Sonic",
+     "aliases": [
+      "Sonic the Hedgehog"
+     ]
+    },
+    {
+     "name": "Peach",
+     "aliases": [
+      "Princess Peach"
+     ]
+    },
+    {
+     "name": "Captain Falcon",
+     "aliases": [
+      "Falcon"
+     ]
+    },
+    {
+     "name": "Jigglypuff",
+     "aliases": [
+      "Puff"
+     ]
+    },
+    {
+     "name": "Ness",
+     "aliases": []
+    },
+    {
+     "name": "Marth",
+     "aliases": []
+    },
+    {
+     "name": "Ganondorf",
+     "aliases": [
+      "Ganon"
+     ]
+    },
+    {
+     "name": "Zelda",
+     "aliases": [
+      "Princess Zelda"
+     ]
+    },
+    {
+     "name": "Sheik",
+     "aliases": []
+    },
+    {
+     "name": "Falco",
+     "aliases": [
+      "Falco Lombardi"
+     ]
+    },
+    {
+     "name": "Snake",
+     "aliases": [
+      "Solid Snake"
+     ]
+    },
+    {
+     "name": "Cloud",
+     "aliases": [
+      "Cloud Strife"
+     ]
+    },
+    {
+     "name": "Joker",
+     "aliases": []
+    },
+    {
+     "name": "Steve",
+     "aliases": [
+      "Alex",
+      "Minecraft Steve"
+     ]
+    },
+    {
+     "name": "Sora",
+     "aliases": []
+    },
+    {
+     "name": "Mewtwo",
+     "aliases": []
+    },
+    {
+     "name": "Meta Knight",
+     "aliases": []
+    },
+    {
+     "name": "Wario",
+     "aliases": []
+    },
+    {
+     "name": "Pit",
+     "aliases": []
+    },
+    {
+     "name": "Lucario",
+     "aliases": []
+    },
+    {
+     "name": "Ike",
+     "aliases": []
+    },
+    {
+     "name": "Roy",
+     "aliases": []
+    },
+    {
+     "name": "King Dedede",
+     "aliases": [
+      "Dedede",
+      "DDD"
+     ]
+    },
+    {
+     "name": "Greninja",
+     "aliases": []
+    },
+    {
+     "name": "Inkling",
+     "aliases": []
+    },
+    {
+     "name": "Ridley",
+     "aliases": []
+    },
+    {
+     "name": "Pac-Man",
+     "aliases": [
+      "Pacman"
+     ]
+    },
+    {
+     "name": "Mega Man",
+     "aliases": [
+      "Megaman"
+     ]
+    },
+    {
+     "name": "Villager",
+     "aliases": []
+    },
+    {
+     "name": "Isabelle",
+     "aliases": []
+    },
+    {
+     "name": "Diddy Kong",
+     "aliases": [
+      "Diddy"
+     ]
+    },
+    {
+     "name": "Bayonetta",
+     "aliases": []
+    },
+    {
+     "name": "Ryu",
+     "aliases": []
+    },
+    {
+     "name": "Ken",
+     "aliases": []
+    },
+    {
+     "name": "Lucina",
+     "aliases": []
+    },
+    {
+     "name": "Young Link",
+     "aliases": []
+    },
+    {
+     "name": "Toon Link",
+     "aliases": []
+    },
+    {
+     "name": "Daisy",
+     "aliases": [
+      "Princess Daisy"
+     ]
+    },
+    {
+     "name": "Dr. Mario",
+     "aliases": [
+      "Doctor Mario"
+     ]
+    },
+    {
+     "name": "Zero Suit Samus",
+     "aliases": [
+      "ZSS"
+     ]
+    },
+    {
+     "name": "Charizard",
+     "aliases": []
+    },
+    {
+     "name": "Incineroar",
+     "aliases": []
+    },
+    {
+     "name": "Sephiroth",
+     "aliases": []
+    },
+    {
+     "name": "Kazuya",
+     "aliases": [
+      "Kazuya Mishima"
+     ]
+    },
+    {
+     "name": "Hero",
+     "aliases": []
+    },
+    {
+     "name": "Terry",
+     "aliases": [
+      "Terry Bogard"
+     ]
+    },
+    {
+     "name": "Banjo & Kazooie",
+     "aliases": [
+      "Banjo",
+      "Banjo and Kazooie",
+      "Banjo-Kazooie"
+     ]
+    },
+    {
+     "name": "Byleth",
+     "aliases": []
+    },
+    {
+     "name": "Pyra/Mythra",
+     "aliases": [
+      "Pyra",
+      "Mythra",
+      "Pyra and Mythra"
+     ]
+    },
+    {
+     "name": "Min Min",
+     "aliases": []
+    },
+    {
+     "name": "Pichu",
+     "aliases": []
+    },
+    {
+     "name": "Lucas",
+     "aliases": []
+    },
+    {
+     "name": "Wolf",
+     "aliases": [
+      "Wolf O'Donnell"
+     ]
+    },
+    {
+     "name": "Little Mac",
+     "aliases": [
+      "Mac"
+     ]
+    },
+    {
+     "name": "Shulk",
+     "aliases": []
+    },
+    {
+     "name": "Robin",
+     "aliases": []
+    },
+    {
+     "name": "Corrin",
+     "aliases": []
+    },
+    {
+     "name": "Chrom",
+     "aliases": []
+    },
+    {
+     "name": "King K. Rool",
+     "aliases": [
+      "King K Rool",
+      "K. Rool",
+      "K Rool"
+     ]
+    },
+    {
+     "name": "Simon",
+     "aliases": [
+      "Simon Belmont"
+     ]
+    },
+    {
+     "name": "Richter",
+     "aliases": [
+      "Richter Belmont"
+     ]
+    },
+    {
+     "name": "Palutena",
+     "aliases": []
+    },
+    {
+     "name": "Rosalina & Luma",
+     "aliases": [
+      "Rosalina",
+      "Rosalina and Luma"
+     ]
+    },
+    {
+     "name": "Bowser Jr.",
+     "aliases": [
+      "Bowser Jr",
+      "Bowser Junior",
+      "Koopalings"
+     ]
+    },
+    {
+     "name": "Olimar",
+     "aliases": [
+      "Captain Olimar",
+      "Alph"
+     ]
+    },
+    {
+     "name": "Ice Climbers",
+     "aliases": [
+      "Ice Climber",
+      "Popo",
+      "Nana"
+     ]
+    },
+    {
+     "name": "Dark Pit",
+     "aliases": [
+      "Pittoo"
+     ]
+    },
+    {
+     "name": "Dark Samus",
+     "aliases": []
+    },
+    {
+     "name": "Mr. Game & Watch",
+     "aliases": [
+      "Game and Watch",
+      "Mr Game and Watch",
+      "G&W"
+     ]
+    },
+    {
+     "name": "R.O.B.",
+     "aliases": [
+      "ROB",
+      "Robot"
+     ]
+    },
+    {
+     "name": "Wii Fit Trainer",
+     "aliases": []
+    },
+    {
+     "name": "Duck Hunt",
+     "aliases": [
+      "Duck Hunt Duo"
+     ]
+    },
+    {
+     "name": "Piranha Plant",
+     "aliases": []
+    },
+    {
+     "name": "Pokemon Trainer",
+     "aliases": [
+      "Pokémon Trainer",
+      "PT"
+     ]
+    },
+    {
+     "name": "Squirtle",
+     "aliases": []
+    },
+    {
+     "name": "Ivysaur",
+     "aliases": []
+    },
+    {
+     "name": "Mii Brawler",
+     "aliases": []
+    },
+    {
+     "name": "Mii Swordfighter",
+     "aliases": []
+    },
+    {
+     "name": "Mii Gunner",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-original64",
+   "cat": "fighters",
+   "text": "Name one of the 12 fighters from the original Super Smash Bros. (N64) roster.",
+   "answers": [
+    {
+     "name": "Mario",
+     "aliases": []
+    },
+    {
+     "name": "Pikachu",
+     "aliases": []
+    },
+    {
+     "name": "Link",
+     "aliases": []
+    },
+    {
+     "name": "Kirby",
+     "aliases": []
+    },
+    {
+     "name": "Fox",
+     "aliases": [
+      "Fox McCloud"
+     ]
+    },
+    {
+     "name": "Donkey Kong",
+     "aliases": [
+      "DK"
+     ]
+    },
+    {
+     "name": "Samus",
+     "aliases": []
+    },
+    {
+     "name": "Luigi",
+     "aliases": []
+    },
+    {
+     "name": "Yoshi",
+     "aliases": []
+    },
+    {
+     "name": "Captain Falcon",
+     "aliases": [
+      "Falcon"
+     ]
+    },
+    {
+     "name": "Jigglypuff",
+     "aliases": [
+      "Puff"
+     ]
+    },
+    {
+     "name": "Ness",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-echo",
+   "cat": "fighters",
+   "text": "Name an Echo Fighter in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Ken",
+     "aliases": []
+    },
+    {
+     "name": "Lucina",
+     "aliases": []
+    },
+    {
+     "name": "Daisy",
+     "aliases": [
+      "Princess Daisy"
+     ]
+    },
+    {
+     "name": "Chrom",
+     "aliases": []
+    },
+    {
+     "name": "Richter",
+     "aliases": [
+      "Richter Belmont"
+     ]
+    },
+    {
+     "name": "Dark Pit",
+     "aliases": [
+      "Pittoo"
+     ]
+    },
+    {
+     "name": "Dark Samus",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-dlc",
+   "cat": "fighters",
+   "text": "Name a Smash Ultimate DLC fighter (Fighters Pass or Piranha Plant).",
+   "answers": [
+    {
+     "name": "Joker",
+     "aliases": []
+    },
+    {
+     "name": "Steve",
+     "aliases": [
+      "Alex",
+      "Minecraft Steve"
+     ]
+    },
+    {
+     "name": "Sora",
+     "aliases": []
+    },
+    {
+     "name": "Sephiroth",
+     "aliases": []
+    },
+    {
+     "name": "Kazuya",
+     "aliases": [
+      "Kazuya Mishima"
+     ]
+    },
+    {
+     "name": "Hero",
+     "aliases": []
+    },
+    {
+     "name": "Terry",
+     "aliases": [
+      "Terry Bogard"
+     ]
+    },
+    {
+     "name": "Banjo & Kazooie",
+     "aliases": [
+      "Banjo",
+      "Banjo and Kazooie",
+      "Banjo-Kazooie"
+     ]
+    },
+    {
+     "name": "Byleth",
+     "aliases": []
+    },
+    {
+     "name": "Pyra/Mythra",
+     "aliases": [
+      "Pyra",
+      "Mythra",
+      "Pyra and Mythra"
+     ]
+    },
+    {
+     "name": "Min Min",
+     "aliases": []
+    },
+    {
+     "name": "Piranha Plant",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-third",
+   "cat": "fighters",
+   "text": "Name a third-party fighter in Smash Ultimate (from a non-Nintendo series).",
+   "answers": [
+    {
+     "name": "Sonic",
+     "aliases": [
+      "Sonic the Hedgehog"
+     ]
+    },
+    {
+     "name": "Snake",
+     "aliases": [
+      "Solid Snake"
+     ]
+    },
+    {
+     "name": "Cloud",
+     "aliases": [
+      "Cloud Strife"
+     ]
+    },
+    {
+     "name": "Joker",
+     "aliases": []
+    },
+    {
+     "name": "Steve",
+     "aliases": [
+      "Alex",
+      "Minecraft Steve"
+     ]
+    },
+    {
+     "name": "Sora",
+     "aliases": []
+    },
+    {
+     "name": "Pac-Man",
+     "aliases": [
+      "Pacman"
+     ]
+    },
+    {
+     "name": "Mega Man",
+     "aliases": [
+      "Megaman"
+     ]
+    },
+    {
+     "name": "Bayonetta",
+     "aliases": []
+    },
+    {
+     "name": "Ryu",
+     "aliases": []
+    },
+    {
+     "name": "Ken",
+     "aliases": []
+    },
+    {
+     "name": "Sephiroth",
+     "aliases": []
+    },
+    {
+     "name": "Kazuya",
+     "aliases": [
+      "Kazuya Mishima"
+     ]
+    },
+    {
+     "name": "Hero",
+     "aliases": []
+    },
+    {
+     "name": "Terry",
+     "aliases": [
+      "Terry Bogard"
+     ]
+    },
+    {
+     "name": "Banjo & Kazooie",
+     "aliases": [
+      "Banjo",
+      "Banjo and Kazooie",
+      "Banjo-Kazooie"
+     ]
+    },
+    {
+     "name": "Simon",
+     "aliases": [
+      "Simon Belmont"
+     ]
+    },
+    {
+     "name": "Richter",
+     "aliases": [
+      "Richter Belmont"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ssb-fe",
+   "cat": "fighters",
+   "text": "Name a Fire Emblem fighter in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Marth",
+     "aliases": []
+    },
+    {
+     "name": "Ike",
+     "aliases": []
+    },
+    {
+     "name": "Roy",
+     "aliases": []
+    },
+    {
+     "name": "Lucina",
+     "aliases": []
+    },
+    {
+     "name": "Byleth",
+     "aliases": []
+    },
+    {
+     "name": "Robin",
+     "aliases": []
+    },
+    {
+     "name": "Corrin",
+     "aliases": []
+    },
+    {
+     "name": "Chrom",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-sword",
+   "cat": "fighters",
+   "text": "Name a Smash Ultimate fighter who fights with a sword or blade.",
+   "answers": [
+    {
+     "name": "Link",
+     "aliases": []
+    },
+    {
+     "name": "Marth",
+     "aliases": []
+    },
+    {
+     "name": "Ganondorf",
+     "aliases": [
+      "Ganon"
+     ]
+    },
+    {
+     "name": "Cloud",
+     "aliases": [
+      "Cloud Strife"
+     ]
+    },
+    {
+     "name": "Steve",
+     "aliases": [
+      "Alex",
+      "Minecraft Steve"
+     ]
+    },
+    {
+     "name": "Sora",
+     "aliases": []
+    },
+    {
+     "name": "Meta Knight",
+     "aliases": []
+    },
+    {
+     "name": "Pit",
+     "aliases": []
+    },
+    {
+     "name": "Ike",
+     "aliases": []
+    },
+    {
+     "name": "Roy",
+     "aliases": []
+    },
+    {
+     "name": "Lucina",
+     "aliases": []
+    },
+    {
+     "name": "Young Link",
+     "aliases": []
+    },
+    {
+     "name": "Toon Link",
+     "aliases": []
+    },
+    {
+     "name": "Sephiroth",
+     "aliases": []
+    },
+    {
+     "name": "Hero",
+     "aliases": []
+    },
+    {
+     "name": "Byleth",
+     "aliases": []
+    },
+    {
+     "name": "Pyra/Mythra",
+     "aliases": [
+      "Pyra",
+      "Mythra",
+      "Pyra and Mythra"
+     ]
+    },
+    {
+     "name": "Shulk",
+     "aliases": []
+    },
+    {
+     "name": "Robin",
+     "aliases": []
+    },
+    {
+     "name": "Corrin",
+     "aliases": []
+    },
+    {
+     "name": "Chrom",
+     "aliases": []
+    },
+    {
+     "name": "Dark Pit",
+     "aliases": [
+      "Pittoo"
+     ]
+    },
+    {
+     "name": "Mii Swordfighter",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-poke",
+   "cat": "fighters",
+   "text": "Name a Pokémon you can play as in Smash Ultimate.",
+   "answers": [
+    {
+     "name": "Pikachu",
+     "aliases": []
+    },
+    {
+     "name": "Jigglypuff",
+     "aliases": [
+      "Puff"
+     ]
+    },
+    {
+     "name": "Mewtwo",
+     "aliases": []
+    },
+    {
+     "name": "Lucario",
+     "aliases": []
+    },
+    {
+     "name": "Greninja",
+     "aliases": []
+    },
+    {
+     "name": "Charizard",
+     "aliases": []
+    },
+    {
+     "name": "Incineroar",
+     "aliases": []
+    },
+    {
+     "name": "Pichu",
+     "aliases": []
+    },
+    {
+     "name": "Squirtle",
+     "aliases": []
+    },
+    {
+     "name": "Ivysaur",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-mario",
+   "cat": "fighters",
+   "text": "Name a Smash Ultimate fighter from the Super Mario series.",
+   "answers": [
+    {
+     "name": "Mario",
+     "aliases": []
+    },
+    {
+     "name": "Luigi",
+     "aliases": []
+    },
+    {
+     "name": "Bowser",
+     "aliases": []
+    },
+    {
+     "name": "Peach",
+     "aliases": [
+      "Princess Peach"
+     ]
+    },
+    {
+     "name": "Daisy",
+     "aliases": [
+      "Princess Daisy"
+     ]
+    },
+    {
+     "name": "Dr. Mario",
+     "aliases": [
+      "Doctor Mario"
+     ]
+    },
+    {
+     "name": "Rosalina & Luma",
+     "aliases": [
+      "Rosalina",
+      "Rosalina and Luma"
+     ]
+    },
+    {
+     "name": "Bowser Jr.",
+     "aliases": [
+      "Bowser Jr",
+      "Bowser Junior",
+      "Koopalings"
+     ]
+    },
+    {
+     "name": "Piranha Plant",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-zelda",
+   "cat": "fighters",
+   "text": "Name a Smash Ultimate fighter from The Legend of Zelda series.",
+   "answers": [
+    {
+     "name": "Link",
+     "aliases": []
+    },
+    {
+     "name": "Ganondorf",
+     "aliases": [
+      "Ganon"
+     ]
+    },
+    {
+     "name": "Zelda",
+     "aliases": [
+      "Princess Zelda"
+     ]
+    },
+    {
+     "name": "Sheik",
+     "aliases": []
+    },
+    {
+     "name": "Young Link",
+     "aliases": []
+    },
+    {
+     "name": "Toon Link",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-kirby",
+   "cat": "fighters",
+   "text": "Name a Smash Ultimate fighter from the Kirby series.",
+   "answers": [
+    {
+     "name": "Kirby",
+     "aliases": []
+    },
+    {
+     "name": "Meta Knight",
+     "aliases": []
+    },
+    {
+     "name": "King Dedede",
+     "aliases": [
+      "Dedede",
+      "DDD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ssb-metroid",
+   "cat": "fighters",
+   "text": "Name a Smash Ultimate fighter from the Metroid series.",
+   "answers": [
+    {
+     "name": "Samus",
+     "aliases": []
+    },
+    {
+     "name": "Ridley",
+     "aliases": []
+    },
+    {
+     "name": "Zero Suit Samus",
+     "aliases": [
+      "ZSS"
+     ]
+    },
+    {
+     "name": "Dark Samus",
+     "aliases": []
+    }
+   ]
+  },
+  {
+   "id": "ssb-starfox",
+   "cat": "fighters",
+   "text": "Name a Smash Ultimate fighter from the Star Fox series.",
+   "answers": [
+    {
+     "name": "Fox",
+     "aliases": [
+      "Fox McCloud"
+     ]
+    },
+    {
+     "name": "Falco",
+     "aliases": [
+      "Falco Lombardi"
+     ]
+    },
+    {
+     "name": "Wolf",
+     "aliases": [
+      "Wolf O'Donnell"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ssb-stage",
+   "cat": "stages",
+   "text": "Name a stage in Smash Ultimate.",
+   "answers": [
+    [
+     "Final Destination",
+     "FD"
+    ],
+    [
+     "Battlefield",
+     "BF"
+    ],
+    [
+     "Pokémon Stadium 2",
+     "Pokemon Stadium 2",
+     "PS2"
+    ],
+    [
+     "Smashville"
+    ],
+    [
+     "Town and City",
+     "T&C"
+    ],
+    [
+     "Small Battlefield",
+     "Small BF"
+    ],
+    [
+     "Kalos Pokémon League",
+     "Kalos",
+     "Kalos Pokemon League"
+    ],
+    [
+     "Lylat Cruise",
+     "Lylat"
+    ],
+    [
+     "Yoshi's Story"
+    ],
+    [
+     "Hollow Bastion"
+    ],
+    [
+     "Pokémon Stadium",
+     "Pokemon Stadium"
+    ],
+    [
+     "Big Battlefield"
+    ],
+    [
+     "Dream Land"
+    ],
+    [
+     "Hyrule Castle"
+    ],
+    [
+     "Northern Cave"
+    ],
+    [
+     "Mushroom Kingdom"
+    ],
+    [
+     "Princess Peach's Castle",
+     "Peach's Castle"
+    ],
+    [
+     "Corneria"
+    ],
+    [
+     "Great Plateau Tower"
+    ],
+    [
+     "Temple"
+    ],
+    [
+     "Fountain of Dreams"
+    ],
+    [
+     "Green Greens"
+    ],
+    [
+     "Onett"
+    ],
+    [
+     "Fourside"
+    ],
+    [
+     "Saffron City"
+    ],
+    [
+     "Brinstar"
+    ],
+    [
+     "Brinstar Depths"
+    ],
+    [
+     "Kongo Jungle"
+    ],
+    [
+     "Kongo Falls"
+    ],
+    [
+     "Jungle Japes"
+    ],
+    [
+     "Delfino Plaza"
+    ],
+    [
+     "Rainbow Cruise"
+    ],
+    [
+     "Mario Circuit"
+    ],
+    [
+     "Luigi's Mansion"
+    ],
+    [
+     "Mario Galaxy"
+    ],
+    [
+     "Mushroomy Kingdom"
+    ],
+    [
+     "Mario Bros."
+    ],
+    [
+     "3D Land"
+    ],
+    [
+     "Golden Plains"
+    ],
+    [
+     "Paper Mario"
+    ],
+    [
+     "Super Mario Maker"
+    ],
+    [
+     "New Donk City Hall"
+    ],
+    [
+     "Super Happy Tree"
+    ],
+    [
+     "Yoshi's Island"
+    ],
+    [
+     "Yoshi's Island (Melee)"
+    ],
+    [
+     "Halberd"
+    ],
+    [
+     "Castle Siege"
+    ],
+    [
+     "Coliseum"
+    ],
+    [
+     "Arena Ferox"
+    ],
+    [
+     "Flat Zone X"
+    ],
+    [
+     "PictoChat 2"
+    ],
+    [
+     "Distant Planet"
+    ],
+    [
+     "Garden of Hope"
+    ],
+    [
+     "Shadow Moses Island"
+    ],
+    [
+     "Green Hill Zone"
+    ],
+    [
+     "Windy Hill Zone"
+    ],
+    [
+     "Wily Castle"
+    ],
+    [
+     "Pac-Land"
+    ],
+    [
+     "Suzaku Castle"
+    ],
+    [
+     "Midgar"
+    ],
+    [
+     "Umbra Clock Tower"
+    ],
+    [
+     "Moray Towers"
+    ],
+    [
+     "Dracula's Castle"
+    ],
+    [
+     "Mementos"
+    ],
+    [
+     "Yggdrasil's Altar"
+    ],
+    [
+     "Spiral Mountain"
+    ],
+    [
+     "King of Fighters Stadium"
+    ],
+    [
+     "Garreg Mach Monastery"
+    ],
+    [
+     "Spring Stadium"
+    ],
+    [
+     "Minecraft World"
+    ],
+    [
+     "Mishima Dojo"
+    ],
+    [
+     "Venom"
+    ],
+    [
+     "Big Blue"
+    ],
+    [
+     "Mute City SNES",
+     "Mute City"
+    ],
+    [
+     "Port Town Aero Dive"
+    ],
+    [
+     "Magicant"
+    ],
+    [
+     "New Pork City"
+    ],
+    [
+     "Spear Pillar"
+    ],
+    [
+     "Unova Pokémon League",
+     "Unova Pokemon League"
+    ],
+    [
+     "Prism Tower"
+    ],
+    [
+     "Mushroom Kingdom II"
+    ],
+    [
+     "Mushroom Kingdom U"
+    ],
+    [
+     "Figure-8 Circuit"
+    ],
+    [
+     "WarioWare, Inc.",
+     "WarioWare Inc"
+    ],
+    [
+     "Gamer"
+    ],
+    [
+     "Skyworld"
+    ],
+    [
+     "Reset Bomb Forest"
+    ],
+    [
+     "Palutena's Temple"
+    ],
+    [
+     "Bridge of Eldin"
+    ],
+    [
+     "Pirate Ship"
+    ],
+    [
+     "Gerudo Valley"
+    ],
+    [
+     "Spirit Train"
+    ],
+    [
+     "Skyloft"
+    ],
+    [
+     "Frigate Orpheon"
+    ],
+    [
+     "Norfair"
+    ],
+    [
+     "75 m"
+    ],
+    [
+     "Planet Zebes"
+    ],
+    [
+     "Gaur Plain"
+    ],
+    [
+     "Find Mii"
+    ],
+    [
+     "Tomodachi Life"
+    ],
+    [
+     "Wii Fit Studio"
+    ],
+    [
+     "Boxing Ring"
+    ],
+    [
+     "Duck Hunt"
+    ],
+    [
+     "Wuhu Island"
+    ],
+    [
+     "Pilotwings"
+    ],
+    [
+     "Living Room"
+    ],
+    [
+     "Balloon Fight"
+    ],
+    [
+     "Hanenbow"
+    ],
+    [
+     "Summit"
+    ],
+    [
+     "Tortimer Island"
+    ],
+    [
+     "Orbital Gate Assault"
+    ],
+    [
+     "The Great Cave Offensive",
+     "Great Cave Offensive"
+    ],
+    [
+     "Mute City"
+    ],
+    [
+     "Big Blue"
+    ],
+    [
+     "Mushroomy Kingdom"
+    ],
+    [
+     "Unova"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-legal-stage",
+   "cat": "stages",
+   "text": "Name a stage commonly legal in competitive Smash Ultimate.",
+   "answers": [
+    [
+     "Battlefield",
+     "BF"
+    ],
+    [
+     "Final Destination",
+     "FD"
+    ],
+    [
+     "Pokémon Stadium 2",
+     "Pokemon Stadium 2",
+     "PS2"
+    ],
+    [
+     "Smashville"
+    ],
+    [
+     "Town and City",
+     "T&C"
+    ],
+    [
+     "Small Battlefield",
+     "Small BF"
+    ],
+    [
+     "Kalos Pokémon League",
+     "Kalos"
+    ],
+    [
+     "Lylat Cruise",
+     "Lylat"
+    ],
+    [
+     "Yoshi's Story"
+    ],
+    [
+     "Hollow Bastion"
+    ],
+    [
+     "Northern Cave"
+    ],
+    [
+     "Yoshi's Island (Brawl)",
+     "Yoshi's Island"
+    ],
+    [
+     "Unova Pokémon League",
+     "Unova"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-item",
+   "cat": "items",
+   "text": "Name an item in Smash Ultimate.",
+   "answers": [
+    [
+     "Smash Ball"
+    ],
+    [
+     "Home-Run Bat",
+     "Home Run Bat",
+     "bat"
+    ],
+    [
+     "Beam Sword"
+    ],
+    [
+     "Hammer"
+    ],
+    [
+     "Bob-omb",
+     "Bobomb",
+     "Bob omb"
+    ],
+    [
+     "Poké Ball",
+     "Poke Ball",
+     "Pokeball"
+    ],
+    [
+     "Assist Trophy"
+    ],
+    [
+     "Fire Flower"
+    ],
+    [
+     "Super Mushroom",
+     "Mushroom"
+    ],
+    [
+     "Poison Mushroom"
+    ],
+    [
+     "Super Star",
+     "Starman",
+     "Star"
+    ],
+    [
+     "Heart Container",
+     "Heart"
+    ],
+    [
+     "Maxim Tomato",
+     "Tomato"
+    ],
+    [
+     "Golden Hammer"
+    ],
+    [
+     "Banana Peel",
+     "Banana"
+    ],
+    [
+     "Green Shell"
+    ],
+    [
+     "Red Shell"
+    ],
+    [
+     "Ray Gun"
+    ],
+    [
+     "Super Scope"
+    ],
+    [
+     "Fan"
+    ],
+    [
+     "Lip's Stick"
+    ],
+    [
+     "Star Rod"
+    ],
+    [
+     "Motion-Sensor Bomb",
+     "Motion Sensor Bomb",
+     "Proximity mine"
+    ],
+    [
+     "Smoke Ball"
+    ],
+    [
+     "Freezie"
+    ],
+    [
+     "Bumper"
+    ],
+    [
+     "Unira"
+    ],
+    [
+     "Gooey Bomb"
+    ],
+    [
+     "Deku Nut"
+    ],
+    [
+     "Party Ball"
+    ],
+    [
+     "Crate"
+    ],
+    [
+     "Barrel"
+    ],
+    [
+     "Capsule"
+    ],
+    [
+     "Blast Box"
+    ],
+    [
+     "Cracker Launcher"
+    ],
+    [
+     "Killing Edge"
+    ],
+    [
+     "Ore Club"
+    ],
+    [
+     "Drill"
+    ],
+    [
+     "Steel Diver"
+    ],
+    [
+     "Bullet Bill"
+    ],
+    [
+     "Boomerang"
+    ],
+    [
+     "Hothead"
+    ],
+    [
+     "Fire Bar"
+    ],
+    [
+     "Beetle"
+    ],
+    [
+     "Back Shield"
+    ],
+    [
+     "Super Leaf"
+    ],
+    [
+     "Super Launch Star"
+    ],
+    [
+     "Bomber"
+    ],
+    [
+     "Killer Eye"
+    ],
+    [
+     "Rocket Belt"
+    ],
+    [
+     "Spring"
+    ],
+    [
+     "Daybreak"
+    ],
+    [
+     "Sandbag"
+    ],
+    [
+     "Death's Scythe"
+    ],
+    [
+     "Banana Gun"
+    ],
+    [
+     "Black Hole"
+    ],
+    [
+     "Boss Galaga"
+    ],
+    [
+     "Rage Blaster"
+    ],
+    [
+     "Staff"
+    ],
+    [
+     "Healing Field"
+    ],
+    [
+     "Fake Smash Ball"
+    ],
+    [
+     "Metal Box"
+    ],
+    [
+     "Lightning"
+    ],
+    [
+     "Timer"
+    ],
+    [
+     "Warp Star"
+    ],
+    [
+     "Dragoon"
+    ],
+    [
+     "Soccer Ball"
+    ],
+    [
+     "Gust Bellows"
+    ],
+    [
+     "Hocotate Bomb"
+    ],
+    [
+     "Ramblin' Evil Mushroom"
+    ],
+    [
+     "Screw Attack"
+    ],
+    [
+     "Franklin Badge"
+    ],
+    [
+     "Bunny Hood"
+    ],
+    [
+     "Food"
+    ],
+    [
+     "Mr. Saturn"
+    ],
+    [
+     "Healing Sprout"
+    ],
+    [
+     "Banana Gun"
+    ],
+    [
+     "Super Mushroom"
+    ],
+    [
+     "Bombchu"
+    ],
+    [
+     "Pitfall"
+    ],
+    [
+     "Mr. Saturn"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-mode",
+   "cat": "modes",
+   "text": "Name a game mode or menu option in Smash Ultimate.",
+   "answers": [
+    [
+     "Smash",
+     "Smash mode",
+     "Versus",
+     "Vs"
+    ],
+    [
+     "World of Light",
+     "Adventure"
+    ],
+    [
+     "Spirits",
+     "Spirits mode"
+    ],
+    [
+     "Classic Mode",
+     "Classic"
+    ],
+    [
+     "Online",
+     "Quickplay"
+    ],
+    [
+     "Training",
+     "Training mode"
+    ],
+    [
+     "Elite Smash",
+     "GSP"
+    ],
+    [
+     "Battle Arenas",
+     "Arenas"
+    ],
+    [
+     "Squad Strike"
+    ],
+    [
+     "Tourney",
+     "Tournament"
+    ],
+    [
+     "Spirit Board"
+    ],
+    [
+     "Home-Run Contest",
+     "Home Run Contest"
+    ],
+    [
+     "Special Smash"
+    ],
+    [
+     "Custom Smash"
+    ],
+    [
+     "Super Sudden Death"
+    ],
+    [
+     "Smashdown"
+    ],
+    [
+     "Mob Smash"
+    ],
+    [
+     "Century Smash"
+    ],
+    [
+     "All-Star Smash",
+     "All Star Smash"
+    ],
+    [
+     "Cruel Smash"
+    ],
+    [
+     "Stamina"
+    ],
+    [
+     "Stage Builder",
+     "Stage Creation"
+    ],
+    [
+     "Mii Fighter"
+    ],
+    [
+     "Vault"
+    ],
+    [
+     "Replays"
+    ],
+    [
+     "Challenges"
+    ],
+    [
+     "Shop"
+    ],
+    [
+     "Dojo"
+    ],
+    [
+     "Spectate"
+    ],
+    [
+     "Background Smash"
+    ],
+    [
+     "Sounds",
+     "Sound Test"
+    ],
+    [
+     "Movies"
+    ],
+    [
+     "Records"
+    ],
+    [
+     "Tips"
+    ],
+    [
+     "amiibo"
+    ],
+    [
+     "Dojo"
+    ],
+    [
+     "Stamina Battle"
+    ],
+    [
+     "Time Battle",
+     "Timed"
+    ],
+    [
+     "Stock Battle",
+     "Stock"
+    ],
+    [
+     "Team Battle",
+     "Teams"
+    ],
+    [
+     "8-Player Smash",
+     "8 player smash"
+    ],
+    [
+     "Spirit Battle"
+    ],
+    [
+     "Online Tourney"
+    ],
+    [
+     "Smash World",
+     "Smash World service"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-boss",
+   "cat": "spirits",
+   "text": "Name a boss you fight in Smash Ultimate's Classic Mode or World of Light.",
+   "answers": [
+    [
+     "Master Hand"
+    ],
+    [
+     "Crazy Hand"
+    ],
+    [
+     "Galeem"
+    ],
+    [
+     "Dharkon"
+    ],
+    [
+     "Giga Bowser"
+    ],
+    [
+     "Ganon"
+    ],
+    [
+     "Rathalos"
+    ],
+    [
+     "Dracula"
+    ],
+    [
+     "Marx"
+    ],
+    [
+     "Galleom"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-spirit-class",
+   "cat": "spirits",
+   "text": "Name a Spirit class or Spirit type in Smash Ultimate.",
+   "answers": [
+    [
+     "Legend"
+    ],
+    [
+     "Ace"
+    ],
+    [
+     "Advanced"
+    ],
+    [
+     "Novice"
+    ],
+    [
+     "Attack"
+    ],
+    [
+     "Shield"
+    ],
+    [
+     "Grab"
+    ],
+    [
+     "Neutral"
+    ],
+    [
+     "Primary"
+    ],
+    [
+     "Support"
+    ],
+    [
+     "Master Spirit",
+     "Master"
+    ],
+    [
+     "Fighter Spirit",
+     "Fighter"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-franchise",
+   "cat": "fighters",
+   "text": "Name a game series with at least one fighter in Smash Ultimate.",
+   "answers": [
+    [
+     "Super Mario",
+     "Mario"
+    ],
+    [
+     "Pokémon",
+     "Pokemon"
+    ],
+    [
+     "The Legend of Zelda",
+     "Zelda",
+     "Legend of Zelda"
+    ],
+    [
+     "Kirby"
+    ],
+    [
+     "Donkey Kong",
+     "DK"
+    ],
+    [
+     "Metroid"
+    ],
+    [
+     "Star Fox",
+     "Starfox"
+    ],
+    [
+     "Fire Emblem"
+    ],
+    [
+     "Sonic the Hedgehog",
+     "Sonic"
+    ],
+    [
+     "Yoshi"
+    ],
+    [
+     "EarthBound",
+     "Mother"
+    ],
+    [
+     "F-Zero",
+     "F Zero"
+    ],
+    [
+     "Final Fantasy"
+    ],
+    [
+     "Kingdom Hearts"
+    ],
+    [
+     "Minecraft"
+    ],
+    [
+     "Street Fighter"
+    ],
+    [
+     "Mega Man",
+     "Megaman"
+    ],
+    [
+     "Pac-Man",
+     "Pacman"
+    ],
+    [
+     "Metal Gear",
+     "Metal Gear Solid"
+    ],
+    [
+     "Animal Crossing"
+    ],
+    [
+     "Splatoon"
+    ],
+    [
+     "Persona"
+    ],
+    [
+     "Tekken"
+    ],
+    [
+     "Castlevania"
+    ],
+    [
+     "Bayonetta"
+    ],
+    [
+     "Kid Icarus"
+    ],
+    [
+     "Xenoblade Chronicles",
+     "Xenoblade"
+    ],
+    [
+     "Pikmin"
+    ],
+    [
+     "Punch-Out!!",
+     "Punch-Out",
+     "Punch Out"
+    ],
+    [
+     "Dragon Quest"
+    ],
+    [
+     "Banjo-Kazooie",
+     "Banjo"
+    ],
+    [
+     "Fatal Fury",
+     "King of Fighters",
+     "SNK"
+    ],
+    [
+     "Ice Climber"
+    ],
+    [
+     "Wario",
+     "WarioWare"
+    ],
+    [
+     "Game & Watch",
+     "Game and Watch"
+    ],
+    [
+     "R.O.B.",
+     "ROB",
+     "Robotic Operating Buddy"
+    ],
+    [
+     "Wii Fit"
+    ],
+    [
+     "Duck Hunt"
+    ],
+    [
+     "ARMS"
+    ],
+    [
+     "Mii"
+    ],
+    [
+     "Super Smash Bros.",
+     "Smash Bros"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-player",
+   "cat": "players",
+   "text": "Name a top competitive Smash Ultimate player (by tag).",
+   "answers": [
+    [
+     "MkLeo",
+     "Leo"
+    ],
+    [
+     "Tweek"
+    ],
+    [
+     "Sparg0",
+     "Sparg0"
+    ],
+    [
+     "Glutonny"
+    ],
+    [
+     "Light"
+    ],
+    [
+     "acola"
+    ],
+    [
+     "Dabuz"
+    ],
+    [
+     "Riddles"
+    ],
+    [
+     "Marss"
+    ],
+    [
+     "Samsora"
+    ],
+    [
+     "Nairo"
+    ],
+    [
+     "ESAM"
+    ],
+    [
+     "Zackray"
+    ],
+    [
+     "Shuton"
+    ],
+    [
+     "Kameme"
+    ],
+    [
+     "Tea"
+    ],
+    [
+     "MuteAce"
+    ],
+    [
+     "Maister"
+    ],
+    [
+     "ZeRo"
+    ],
+    [
+     "Larry Lurr",
+     "LarryLurr"
+    ],
+    [
+     "Cosmos"
+    ],
+    [
+     "Hikaru"
+    ],
+    [
+     "Kola"
+    ],
+    [
+     "Lui$",
+     "Luis"
+    ],
+    [
+     "Miya"
+    ],
+    [
+     "Yoshidora"
+    ],
+    [
+     "Mr. R",
+     "Mr R"
+    ],
+    [
+     "Lea"
+    ],
+    [
+     "Jakal"
+    ],
+    [
+     "Kurama"
+    ],
+    [
+     "Shirayuki"
+    ],
+    [
+     "Abadango"
+    ],
+    [
+     "Raito"
+    ],
+    [
+     "Kome"
+    ],
+    [
+     "Salem"
+    ],
+    [
+     "Mew2King",
+     "M2K"
+    ],
+    [
+     "Quidd"
+    ],
+    [
+     "Fatality"
+    ],
+    [
+     "Ned"
+    ],
+    [
+     "Wrath"
+    ],
+    [
+     "BassMage"
+    ],
+    [
+     "Big D"
+    ],
+    [
+     "Protobanham"
+    ],
+    [
+     "Peabnut"
+    ],
+    [
+     "Sonix"
+    ],
+    [
+     "Myran"
+    ],
+    [
+     "Ouch!?",
+     "Ouch"
+    ],
+    [
+     "Elegant"
+    ],
+    [
+     "Mkbigboss"
+    ],
+    [
+     "Raffi-X"
+    ],
+    [
+     "Zomba"
+    ],
+    [
+     "Lima"
+    ],
+    [
+     "Tarik"
+    ],
+    [
+     "Gackt"
+    ],
+    [
+     "KEN",
+     "Ken (player)"
+    ],
+    [
+     "Cosmos"
+    ],
+    [
+     "Nietono"
+    ],
+    [
+     "Paseriman"
+    ],
+    [
+     "Shogun"
+    ],
+    [
+     "Goblin"
+    ],
+    [
+     "Chag"
+    ],
+    [
+     "Dark Wizzy"
+    ],
+    [
+     "Kurama"
+    ],
+    [
+     "Kiyarash"
+    ],
+    [
+     "Tilde"
+    ],
+    [
+     "Mr.E"
+    ],
+    [
+     "8BitMan"
+    ],
+    [
+     "Dabuz"
+    ]
+   ]
+  },
+  {
+   "id": "ssb-tournament",
+   "cat": "tournaments",
+   "text": "Name a Smash Ultimate tournament or tournament series.",
+   "answers": [
+    [
+     "Evo",
+     "EVO"
+    ],
+    [
+     "Genesis"
+    ],
+    [
+     "Smash Ultimate Summit",
+     "Summit"
+    ],
+    [
+     "The Big House",
+     "Big House"
+    ],
+    [
+     "Super Smash Con",
+     "Smash Con"
+    ],
+    [
+     "CEO"
+    ],
+    [
+     "Pound"
+    ],
+    [
+     "Frosty Faustings"
+    ],
+    [
+     "Glitch"
+    ],
+    [
+     "Kagaribi"
+    ],
+    [
+     "Umebura"
+    ],
+    [
+     "Maesuma"
+    ],
+    [
+     "Mainstage"
+    ],
+    [
+     "Battle of BC",
+     "BoBC"
+    ],
+    [
+     "Collision"
+    ],
+    [
+     "Get On My Level",
+     "GOML"
+    ],
+    [
+     "Smash Factor"
+    ],
+    [
+     "Port Priority"
+    ],
+    [
+     "Let's Make Big Moves",
+     "LMBM"
+    ],
+    [
+     "Riptide"
+    ],
+    [
+     "2GG"
+    ],
+    [
+     "Smash World Tour",
+     "SWT"
+    ],
+    [
+     "Panda Cup"
+    ],
+    [
+     "Ludwig Smash Invitational"
+    ],
+    [
+     "DreamHack"
+    ],
+    [
+     "MomoCon"
+    ],
+    [
+     "Low Tide City"
+    ],
+    [
+     "Thunder Smash"
+    ],
+    [
+     "Supernova"
+    ],
+    [
+     "Double Down"
+    ],
+    [
+     "Sumabato"
+    ],
+    [
+     "Delfino Maine"
+    ],
+    [
+     "Lost Tech City"
+    ],
+    [
+     "Major Upset"
+    ],
+    [
+     "Collision"
+    ],
+    [
+     "Tipped Off"
+    ],
+    [
+     "Ultimate Fighting Arena",
+     "UFA"
+    ],
+    [
+     "Albion"
+    ],
+    [
+     "Syndicate"
+    ],
+    [
+     "Sumabato SP"
+    ]
+   ]
+  }
+ ]
+}

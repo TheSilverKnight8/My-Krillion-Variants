@@ -1,0 +1,2772 @@
+{
+ "game": "starwars",
+ "note": "Canon and Legends. Answers listed most-guessed first (model-estimated); no pageview proxy (Wikipedia covers few of these).",
+ "proxyWeight": 0,
+ "vocab": [
+  "Star Wars",
+  "Lightsaber",
+  "The Force",
+  "Darth",
+  "Clone",
+  "Stormtrooper"
+ ],
+ "prompts": [
+  {
+   "id": "sw-jedi",
+   "cat": "characters",
+   "text": "Name a Jedi (canon or Legends).",
+   "answers": [
+    [
+     "Luke Skywalker",
+     "Luke"
+    ],
+    [
+     "Obi-Wan Kenobi",
+     "Obi-Wan",
+     "Obi Wan",
+     "Ben Kenobi",
+     "Kenobi"
+    ],
+    [
+     "Yoda"
+    ],
+    [
+     "Anakin Skywalker",
+     "Anakin"
+    ],
+    [
+     "Qui-Gon Jinn",
+     "Qui-Gon",
+     "Qui Gon"
+    ],
+    [
+     "Mace Windu",
+     "Windu"
+    ],
+    [
+     "Ahsoka Tano",
+     "Ahsoka"
+    ],
+    [
+     "Rey",
+     "Rey Skywalker"
+    ],
+    [
+     "Kit Fisto"
+    ],
+    [
+     "Plo Koon"
+    ],
+    [
+     "Ki-Adi-Mundi"
+    ],
+    [
+     "Aayla Secura"
+    ],
+    [
+     "Luminara Unduli"
+    ],
+    [
+     "Barriss Offee"
+    ],
+    [
+     "Shaak Ti"
+    ],
+    [
+     "Kanan Jarrus",
+     "Kanan",
+     "Caleb Dume"
+    ],
+    [
+     "Ezra Bridger",
+     "Ezra"
+    ],
+    [
+     "Cal Kestis",
+     "Cal"
+    ],
+    [
+     "Cere Junda"
+    ],
+    [
+     "Eeth Koth"
+    ],
+    [
+     "Saesee Tiin"
+    ],
+    [
+     "Agen Kolar"
+    ],
+    [
+     "Depa Billaba"
+    ],
+    [
+     "Yaddle"
+    ],
+    [
+     "Count Dooku",
+     "Dooku"
+    ],
+    [
+     "Jocasta Nu"
+    ],
+    [
+     "Quinlan Vos"
+    ],
+    [
+     "Kyle Katarn"
+    ],
+    [
+     "Mara Jade",
+     "Mara Jade Skywalker"
+    ],
+    [
+     "Corran Horn"
+    ],
+    [
+     "Jacen Solo"
+    ],
+    [
+     "Jaina Solo"
+    ],
+    [
+     "Anakin Solo"
+    ],
+    [
+     "Kyp Durron"
+    ],
+    [
+     "Revan"
+    ],
+    [
+     "Bastila Shan"
+    ],
+    [
+     "Nomi Sunrider"
+    ],
+    [
+     "Ulic Qel-Droma"
+    ],
+    [
+     "Grogu",
+     "Baby Yoda",
+     "Din Grogu"
+    ],
+    [
+     "Ben Solo"
+    ],
+    [
+     "Leia Organa",
+     "Leia",
+     "Princess Leia"
+    ],
+    [
+     "Sol",
+     "Master Sol"
+    ],
+    [
+     "Indara"
+    ],
+    [
+     "Osha Aniseya",
+     "Osha"
+    ],
+    [
+     "Vernestra Rwoh"
+    ],
+    [
+     "Avar Kriss"
+    ],
+    [
+     "Stellan Gios"
+    ],
+    [
+     "Oppo Rancisis"
+    ],
+    [
+     "Even Piell"
+    ],
+    [
+     "Adi Gallia"
+    ],
+    [
+     "Stass Allie"
+    ],
+    [
+     "Coleman Kcaj"
+    ],
+    [
+     "Pong Krell"
+    ],
+    [
+     "Tera Sinube"
+    ],
+    [
+     "Cin Drallig"
+    ],
+    [
+     "Dass Jennir"
+    ],
+    [
+     "Kreia"
+    ],
+    [
+     "Jolee Bindo"
+    ],
+    [
+     "Juhani"
+    ],
+    [
+     "Zayne Carrick"
+    ],
+    [
+     "Cade Skywalker"
+    ],
+    [
+     "Ben Skywalker"
+    ],
+    [
+     "Vima Sunrider"
+    ],
+    [
+     "Arca Jeth"
+    ],
+    [
+     "Vodo-Siosk Baas"
+    ],
+    [
+     "Tsui Choi"
+    ],
+    [
+     "Ferus Olin"
+    ],
+    [
+     "Kam Solusar"
+    ],
+    [
+     "Tionne Solusar",
+     "Tionne"
+    ],
+    [
+     "Cilghal"
+    ],
+    [
+     "Rahm Kota"
+    ],
+    [
+     "Trilla Suduri"
+    ],
+    [
+     "Taron Malicos"
+    ],
+    [
+     "Eno Cordova"
+    ],
+    [
+     "Bode Akuna"
+    ],
+    [
+     "Keeve Trennis"
+    ],
+    [
+     "Reath Silas"
+    ],
+    [
+     "Elzar Mann"
+    ],
+    [
+     "Porter Engle"
+    ],
+    [
+     "Sskeer"
+    ],
+    [
+     "Ky Narec"
+    ]
+   ]
+  },
+  {
+   "id": "sw-sith",
+   "cat": "characters",
+   "text": "Name a Sith (canon or Legends).",
+   "answers": [
+    [
+     "Darth Vader",
+     "Vader"
+    ],
+    [
+     "Darth Sidious",
+     "Sidious",
+     "Palpatine",
+     "Emperor Palpatine",
+     "Sheev Palpatine",
+     "The Emperor"
+    ],
+    [
+     "Darth Maul",
+     "Maul"
+    ],
+    [
+     "Count Dooku",
+     "Darth Tyranus",
+     "Dooku",
+     "Tyranus"
+    ],
+    [
+     "Darth Plagueis",
+     "Plagueis"
+    ],
+    [
+     "Darth Bane",
+     "Bane"
+    ],
+    [
+     "Darth Revan",
+     "Revan"
+    ],
+    [
+     "Darth Malak",
+     "Malak"
+    ],
+    [
+     "Darth Nihilus",
+     "Nihilus"
+    ],
+    [
+     "Darth Sion",
+     "Sion"
+    ],
+    [
+     "Darth Traya",
+     "Traya",
+     "Kreia"
+    ],
+    [
+     "Darth Zannah",
+     "Zannah"
+    ],
+    [
+     "Exar Kun"
+    ],
+    [
+     "Marka Ragnos"
+    ],
+    [
+     "Naga Sadow"
+    ],
+    [
+     "Freedon Nadd"
+    ],
+    [
+     "Darth Krayt",
+     "Krayt"
+    ],
+    [
+     "Darth Caedus",
+     "Caedus"
+    ],
+    [
+     "Darth Talon",
+     "Talon"
+    ],
+    [
+     "Darth Andeddu"
+    ],
+    [
+     "Darth Malgus",
+     "Malgus"
+    ],
+    [
+     "Vitiate",
+     "Valkorion",
+     "Sith Emperor"
+    ],
+    [
+     "Darth Desolous"
+    ],
+    [
+     "Darth Phobos"
+    ],
+    [
+     "Darth Maladi"
+    ],
+    [
+     "Darth Wyyrlok"
+    ],
+    [
+     "Darth Nihl"
+    ],
+    [
+     "Darth Cognus"
+    ],
+    [
+     "Darth Gravid"
+    ],
+    [
+     "Darth Tenebrous"
+    ],
+    [
+     "Darth Ruyn"
+    ],
+    [
+     "Darth Momin"
+    ],
+    [
+     "Savage Opress"
+    ],
+    [
+     "Asajj Ventress",
+     "Ventress"
+    ],
+    [
+     "Starkiller",
+     "Galen Marek",
+     "Darth Starkiller"
+    ],
+    [
+     "Lumiya"
+    ],
+    [
+     "Darth Atrius"
+    ],
+    [
+     "Darth Rivan"
+    ],
+    [
+     "Darth Scabrous"
+    ],
+    [
+     "Darth Millennial"
+    ],
+    [
+     "Darth Zash"
+    ],
+    [
+     "Darth Baras"
+    ],
+    [
+     "Darth Marr"
+    ],
+    [
+     "Darth Jadus"
+    ],
+    [
+     "Darth Thanaton"
+    ],
+    [
+     "Darth Angral"
+    ],
+    [
+     "Ajunta Pall"
+    ],
+    [
+     "XoXaan"
+    ],
+    [
+     "Tulak Hord"
+    ],
+    [
+     "Lord Kaan",
+     "Skere Kaan"
+    ],
+    [
+     "Darth Ruin"
+    ]
+   ]
+  },
+  {
+   "id": "sw-planet",
+   "cat": "planets",
+   "text": "Name a planet or moon in Star Wars.",
+   "answers": [
+    "Tatooine",
+    "Hoth",
+    [
+     "Endor",
+     "Forest Moon of Endor"
+    ],
+    "Naboo",
+    "Coruscant",
+    "Dagobah",
+    "Alderaan",
+    "Bespin",
+    "Kashyyyk",
+    "Mustafar",
+    "Kamino",
+    "Geonosis",
+    "Jakku",
+    [
+     "Yavin 4",
+     "Yavin IV",
+     "Yavin"
+    ],
+    "Mandalore",
+    "Lothal",
+    "Utapau",
+    "Felucia",
+    "Mygeeto",
+    "Saleucami",
+    "Cato Neimoidia",
+    "Dantooine",
+    "Scarif",
+    "Jedha",
+    "Exegol",
+    "Crait",
+    [
+     "Starkiller Base",
+     "Ilum"
+    ],
+    "Takodana",
+    "D'Qar",
+    "Ahch-To",
+    [
+     "Cantonica",
+     "Canto Bight"
+    ],
+    "Ryloth",
+    "Dathomir",
+    "Kessel",
+    "Corellia",
+    [
+     "Mon Cala",
+     "Dac"
+    ],
+    "Christophsis",
+    "Umbara",
+    "Ord Mantell",
+    "Bogano",
+    "Zeffo",
+    "Nevarro",
+    "Sorgan",
+    "Arvala-7",
+    "Trask",
+    "Tython",
+    [
+     "Korriban",
+     "Moraband"
+    ],
+    "Malachor",
+    "Lah'mu",
+    "Eadu",
+    "Wobani",
+    "Savareen",
+    "Vandor",
+    "Pasaana",
+    "Kijimi",
+    "Kef Bir",
+    "Ajan Kloss",
+    "Batuu",
+    "Bracca",
+    "Atollon",
+    "Ferrix",
+    "Aldhani",
+    "Morlana One",
+    "Niamos",
+    "Narkina 5",
+    "Mina-Rau",
+    "Kenari",
+    "Ghorman",
+    "Rattatak",
+    "Dxun",
+    "Onderon",
+    "Taris",
+    "Manaan",
+    "Telos",
+    "Nar Shaddaa",
+    "Nal Hutta",
+    "Bakura",
+    "Byss",
+    "Wayland",
+    "Myrkr",
+    "Thyferra",
+    "Kuat",
+    "Fondor",
+    "Bothawui",
+    "Sullust",
+    "Rodia",
+    "Kalee",
+    "Zonama Sekot",
+    "Hapes",
+    "Ithor",
+    "Polis Massa",
+    "Florrum",
+    "Jabiim",
+    "Rhen Var",
+    "Koboh",
+    "Jedha City",
+    "Peridea",
+    "Seatos",
+    "Corvus",
+    "Tanalorr",
+    "Morak",
+    "Plazir-15",
+    "Glavis",
+    "Tython",
+    "Abafar",
+    "Mortis",
+    "Zygerria",
+    "Rishi",
+    "Lola Sayu",
+    "Vanqor",
+    "Raxus",
+    "Serenno",
+    "Toydaria",
+    "Iego",
+    "Ansion",
+    "Cerea",
+    "Shili",
+    "Iridonia",
+    "Chandrila",
+    "Hosnian Prime",
+    "Ord Mantell",
+    "Mimban",
+    "Numidian Prime",
+    "Kef Bir",
+    "Jakku"
+   ]
+  },
+  {
+   "id": "sw-species",
+   "cat": "races",
+   "text": "Name an alien species in Star Wars.",
+   "answers": [
+    [
+     "Wookiee",
+     "Wookie",
+     "Wookiees"
+    ],
+    [
+     "Ewok",
+     "Ewoks"
+    ],
+    [
+     "Hutt",
+     "Hutts"
+    ],
+    [
+     "Rodian"
+    ],
+    [
+     "Twi'lek",
+     "Twilek"
+    ],
+    [
+     "Tusken Raider",
+     "Tusken",
+     "Sand People"
+    ],
+    [
+     "Gungan"
+    ],
+    [
+     "Mon Calamari",
+     "Mon Cala"
+    ],
+    [
+     "Sullustan"
+    ],
+    [
+     "Bothan"
+    ],
+    [
+     "Trandoshan"
+    ],
+    [
+     "Togruta"
+    ],
+    [
+     "Zabrak"
+    ],
+    [
+     "Chiss"
+    ],
+    [
+     "Gamorrean"
+    ],
+    [
+     "Ithorian",
+     "Hammerhead"
+    ],
+    [
+     "Kel Dor"
+    ],
+    [
+     "Nautolan"
+    ],
+    [
+     "Duros"
+    ],
+    [
+     "Geonosian"
+    ],
+    [
+     "Kaminoan"
+    ],
+    [
+     "Neimoidian"
+    ],
+    [
+     "Toydarian"
+    ],
+    [
+     "Dug"
+    ],
+    [
+     "Weequay"
+    ],
+    [
+     "Ugnaught"
+    ],
+    [
+     "Lasat"
+    ],
+    [
+     "Pau'an"
+    ],
+    [
+     "Utai"
+    ],
+    [
+     "Besalisk"
+    ],
+    [
+     "Cerean"
+    ],
+    [
+     "Iktotchi"
+    ],
+    [
+     "Quarren"
+    ],
+    [
+     "Mirialan"
+    ],
+    [
+     "Clawdite"
+    ],
+    [
+     "Zygerrian"
+    ],
+    [
+     "Kaleesh"
+    ],
+    [
+     "Aqualish"
+    ],
+    [
+     "Abednedo"
+    ],
+    [
+     "Talz"
+    ],
+    [
+     "Gran"
+    ],
+    [
+     "Ortolan"
+    ],
+    [
+     "Aleena"
+    ],
+    [
+     "Gotal"
+    ],
+    [
+     "Devaronian"
+    ],
+    [
+     "Nikto"
+    ],
+    [
+     "Skakoan"
+    ],
+    [
+     "Muun"
+    ],
+    [
+     "Umbaran"
+    ],
+    [
+     "Lurmen"
+    ],
+    [
+     "Anzellan"
+    ],
+    [
+     "Dathomirian"
+    ],
+    [
+     "Kyuzo"
+    ],
+    [
+     "Ongree"
+    ],
+    [
+     "Selkath"
+    ],
+    [
+     "Yuuzhan Vong"
+    ],
+    [
+     "Ssi-ruuk"
+    ],
+    [
+     "Noghri"
+    ],
+    [
+     "Barabel"
+    ],
+    [
+     "Yevetha"
+    ],
+    [
+     "Vratix"
+    ],
+    [
+     "Kubaz"
+    ],
+    [
+     "Pyke"
+    ],
+    [
+     "Mustafarian"
+    ],
+    [
+     "Grindalid"
+    ],
+    [
+     "Mythrol"
+    ],
+    [
+     "Anomid"
+    ],
+    [
+     "Arcona"
+    ],
+    [
+     "Bith"
+    ],
+    [
+     "Chadra-Fan"
+    ],
+    [
+     "Dowutin"
+    ],
+    [
+     "Drall"
+    ],
+    [
+     "Falleen"
+    ],
+    [
+     "Givin"
+    ],
+    [
+     "Herglic"
+    ],
+    [
+     "Kowakian monkey-lizard"
+    ],
+    [
+     "Lannik"
+    ],
+    [
+     "Melitto"
+    ],
+    [
+     "Nosaurian"
+    ],
+    [
+     "Ovissian"
+    ],
+    [
+     "Patrolian"
+    ],
+    [
+     "Quermian"
+    ],
+    [
+     "Rakata"
+    ],
+    [
+     "Shistavanen"
+    ],
+    [
+     "Snivvian"
+    ],
+    [
+     "Sakiyan"
+    ],
+    [
+     "Tognath"
+    ],
+    [
+     "Trianii"
+    ],
+    [
+     "Vurk"
+    ],
+    [
+     "Xexto"
+    ],
+    [
+     "Yarkora"
+    ],
+    [
+     "Zeltron"
+    ]
+   ]
+  },
+  {
+   "id": "sw-faction",
+   "cat": "factions",
+   "text": "Name a faction or organization in Star Wars.",
+   "answers": [
+    [
+     "Galactic Empire",
+     "Empire",
+     "The Empire"
+    ],
+    [
+     "Rebel Alliance",
+     "Rebellion",
+     "Rebels",
+     "Alliance to Restore the Republic"
+    ],
+    [
+     "Galactic Republic",
+     "Republic",
+     "Old Republic"
+    ],
+    [
+     "Jedi Order",
+     "Jedi"
+    ],
+    [
+     "Sith",
+     "Sith Order"
+    ],
+    [
+     "First Order"
+    ],
+    [
+     "Resistance"
+    ],
+    [
+     "Separatists",
+     "CIS",
+     "Confederacy of Independent Systems",
+     "Separatist Alliance"
+    ],
+    [
+     "Trade Federation"
+    ],
+    [
+     "Hutt Cartel",
+     "Hutt Clan",
+     "Hutts"
+    ],
+    [
+     "Mandalorians",
+     "Mandalorian"
+    ],
+    [
+     "Death Watch"
+    ],
+    [
+     "Crimson Dawn"
+    ],
+    [
+     "Black Sun"
+    ],
+    [
+     "Pyke Syndicate",
+     "Pykes"
+    ],
+    [
+     "InterGalactic Banking Clan",
+     "Banking Clan"
+    ],
+    [
+     "Techno Union"
+    ],
+    [
+     "New Republic"
+    ],
+    [
+     "Knights of Ren"
+    ],
+    [
+     "Inquisitorius",
+     "Inquisitors"
+    ],
+    [
+     "Nightsisters"
+    ],
+    [
+     "Partisans",
+     "Saw Gerrera's Partisans"
+    ],
+    [
+     "Imperial Remnant"
+    ],
+    [
+     "Shadow Collective"
+    ],
+    [
+     "Bounty Hunters' Guild",
+     "Bounty Hunters Guild",
+     "Guild"
+    ],
+    [
+     "Phoenix Squadron"
+    ],
+    [
+     "Rogue Squadron"
+    ],
+    [
+     "Clone Force 99",
+     "Bad Batch"
+    ],
+    [
+     "501st Legion",
+     "501st"
+    ],
+    [
+     "Galactic Alliance"
+    ],
+    [
+     "Chiss Ascendancy"
+    ],
+    [
+     "One Sith"
+    ],
+    [
+     "Sith Empire"
+    ],
+    [
+     "Galactic Senate",
+     "Senate"
+    ],
+    [
+     "Imperial Security Bureau",
+     "ISB"
+    ],
+    [
+     "Grand Army of the Republic",
+     "Clone Army",
+     "GAR"
+    ],
+    [
+     "Corporate Sector Authority"
+    ],
+    [
+     "Zann Consortium"
+    ],
+    [
+     "Hapes Consortium"
+    ],
+    [
+     "Sith Eternal"
+    ],
+    [
+     "Final Order"
+    ],
+    [
+     "Nihil"
+    ],
+    [
+     "Path of the Open Hand"
+    ],
+    [
+     "Children of the Watch",
+     "The Watch",
+     "Tribe"
+    ],
+    [
+     "Royal Guard",
+     "Imperial Royal Guard"
+    ],
+    [
+     "Jedi Temple Guard"
+    ],
+    [
+     "Commerce Guild"
+    ],
+    [
+     "Kanjiklub"
+    ],
+    [
+     "Guavian Death Gang"
+    ],
+    [
+     "Cloud-Riders",
+     "Enfys Nest's gang"
+    ],
+    [
+     "Spectres"
+    ],
+    [
+     "Ghost crew"
+    ],
+    [
+     "Red Squadron"
+    ],
+    [
+     "Gold Squadron"
+    ],
+    [
+     "Wraith Squadron"
+    ],
+    [
+     "Black Squadron"
+    ],
+    [
+     "Ohnaka Gang",
+     "Hondo's pirates"
+    ],
+    [
+     "Mandalorian Neo-Crusaders"
+    ],
+    [
+     "New Sith Order",
+     "New Sith"
+    ],
+    [
+     "Brotherhood of Darkness"
+    ],
+    [
+     "True Mandalorians"
+    ],
+    [
+     "Peace Brigade"
+    ],
+    [
+     "Bothan Spynet"
+    ],
+    [
+     "Rebel Alliance Intelligence"
+    ],
+    [
+     "Imperial Navy"
+    ],
+    [
+     "Imperial Army"
+    ],
+    [
+     "Stormtrooper Corps"
+    ],
+    [
+     "Coruscant Guard"
+    ],
+    [
+     "Shadow Council"
+    ]
+   ]
+  },
+  {
+   "id": "sw-ship",
+   "cat": "ships",
+   "text": "Name a starship or class of starship in Star Wars.",
+   "answers": [
+    [
+     "Millennium Falcon",
+     "Falcon"
+    ],
+    [
+     "X-wing",
+     "X wing"
+    ],
+    [
+     "TIE fighter",
+     "TIE"
+    ],
+    [
+     "Star Destroyer",
+     "Imperial Star Destroyer"
+    ],
+    [
+     "Death Star"
+    ],
+    [
+     "Slave I",
+     "Slave 1",
+     "Firespray"
+    ],
+    [
+     "A-wing"
+    ],
+    [
+     "Y-wing"
+    ],
+    [
+     "B-wing"
+    ],
+    [
+     "Executor",
+     "Super Star Destroyer"
+    ],
+    [
+     "TIE Interceptor"
+    ],
+    [
+     "TIE Advanced",
+     "TIE Advanced x1"
+    ],
+    [
+     "Naboo starfighter",
+     "N-1",
+     "N-1 starfighter"
+    ],
+    [
+     "Jedi starfighter",
+     "Delta-7",
+     "Delta-7 Aethersprite"
+    ],
+    [
+     "Ghost"
+    ],
+    [
+     "Razor Crest"
+    ],
+    [
+     "Tantive IV",
+     "Tantive 4",
+     "Blockade runner"
+    ],
+    [
+     "Home One"
+    ],
+    [
+     "Snowspeeder"
+    ],
+    [
+     "Lambda-class shuttle",
+     "Imperial shuttle",
+     "Lambda shuttle"
+    ],
+    [
+     "LAAT",
+     "Republic gunship",
+     "LAAT gunship"
+    ],
+    [
+     "Venator",
+     "Venator-class Star Destroyer"
+    ],
+    [
+     "Acclamator"
+    ],
+    [
+     "Mon Calamari cruiser",
+     "MC80"
+    ],
+    [
+     "Nebulon-B frigate",
+     "Nebulon-B"
+    ],
+    [
+     "CR90 corvette",
+     "Corellian corvette",
+     "CR90"
+    ],
+    [
+     "Gozanti"
+    ],
+    [
+     "U-wing"
+    ],
+    [
+     "TIE Silencer"
+    ],
+    [
+     "Supremacy"
+    ],
+    [
+     "Raddus"
+    ],
+    [
+     "Phantom"
+    ],
+    [
+     "Ebon Hawk"
+    ],
+    [
+     "Outrider"
+    ],
+    [
+     "Rogue Shadow"
+    ],
+    [
+     "Virago"
+    ],
+    [
+     "Hound's Tooth"
+    ],
+    [
+     "Scimitar",
+     "Sith Infiltrator"
+    ],
+    [
+     "Solar sailer",
+     "Punworcca"
+    ],
+    [
+     "Invisible Hand"
+    ],
+    [
+     "Malevolence"
+    ],
+    [
+     "Twilight"
+    ],
+    [
+     "Havoc Marauder"
+    ],
+    [
+     "Stinger Mantis",
+     "Mantis"
+    ],
+    [
+     "Upsilon-class shuttle",
+     "Kylo Ren's shuttle"
+    ],
+    [
+     "TIE Whisper"
+    ],
+    [
+     "TIE Striker"
+    ],
+    [
+     "TIE Bomber"
+    ],
+    [
+     "TIE Defender"
+    ],
+    [
+     "E-wing"
+    ],
+    [
+     "K-wing"
+    ],
+    [
+     "Z-95 Headhunter",
+     "Headhunter"
+    ],
+    [
+     "ARC-170"
+    ],
+    [
+     "V-wing"
+    ],
+    [
+     "Eta-2",
+     "Eta-2 Actis"
+    ],
+    [
+     "Vulture droid"
+    ],
+    [
+     "Tri-fighter",
+     "droid tri-fighter"
+    ],
+    [
+     "Droid control ship",
+     "Lucrehulk"
+    ],
+    [
+     "Naboo Royal Starship"
+    ],
+    [
+     "Lusankya"
+    ],
+    [
+     "Chimaera"
+    ],
+    [
+     "Dreadnought",
+     "Mandator",
+     "Fulminatrix"
+    ],
+    [
+     "Resurgent-class Star Destroyer",
+     "Finalizer"
+    ],
+    [
+     "Hammerhead corvette"
+    ],
+    [
+     "GR-75 transport",
+     "Rebel transport"
+    ],
+    [
+     "Sentinel-class landing craft"
+    ],
+    [
+     "Theta-class shuttle"
+    ],
+    [
+     "Nu-class attack shuttle"
+    ],
+    [
+     "Providence-class carrier"
+    ],
+    [
+     "Munificent-class frigate"
+    ],
+    [
+     "Recusant-class destroyer"
+    ],
+    [
+     "Trade Federation battleship"
+    ],
+    [
+     "Hyena bomber"
+    ],
+    [
+     "Belbullab-22",
+     "Soulless One"
+    ],
+    [
+     "Gauntlet"
+    ],
+    [
+     "Punishing One"
+    ],
+    [
+     "IG-2000"
+    ],
+    [
+     "Jade Shadow"
+    ],
+    [
+     "Interdictor",
+     "Interdictor-class"
+    ],
+    [
+     "Arquitens"
+    ],
+    [
+     "Fang fighter"
+    ],
+    [
+     "YT-1300"
+    ],
+    [
+     "YT-2400"
+    ],
+    [
+     "VCX-100"
+    ],
+    [
+     "HWK-290"
+    ]
+   ]
+  },
+  {
+   "id": "sw-droid",
+   "cat": "characters",
+   "text": "Name a droid or droid type in Star Wars.",
+   "answers": [
+    [
+     "R2-D2",
+     "R2",
+     "Artoo",
+     "R2D2"
+    ],
+    [
+     "C-3PO",
+     "C3PO",
+     "Threepio",
+     "3PO"
+    ],
+    [
+     "BB-8",
+     "BB8"
+    ],
+    [
+     "K-2SO",
+     "K2SO",
+     "K2"
+    ],
+    [
+     "IG-88",
+     "IG88"
+    ],
+    [
+     "IG-11",
+     "IG11"
+    ],
+    [
+     "BD-1",
+     "BD1"
+    ],
+    [
+     "Chopper",
+     "C1-10P"
+    ],
+    [
+     "R5-D4",
+     "R5"
+    ],
+    [
+     "4-LOM"
+    ],
+    [
+     "D-O"
+    ],
+    [
+     "L3-37"
+    ],
+    [
+     "HK-47"
+    ],
+    [
+     "BT-1"
+    ],
+    [
+     "0-0-0",
+     "Triple-Zero"
+    ],
+    [
+     "AP-5"
+    ],
+    [
+     "Huyang"
+    ],
+    [
+     "R4-P17"
+    ],
+    [
+     "Battle droid",
+     "B1 battle droid",
+     "B1",
+     "Roger roger"
+    ],
+    [
+     "Droideka",
+     "Destroyer droid"
+    ],
+    [
+     "Super battle droid",
+     "B2"
+    ],
+    [
+     "MagnaGuard",
+     "IG-100 MagnaGuard"
+    ],
+    [
+     "Gonk droid",
+     "GNK droid",
+     "Gonk"
+    ],
+    [
+     "Mouse droid",
+     "MSE-6"
+    ],
+    [
+     "2-1B"
+    ],
+    [
+     "EV-9D9"
+    ],
+    [
+     "Zero",
+     "Q9-0"
+    ],
+    [
+     "WAC-47"
+    ],
+    [
+     "B2EMO"
+    ],
+    [
+     "Probe droid",
+     "Viper probe droid"
+    ],
+    [
+     "Medical droid"
+    ],
+    [
+     "Protocol droid"
+    ],
+    [
+     "Astromech",
+     "Astromech droid"
+    ],
+    [
+     "Assassin droid"
+    ],
+    [
+     "Interrogation droid",
+     "IT-O"
+    ],
+    [
+     "KX-series security droid",
+     "KX droid",
+     "security droid"
+    ],
+    [
+     "Buzz droid"
+    ],
+    [
+     "Spider droid",
+     "Dwarf spider droid"
+    ],
+    [
+     "Tactical droid"
+    ],
+    [
+     "Commando droid"
+    ],
+    [
+     "Seeker droid"
+    ],
+    [
+     "Pit droid"
+    ],
+    [
+     "Power droid"
+    ],
+    [
+     "Treadwell droid"
+    ],
+    [
+     "Labor droid"
+    ],
+    [
+     "R4-G9"
+    ],
+    [
+     "R3-S6",
+     "Goldie"
+    ],
+    [
+     "Q-7N"
+    ],
+    [
+     "T3-M4"
+    ],
+    [
+     "G0-T0"
+    ],
+    [
+     "BB-9E"
+    ],
+    [
+     "SM-33"
+    ],
+    [
+     "R0-4LO"
+    ],
+    [
+     "PZ-4CO"
+    ],
+    [
+     "R2-Q5"
+    ],
+    [
+     "TC-14"
+    ],
+    [
+     "RA-7"
+    ],
+    [
+     "8D8"
+    ],
+    [
+     "U9-C4"
+    ]
+   ]
+  },
+  {
+   "id": "sw-bounty-hunter",
+   "cat": "characters",
+   "text": "Name a bounty hunter in Star Wars.",
+   "answers": [
+    [
+     "Boba Fett",
+     "Boba"
+    ],
+    [
+     "Jango Fett",
+     "Jango"
+    ],
+    [
+     "Din Djarin",
+     "Mando",
+     "The Mandalorian"
+    ],
+    [
+     "IG-88"
+    ],
+    [
+     "Greedo"
+    ],
+    [
+     "Cad Bane"
+    ],
+    [
+     "Dengar"
+    ],
+    [
+     "Zuckuss"
+    ],
+    [
+     "4-LOM"
+    ],
+    [
+     "Aurra Sing"
+    ],
+    [
+     "Fennec Shand"
+    ],
+    [
+     "Zam Wesell"
+    ],
+    [
+     "Embo"
+    ],
+    [
+     "Sugi"
+    ],
+    [
+     "Latts Razzi"
+    ],
+    [
+     "Asajj Ventress",
+     "Ventress"
+    ],
+    [
+     "Black Krrsantan",
+     "Krrsantan"
+    ],
+    [
+     "Durge"
+    ],
+    [
+     "IG-11"
+    ],
+    [
+     "Toro Calican"
+    ],
+    [
+     "Bazine Netal"
+    ],
+    [
+     "Ketsu Onyo"
+    ],
+    [
+     "Beilert Valance",
+     "Valance"
+    ],
+    [
+     "Jodo Kast"
+    ]
+   ]
+  },
+  {
+   "id": "sw-movie",
+   "cat": "films",
+   "text": "Name a Star Wars movie.",
+   "answers": [
+    [
+     "A New Hope",
+     "Star Wars",
+     "Episode IV",
+     "Episode 4"
+    ],
+    [
+     "The Empire Strikes Back",
+     "Empire Strikes Back",
+     "Episode V",
+     "Episode 5"
+    ],
+    [
+     "Return of the Jedi",
+     "Episode VI",
+     "Episode 6"
+    ],
+    [
+     "The Phantom Menace",
+     "Phantom Menace",
+     "Episode I",
+     "Episode 1"
+    ],
+    [
+     "Attack of the Clones",
+     "Episode II",
+     "Episode 2"
+    ],
+    [
+     "Revenge of the Sith",
+     "Episode III",
+     "Episode 3"
+    ],
+    [
+     "The Force Awakens",
+     "Force Awakens",
+     "Episode VII",
+     "Episode 7"
+    ],
+    [
+     "The Last Jedi",
+     "Last Jedi",
+     "Episode VIII",
+     "Episode 8"
+    ],
+    [
+     "The Rise of Skywalker",
+     "Rise of Skywalker",
+     "Episode IX",
+     "Episode 9"
+    ],
+    [
+     "Rogue One",
+     "Rogue One: A Star Wars Story"
+    ],
+    [
+     "Solo",
+     "Solo: A Star Wars Story"
+    ],
+    [
+     "The Clone Wars",
+     "Clone Wars movie"
+    ],
+    [
+     "The Mandalorian and Grogu",
+     "Mandalorian and Grogu"
+    ],
+    [
+     "The Ewok Adventure",
+     "Caravan of Courage"
+    ],
+    [
+     "Ewoks: The Battle for Endor",
+     "Battle for Endor"
+    ],
+    [
+     "Star Wars Holiday Special",
+     "Holiday Special"
+    ]
+   ]
+  },
+  {
+   "id": "sw-series",
+   "cat": "films",
+   "text": "Name a Star Wars TV series.",
+   "answers": [
+    [
+     "The Mandalorian",
+     "Mandalorian"
+    ],
+    [
+     "The Clone Wars",
+     "Clone Wars"
+    ],
+    [
+     "Andor"
+    ],
+    [
+     "Ahsoka"
+    ],
+    [
+     "The Book of Boba Fett",
+     "Book of Boba Fett"
+    ],
+    [
+     "Obi-Wan Kenobi"
+    ],
+    [
+     "Rebels",
+     "Star Wars Rebels"
+    ],
+    [
+     "The Bad Batch",
+     "Bad Batch"
+    ],
+    [
+     "The Acolyte",
+     "Acolyte"
+    ],
+    [
+     "Skeleton Crew"
+    ],
+    [
+     "Resistance",
+     "Star Wars Resistance"
+    ],
+    [
+     "Visions",
+     "Star Wars: Visions"
+    ],
+    [
+     "Tales of the Jedi"
+    ],
+    [
+     "Tales of the Empire"
+    ],
+    [
+     "Tales of the Underworld"
+    ],
+    [
+     "Clone Wars (2003)",
+     "Genndy Tartakovsky's Clone Wars",
+     "Star Wars: Clone Wars"
+    ],
+    [
+     "Droids"
+    ],
+    [
+     "Ewoks"
+    ],
+    [
+     "Forces of Destiny"
+    ],
+    [
+     "Young Jedi Adventures"
+    ],
+    [
+     "Lego Star Wars: The Freemaker Adventures",
+     "Freemaker Adventures"
+    ],
+    [
+     "Lego Star Wars: Rebuild the Galaxy",
+     "Rebuild the Galaxy"
+    ],
+    [
+     "Galaxy of Adventures"
+    ],
+    [
+     "Lego Star Wars: The Yoda Chronicles",
+     "Yoda Chronicles"
+    ],
+    [
+     "Lego Star Wars: All-Stars"
+    ],
+    [
+     "Detours"
+    ]
+   ]
+  },
+  {
+   "id": "sw-game",
+   "cat": "games",
+   "text": "Name a Star Wars video game.",
+   "answers": [
+    [
+     "Battlefront",
+     "Star Wars Battlefront"
+    ],
+    [
+     "Battlefront II",
+     "Battlefront 2"
+    ],
+    [
+     "Knights of the Old Republic",
+     "KOTOR"
+    ],
+    [
+     "Jedi: Fallen Order",
+     "Fallen Order"
+    ],
+    [
+     "Jedi: Survivor",
+     "Survivor"
+    ],
+    [
+     "The Force Unleashed",
+     "Force Unleashed"
+    ],
+    [
+     "Lego Star Wars: The Skywalker Saga",
+     "Skywalker Saga"
+    ],
+    [
+     "Lego Star Wars",
+     "Lego Star Wars: The Video Game"
+    ],
+    [
+     "Lego Star Wars: The Complete Saga",
+     "Complete Saga"
+    ],
+    [
+     "Squadrons",
+     "Star Wars: Squadrons"
+    ],
+    [
+     "Star Wars Outlaws",
+     "Outlaws"
+    ],
+    [
+     "The Old Republic",
+     "SWTOR"
+    ],
+    [
+     "Knights of the Old Republic II",
+     "KOTOR 2",
+     "The Sith Lords"
+    ],
+    [
+     "The Force Unleashed II",
+     "Force Unleashed 2"
+    ],
+    [
+     "Republic Commando"
+    ],
+    [
+     "Empire at War"
+    ],
+    [
+     "Jedi Academy",
+     "Jedi Knight: Jedi Academy"
+    ],
+    [
+     "Jedi Outcast",
+     "Jedi Knight II"
+    ],
+    [
+     "Dark Forces"
+    ],
+    [
+     "Rogue Squadron"
+    ],
+    [
+     "Rogue Leader",
+     "Rogue Squadron II"
+    ],
+    [
+     "Rebel Strike",
+     "Rogue Squadron III"
+    ],
+    [
+     "Shadows of the Empire"
+    ],
+    [
+     "TIE Fighter"
+    ],
+    [
+     "X-Wing"
+    ],
+    [
+     "X-Wing Alliance"
+    ],
+    [
+     "X-Wing vs. TIE Fighter"
+    ],
+    [
+     "Galaxies",
+     "Star Wars Galaxies"
+    ],
+    [
+     "Episode I: Racer",
+     "Racer",
+     "Pod Racer"
+    ],
+    [
+     "Bounty Hunter"
+    ],
+    [
+     "Jedi Power Battles"
+    ],
+    [
+     "Galaxy of Heroes"
+    ],
+    [
+     "Hunters",
+     "Star Wars: Hunters"
+    ],
+    [
+     "Starfighter"
+    ],
+    [
+     "Clone Wars Adventures"
+    ],
+    [
+     "Force Commander"
+    ],
+    [
+     "Rebellion"
+    ],
+    [
+     "Masters of Teräs Käsi",
+     "Masters of Teras Kasi"
+    ],
+    [
+     "Demolition"
+    ],
+    [
+     "Super Star Wars"
+    ],
+    [
+     "Rebel Assault"
+    ],
+    [
+     "Jedi Knight",
+     "Dark Forces II"
+    ],
+    [
+     "Lego Star Wars III: The Clone Wars"
+    ],
+    [
+     "Lego Star Wars II: The Original Trilogy"
+    ],
+    [
+     "Kinect Star Wars"
+    ],
+    [
+     "Tales from the Galaxy's Edge"
+    ],
+    [
+     "The Clone Wars: Republic Heroes",
+     "Republic Heroes"
+    ],
+    [
+     "Elite Squadron"
+    ],
+    [
+     "Renegade Squadron"
+    ],
+    [
+     "Jedi Starfighter"
+    ],
+    [
+     "Angry Birds Star Wars"
+    ],
+    [
+     "Star Wars: Tiny Death Star"
+    ],
+    [
+     "Star Wars: Commander"
+    ]
+   ]
+  },
+  {
+   "id": "sw-skywalker",
+   "cat": "characters",
+   "text": "Name a member of the Skywalker family (by blood, marriage or adoption, canon or Legends).",
+   "answers": [
+    [
+     "Luke Skywalker",
+     "Luke"
+    ],
+    [
+     "Anakin Skywalker",
+     "Anakin",
+     "Darth Vader",
+     "Vader"
+    ],
+    [
+     "Leia Organa",
+     "Leia",
+     "Princess Leia"
+    ],
+    [
+     "Shmi Skywalker",
+     "Shmi"
+    ],
+    [
+     "Ben Solo",
+     "Kylo Ren"
+    ],
+    [
+     "Padmé Amidala",
+     "Padme",
+     "Padmé",
+     "Padme Amidala"
+    ],
+    [
+     "Han Solo",
+     "Han"
+    ],
+    [
+     "Rey",
+     "Rey Skywalker"
+    ],
+    [
+     "Owen Lars",
+     "Uncle Owen"
+    ],
+    [
+     "Beru Lars",
+     "Beru Whitesun",
+     "Aunt Beru"
+    ],
+    [
+     "Mara Jade",
+     "Mara Jade Skywalker"
+    ],
+    [
+     "Ben Skywalker"
+    ],
+    [
+     "Cade Skywalker"
+    ],
+    [
+     "Jaina Solo"
+    ],
+    [
+     "Jacen Solo",
+     "Darth Caedus"
+    ],
+    [
+     "Anakin Solo"
+    ],
+    [
+     "Allana Solo",
+     "Allana"
+    ]
+   ]
+  },
+  {
+   "id": "sw-villain",
+   "cat": "characters",
+   "text": "Name a Star Wars villain who is not a Sith.",
+   "answers": [
+    [
+     "Jabba the Hutt",
+     "Jabba"
+    ],
+    [
+     "Grand Moff Tarkin",
+     "Tarkin"
+    ],
+    [
+     "General Grievous",
+     "Grievous"
+    ],
+    [
+     "Kylo Ren",
+     "Ben Solo"
+    ],
+    [
+     "Snoke",
+     "Supreme Leader Snoke"
+    ],
+    [
+     "General Hux",
+     "Hux",
+     "Armitage Hux"
+    ],
+    [
+     "Captain Phasma",
+     "Phasma"
+    ],
+    [
+     "Moff Gideon",
+     "Gideon"
+    ],
+    [
+     "Director Krennic",
+     "Orson Krennic",
+     "Krennic"
+    ],
+    [
+     "Grand Inquisitor"
+    ],
+    [
+     "Asajj Ventress",
+     "Ventress"
+    ],
+    [
+     "Cad Bane"
+    ],
+    [
+     "Nute Gunray",
+     "Gunray"
+    ],
+    [
+     "Wat Tambor"
+    ],
+    [
+     "Admiral Piett",
+     "Piett"
+    ],
+    [
+     "Admiral Ozzel",
+     "Ozzel"
+    ],
+    [
+     "Governor Pryce",
+     "Arihnda Pryce"
+    ],
+    [
+     "Agent Kallus",
+     "Kallus"
+    ],
+    [
+     "Seventh Sister"
+    ],
+    [
+     "Reva",
+     "Third Sister"
+    ],
+    [
+     "Fifth Brother"
+    ],
+    [
+     "Second Sister",
+     "Trilla Suduri"
+    ],
+    [
+     "Dryden Vos"
+    ],
+    [
+     "Lady Proxima",
+     "Proxima"
+    ],
+    [
+     "Allegiant General Pryde",
+     "Pryde"
+    ],
+    [
+     "Ziro the Hutt",
+     "Ziro"
+    ],
+    [
+     "Dr. Evazan",
+     "Cornelius Evazan",
+     "Evazan"
+    ],
+    [
+     "Ponda Baba"
+    ],
+    [
+     "Bib Fortuna"
+    ],
+    [
+     "Dedra Meero",
+     "Dedra"
+    ],
+    [
+     "Morgan Elsbeth"
+    ],
+    [
+     "Moff Jerjerrod",
+     "Jerjerrod"
+    ],
+    [
+     "Mas Amedda"
+    ],
+    [
+     "General Veers",
+     "Veers"
+    ],
+    [
+     "Pre Vizsla",
+     "Vizsla"
+    ],
+    [
+     "Admiral Daala",
+     "Natasi Daala",
+     "Daala"
+    ],
+    [
+     "Ysanne Isard",
+     "Isard"
+    ],
+    [
+     "Prince Xizor",
+     "Xizor"
+    ],
+    [
+     "Tsavong Lah"
+    ],
+    [
+     "Joruus C'baoth",
+     "C'baoth"
+    ],
+    [
+     "Captain Needa",
+     "Needa"
+    ],
+    [
+     "The Stranger",
+     "Qimir"
+    ]
+   ]
+  },
+  {
+   "id": "sw-character-ot",
+   "cat": "characters",
+   "text": "Name a character who appears in the original Star Wars trilogy (Episodes IV–VI).",
+   "answers": [
+    [
+     "Luke Skywalker",
+     "Luke"
+    ],
+    [
+     "Han Solo",
+     "Han"
+    ],
+    [
+     "Princess Leia",
+     "Leia",
+     "Leia Organa"
+    ],
+    [
+     "Darth Vader",
+     "Vader"
+    ],
+    [
+     "Chewbacca",
+     "Chewie"
+    ],
+    [
+     "Obi-Wan Kenobi",
+     "Obi-Wan",
+     "Ben Kenobi"
+    ],
+    [
+     "Yoda"
+    ],
+    [
+     "R2-D2",
+     "R2"
+    ],
+    [
+     "C-3PO",
+     "C3PO",
+     "Threepio"
+    ],
+    [
+     "Emperor Palpatine",
+     "Palpatine",
+     "The Emperor"
+    ],
+    [
+     "Lando Calrissian",
+     "Lando"
+    ],
+    [
+     "Boba Fett"
+    ],
+    [
+     "Jabba the Hutt",
+     "Jabba"
+    ],
+    [
+     "Grand Moff Tarkin",
+     "Tarkin"
+    ],
+    [
+     "Wedge Antilles",
+     "Wedge"
+    ],
+    [
+     "Admiral Ackbar",
+     "Ackbar"
+    ],
+    [
+     "Greedo"
+    ],
+    [
+     "Wicket",
+     "Wicket W. Warrick"
+    ],
+    [
+     "Owen Lars",
+     "Uncle Owen"
+    ],
+    [
+     "Beru Lars",
+     "Aunt Beru"
+    ],
+    [
+     "Biggs Darklighter",
+     "Biggs"
+    ],
+    [
+     "Mon Mothma"
+    ],
+    [
+     "Admiral Piett",
+     "Piett"
+    ],
+    [
+     "Lobot"
+    ],
+    [
+     "Bib Fortuna"
+    ],
+    [
+     "Bossk"
+    ],
+    [
+     "IG-88"
+    ],
+    [
+     "Dengar"
+    ],
+    [
+     "4-LOM"
+    ],
+    [
+     "Zuckuss"
+    ],
+    [
+     "General Veers",
+     "Veers"
+    ],
+    [
+     "Admiral Ozzel",
+     "Ozzel"
+    ],
+    [
+     "Captain Needa",
+     "Needa"
+    ],
+    [
+     "Moff Jerjerrod",
+     "Jerjerrod"
+    ],
+    [
+     "Nien Nunb"
+    ],
+    [
+     "General Madine",
+     "Madine"
+    ],
+    [
+     "General Dodonna",
+     "Dodonna"
+    ],
+    [
+     "Ponda Baba"
+    ],
+    [
+     "Dr. Evazan",
+     "Evazan"
+    ]
+   ]
+  },
+  {
+   "id": "sw-legends-char",
+   "cat": "characters",
+   "text": "Name a character from Star Wars Legends (the old Expanded Universe).",
+   "answers": [
+    [
+     "Mara Jade",
+     "Mara Jade Skywalker"
+    ],
+    [
+     "Grand Admiral Thrawn",
+     "Thrawn"
+    ],
+    [
+     "Kyle Katarn"
+    ],
+    [
+     "Revan",
+     "Darth Revan"
+    ],
+    [
+     "Jacen Solo",
+     "Darth Caedus"
+    ],
+    [
+     "Jaina Solo"
+    ],
+    [
+     "Starkiller",
+     "Galen Marek"
+    ],
+    [
+     "Darth Bane",
+     "Bane"
+    ],
+    [
+     "Corran Horn"
+    ],
+    [
+     "Kyp Durron"
+    ],
+    [
+     "Talon Karrde",
+     "Karrde"
+    ],
+    [
+     "Prince Xizor",
+     "Xizor"
+    ],
+    [
+     "Dash Rendar"
+    ],
+    [
+     "Borsk Fey'lya"
+    ],
+    [
+     "Gilad Pellaeon",
+     "Pellaeon"
+    ],
+    [
+     "Natasi Daala",
+     "Daala"
+    ],
+    [
+     "Bastila Shan"
+    ],
+    [
+     "Darth Malak",
+     "Malak"
+    ],
+    [
+     "HK-47"
+    ],
+    [
+     "Carth Onasi"
+    ],
+    [
+     "Canderous Ordo"
+    ],
+    [
+     "Mission Vao"
+    ],
+    [
+     "Zaalbar"
+    ],
+    [
+     "Jolee Bindo"
+    ],
+    [
+     "Juhani"
+    ],
+    [
+     "Kreia",
+     "Darth Traya"
+    ],
+    [
+     "Atton Rand"
+    ],
+    [
+     "Visas Marr"
+    ],
+    [
+     "Darth Nihilus"
+    ],
+    [
+     "Darth Sion"
+    ],
+    [
+     "Exar Kun"
+    ],
+    [
+     "Ulic Qel-Droma"
+    ],
+    [
+     "Nomi Sunrider"
+    ],
+    [
+     "Cade Skywalker"
+    ],
+    [
+     "Darth Krayt"
+    ],
+    [
+     "Ben Skywalker"
+    ],
+    [
+     "Anakin Solo"
+    ],
+    [
+     "Tenel Ka"
+    ],
+    [
+     "Jagged Fel",
+     "Jag Fel"
+    ],
+    [
+     "Ysanne Isard"
+    ],
+    [
+     "Joruus C'baoth"
+    ],
+    [
+     "Tsavong Lah"
+    ],
+    [
+     "Vergere"
+    ],
+    [
+     "Lumiya"
+    ],
+    [
+     "Juno Eclipse"
+    ],
+    [
+     "Rahm Kota"
+    ],
+    [
+     "Kir Kanos"
+    ],
+    [
+     "Tycho Celchu"
+    ],
+    [
+     "Garik Loran",
+     "Face Loran"
+    ],
+    [
+     "Darth Zannah"
+    ],
+    [
+     "Zayne Carrick"
+    ],
+    [
+     "Marn Hierogryph",
+     "Gryph"
+    ],
+    [
+     "Darth Malgus"
+    ],
+    [
+     "Satele Shan"
+    ],
+    [
+     "Vitiate",
+     "Valkorion"
+    ],
+    [
+     "A'Sharad Hett"
+    ],
+    [
+     "Alema Rar"
+    ],
+    [
+     "Kam Solusar"
+    ],
+    [
+     "Cilghal"
+    ],
+    [
+     "Ganner Rhysode"
+    ],
+    [
+     "Danni Quee"
+    ],
+    [
+     "Shimrra"
+    ],
+    [
+     "Nom Anor"
+    ],
+    [
+     "Baron Soontir Fel",
+     "Soontir Fel"
+    ],
+    [
+     "Tahiri Veila"
+    ],
+    [
+     "Raynar Thul"
+    ],
+    [
+     "Lowbacca"
+    ],
+    [
+     "Zekk"
+    ]
+   ]
+  }
+ ]
+}
