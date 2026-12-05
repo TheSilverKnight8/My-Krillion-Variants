@@ -1,9 +1,11 @@
 // Turn a seed file (tools/seeds/<game>.json) into the game's answer lists (data/<game>/prompts.json).
 //
 // Seed answers are listed most-commonly-guessed first: that order is the simulated crowd
-// (written by a model, or produced by tools/crowd.mjs). Where an answer has a Wikipedia
+// (written by hand or by a model, or a generator's popularity order). Where an answer has a Wikipedia
 // article, a year of pageviews is the popularity proxy. The two are blended into a score;
 // tiers are cut by percentile. Answers where the two disagree strongly are flagged for review.
+//
+// Prompt options: proxyWeight, wikiAuto, wikiFormat, strict, cat, rankCuts (see the tier code).
 //
 // Usage: node tools/build.mjs <game> [--offline]
 import fs from 'node:fs';
@@ -86,7 +88,11 @@ const out = prompts.map((p) => {
   const maxTier = Math.min(5, Math.floor(Math.log2(Math.max(n, 1))) + 1);
   ranked.forEach((r, i) => {
     const q = i / ranked.length; // share of the list ranked above this answer
-    r.tier = ovOf(p, r.a)?.tier ?? r.a.tier ?? Math.round(CUTS.findIndex((c) => q < c) * maxTier / 5); // explicit tier in the seed = hand-tuned
+    let t = Math.round(CUTS.findIndex((c) => q < c) * maxTier / 5);
+    // rankCuts (optional, for long-tailed lists): the answer at rank i is at least as rare as
+    // the number of cuts it is past, however long the list is
+    if (p.rankCuts) t = Math.max(t, p.rankCuts.filter((c) => i >= c).length);
+    r.tier = ovOf(p, r.a)?.tier ?? r.a.tier ?? t; // explicit tier in the seed = hand-tuned
   });
   const answers = ranked.map((r) => {
     const o = { name: r.a.name, tier: r.tier };

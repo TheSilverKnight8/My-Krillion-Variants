@@ -52,8 +52,8 @@ Prompts marked `strict` (English word-pattern prompts) need exact spelling, sinc
 ## Data pipeline
 
 ```
-tools/gen-*.mjs           → tools/seeds/<game>.json      (generated seeds: Europe, Chemistry, Smash, English)
-hand-written                tools/seeds/<game>.json      (Hawaii, Star Wars, Kalani, parts of the others)
+tools/gen-*.mjs           → tools/seeds/<game>.json      (generated seeds: Europe, Chemistry, Smash, English, Star Wars)
+hand-written                tools/seeds/<game>.json      (Hawaii, Kalani, parts of the others)
 tools/build.mjs <game>    → data/<game>/prompts.json + tools/flags/<game>.build.json
 tools/schedule.mjs all    → data/<game>/schedule.json
 npm run build               all of the above for every game
@@ -66,13 +66,24 @@ array `[name, alias, …]`, or an object `{ name, aliases, wiki, tier, since }`.
 - Smash: the Ultimate roster in `gen-smash.mjs` plus hand-written prompts.
 - English: word-pattern prompts computed from the ENABLE word list, with the FrequencyWords list
   for commonness; literature prompts are hand-written.
-- Hawaii, Star Wars: hand-written lists.
+- Star Wars: `gen-starwars.mjs` turns Wookieepedia categories (canon and Legends) into prompts:
+  planets by region and by faction, characters of a species, Sith Lords, Jedi Masters, clones,
+  smugglers, starfighters, droid models and more. Every article in the category is an answer.
+  Canon and Legends articles on the same subject are merged, and Wookieepedia redirects become
+  aliases ("Sidious", "Sheev"). There is no pageview data for Wookieepedia, so answers are ranked
+  by how much is written about them (canon + Legends article length). The 15 hand-written prompts
+  live in `tools/seeds/starwars-hand.json` and are merged in. Fetched data is cached in
+  `tools/cache/wookieepedia.json`; delete it to refetch. Run with `NODE_USE_ENV_PROXY=1` behind a proxy.
+- Hawaii: hand-written lists.
 
 **Rarity.** Two signals are blended: the seed order (a simulated crowd: how likely a player is to
 think of it) and, where an answer has a Wikipedia article, a year of pageviews (a popularity proxy).
 `proxyWeight` sets the blend per game or prompt. Answers are ranked and cut into tiers by
 percentile (10 / 22 / 42 / 64 / 86 / 100 % of the list). Short lists cannot reach the top tiers:
 a 4-answer list tops out at Rare. A `tier` in the seed pins an answer by hand.
+Very long lists (the generated Star Wars prompts, some with over 2,000 answers) also use
+`rankCuts`: only the first 6 answers can be Common, then 15 / 35 / 80 / 200 for the next tiers,
+and everything past rank 200 is One of a Kind, however long the list.
 
 **Flags.** The build holds for review any answer where the two signals disagree strongly, and any
 answer whose expected Wikipedia article has no pageviews. Building prints counts only, never
@@ -83,8 +94,9 @@ prompts or answers.
 
 **Schedule.** Days are filled 60 days ahead. Each day draws from the prompts that have gone longest
 without being played, spread across categories. Past days and today are never rewritten. Prompts
-start repeating after the pool runs out: Star Wars 15, Smash 22, Hawaii 28, English 35,
-Chemistry 46, Europe 65 prompts.
+start repeating after the pool runs out: Smash 22, Hawaii 28, English 35, Chemistry 46,
+Europe 65, Star Wars 85 prompts. After adding prompts, `node tools/schedule.mjs <game> --refill`
+re-picks every future day (today is kept) so the new ones enter the rotation now.
 
 ## Rejected answers
 
@@ -150,8 +162,14 @@ These are choices made while building that you may want to change:
 - **Added answers start at tier 4.** An answer that only turned up after players typed it was not
   predicted by the list, so it is assumed rare.
 - **Collecting answers needs a host** that runs `server/collect.mjs`, or another endpoint set in `COLLECT_URL`.
-- **Small pools repeat soon.** Star Wars repeats after about 2 days of fresh prompts at 7 per day;
-  more prompts in the seeds fix this.
+- **Small pools repeat soon.** Smash (22 prompts) and Hawaii (28) cycle in about 3 to 4 days at
+  7 per day; more prompts in the seeds fix this.
+- **Star Wars rarity is by article length.** Legends characters with long write-ups (often from
+  games and novels) can rank as more common than players would find them. Review flags do not
+  catch this, because there is no second signal to compare against.
+- **Star Wars hand-written and generated prompts can overlap**, e.g. "Name a Sith" and
+  "Name a Sith Lord" might land on the same day.
+- **The Star Wars data file is about 1.5 MB** (about 220 KB compressed), loaded only when that game is opened.
 
 ## Credits
 
@@ -159,4 +177,5 @@ These are choices made while building that you may want to change:
 - ENABLE word list (public domain).
 - FrequencyWords by Hermit Dave (MIT), from OpenSubtitles.
 - Wikipedia pageviews via the Wikimedia REST API.
+- Star Wars answer lists from Wookieepedia (starwars.fandom.com), CC BY-SA.
 - Mechanics follow the style of Krillion; all names, art and code here are original.

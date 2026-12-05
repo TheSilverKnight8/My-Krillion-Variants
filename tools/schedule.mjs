@@ -6,7 +6,8 @@
 // without being played are eligible; among those, picks are random but spread across categories,
 // so a day does not get seven of the same kind of prompt.
 //
-// Usage: node tools/schedule.mjs [game|all] [--days 60]
+// Usage: node tools/schedule.mjs [game|all] [--days 60] [--refill]
+//   --refill  re-pick every future day (today is kept), e.g. after adding prompts
 import fs from 'node:fs';
 import { todayKey, hash } from '../js/daily.js';
 import { GAMES } from '../js/config.js';
@@ -14,6 +15,7 @@ import { GAMES } from '../js/config.js';
 const root = new URL('..', import.meta.url).pathname;
 const args = process.argv.slice(2);
 const which = args[0] && !args[0].startsWith('--') ? args[0] : 'all';
+const refill = args.includes('--refill');
 const daysAhead = args.includes('--days') ? Number(args[args.indexOf('--days') + 1]) || 60 : 60;
 
 const addDays = (key, n) => new Date(Date.parse(key + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
@@ -28,17 +30,17 @@ for (const game of GAMES.filter((g) => which === 'all' || g.id === which)) {
   if (pool.length < game.prompts) { console.error(`${game.id}: only ${pool.length} prompts, need ${game.prompts}; skipped`); continue; }
 
   const today = todayKey();
+  const ids = new Set(pool.map((p) => p.id));
+  // Drop future days that reference prompts no longer in the pool, or (with --refill) all future
+  // days, e.g. after adding prompts, so new ones enter the rotation now. They are re-picked below.
+  for (const k of Object.keys(sched.days)) if (k > today && (refill || !sched.days[k].every((id) => ids.has(id)))) delete sched.days[k];
   const lastUsed = new Map(pool.map((p) => [p.id, -Infinity]));
-  const keys = Object.keys(sched.days).sort();
-  keys.forEach((k, i) => sched.days[k].forEach((id) => lastUsed.has(id) && lastUsed.set(id, Date.parse(k))));
-  // drop future days that reference prompts no longer in the pool (they will be re-picked)
-  for (const k of keys) if (k > today && !sched.days[k].every((id) => lastUsed.has(id))) delete sched.days[k];
+  for (const k of Object.keys(sched.days).sort()) sched.days[k].forEach((id) => lastUsed.has(id) && lastUsed.set(id, Date.parse(k)));
 
   let added = 0;
   for (let d = 0; d <= daysAhead; d++) {
     const key = addDays(today, d);
     if (sched.days[key]) continue;
-    if (key <= today && d === 0 && keys.length) { /* today already exists or is served by fallback */ }
     const r = rng(hash(game.id + key));
     const byAge = [...pool].sort((a, b) => (lastUsed.get(a.id) - lastUsed.get(b.id)) || (r() - 0.5));
     // eligible: the least recently used half of the pool (at least the day's count)

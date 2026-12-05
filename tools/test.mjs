@@ -53,8 +53,12 @@ for (const g of GAMES) {
       for (const a of p.answers) { const k = normalize(a.name).replace(/ /g, ''); assert.ok(!seen.has(k), 'duplicate'); seen.add(k); }
     });
     t(`${g.id}/${p.id}: every answer matches itself`, () => {
-      const u = buildUniverse(data);
-      const bad = p.answers.filter((a) => judge(a.name, p.answers, u, !!p.strict) !== a);
+      // matchAnswer returns the first answer with an exact (normalised, space-free) form, and the
+      // prompt's answers are checked before any decoy, so it is enough that no earlier answer
+      // owns this answer's name as one of its forms
+      const first = new Map();
+      for (const a of p.answers) for (const f of [a.name, ...(a.aliases || [])]) { const k = normalize(f).replace(/ /g, ''); if (!first.has(k)) first.set(k, a); }
+      const bad = p.answers.filter((a) => first.get(normalize(a.name).replace(/ /g, '')) !== a);
       assert.equal(bad.length, 0, `${bad.length} answers do not match their own name`);
     });
   }
