@@ -395,6 +395,15 @@
     {
      "name": "Ky Narec",
      "tier": 5
+    },
+    {
+     "name": "Satele Shan",
+     "tier": 4,
+     "since": "2026-12-07",
+     "added": true,
+     "aliases": [
+      "satele shan"
+     ]
     }
    ],
    "cat": "characters"
@@ -1945,6 +1954,15 @@
     {
      "name": "Shadow Council",
      "tier": 5
+    },
+    {
+     "name": "Eternal Empire",
+     "tier": 4,
+     "since": "2026-12-07",
+     "added": true,
+     "aliases": [
+      "eternal empire"
+     ]
     }
    ],
    "cat": "factions"

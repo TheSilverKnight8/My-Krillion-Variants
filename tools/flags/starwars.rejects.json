@@ -1,0 +1,50 @@
+[
+ {
+  "promptId": "sw-villain",
+  "key": "davik kang",
+  "input": "Davik Kang",
+  "count": 1,
+  "dates": [
+   "2026-12-05"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.88,
+   "canonical": "Davik Kang",
+   "reason": "Legends Black Vulkar crime lord from KOTOR, not a Sith."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "sw-jedi",
+  "key": "satele shan",
+  "input": "satele shan",
+  "count": 1,
+  "dates": [
+   "2026-12-05"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.93,
+   "canonical": "Satele Shan",
+   "reason": "Jedi Grand Master in Star Wars: The Old Republic (Legends)."
+  },
+  "status": "added"
+ },
+ {
+  "promptId": "sw-faction",
+  "key": "eternal empire",
+  "input": "eternal empire",
+  "count": 1,
+  "dates": [
+   "2026-12-05"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.92,
+   "canonical": "Eternal Empire",
+   "reason": "Zakuulan empire in SWTOR (Legends), a faction."
+  },
+  "status": "added"
+ }
+]

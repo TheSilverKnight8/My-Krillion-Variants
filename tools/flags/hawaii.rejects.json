@@ -1,0 +1,50 @@
+[
+ {
+  "promptId": "haw-local-style-wear",
+  "key": "mu mu",
+  "input": "mu mu",
+  "count": 1,
+  "dates": [
+   "2026-12-05"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.95,
+   "canonical": "",
+   "reason": "Just another spelling of the already listed Muumuu."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "haw-surf-spot",
+  "key": "black point",
+  "input": "black point",
+  "count": 1,
+  "dates": [
+   "2026-12-05"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.85,
+   "canonical": "Black Point",
+   "reason": "Black Point is a known surf break on Oahu's south shore near Diamond Head."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-eatery",
+  "key": "nanding",
+  "input": "nanding",
+  "count": 1,
+  "dates": [
+   "2026-12-05"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.7,
+   "canonical": "Nanding's Bakery",
+   "reason": "Nanding's Bakery is a well-known local Filipino bakery in Waipahu, Oahu."
+  },
+  "status": "held"
+ }
+]
