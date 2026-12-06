@@ -1,22 +1,27 @@
 // Batch job for rejected answers (design doc: "Rejected answers").
 //
-// Reads the answer log, finds answers that were not on the list, and asks Claude whether each
-// one is a correct answer to its prompt. Confident yeses are added to data/<game>/prompts.json
+// Reads the answer log, finds answers that were not on the list, and gets a verdict on whether
+// each one is a correct answer to its prompt. Confident yeses are added to data/<game>/prompts.json
 // starting tomorrow; confident noes are recorded so they are not asked about again; everything
 // else is held in tools/flags/<game>.rejects.json for review (tools/review.mjs).
+//
+// Verdicts come from one of two places:
+//   - the daily GitHub Action (.github/workflows/process-answers.yml): this script writes the
+//     candidates with --prepare, Claude Code judges them using your Claude subscription, and this
+//     script applies the result with --verdicts. No API key is involved.
+//   - the Claude API, when run by hand with an API key (`ant auth login` or ANTHROPIC_API_KEY)
+//     and neither --prepare nor --verdicts. Without credentials, everything is held.
 //
 // Nothing about prompts or answers is printed, only counts, so running it does not spoil games.
 //
 // Usage:
-//   node tools/process-rejects.mjs [--log logs/answers.jsonl] [--file export.json] [--dry-run]
-//   --log   JSON-lines file written by server/collect.mjs (default logs/answers.jsonl)
-//   --file  a JSON array, e.g. the browser's localStorage "variants:log" pasted into a file
-//   --dry-run  validate and report counts but change nothing
-//
-// Credentials: `ant auth login` (or set ANTHROPIC_API_KEY). Without them every candidate is held.
+//   node tools/process-rejects.mjs [--log FILE] [--file FILE] [--dry-run]
+//   node tools/process-rejects.mjs [--log FILE] --prepare candidates.json
+//   node tools/process-rejects.mjs [--log FILE] --verdicts verdicts.json   (or --verdicts-env NAME)
+//   --log      JSON-lines answer log (default logs/answers.jsonl; tools/answers-db.mjs writes one)
+//   --file     a JSON array, e.g. the browser's "Download answer log" export
+//   --dry-run  report counts but change nothing
 import fs from 'node:fs';
-import Anthropic from '@anthropic-ai/sdk';
-import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
 import { z } from 'zod';
 import { normalize, matchAnswer } from '../js/match.js';
 import { root, loadData, saveData, loadFlags, saveFlags, addAnswer } from './lib/store.mjs';
@@ -25,10 +30,14 @@ import { GAMES } from '../js/config.js';
 const MODEL = 'claude-opus-5-5';
 const AUTO_ADD = 0.9;    // add without review at or above this confidence
 const AUTO_REJECT = 0.9; // record as wrong without review at or above this confidence
+export const INSTRUCTIONS = fs.readFileSync(new URL('./validator-instructions.md', import.meta.url), 'utf8');
 
 const args = process.argv.slice(2);
 const opt = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
 const dryRun = args.includes('--dry-run');
+const prepareFile = opt('--prepare');
+const verdictsFile = opt('--verdicts');
+const verdictsEnv = opt('--verdicts-env');
 
 // ---- read logs ------------------------------------------------------------
 const entries = [];
@@ -43,40 +52,96 @@ if (opt('--file')) entries.push(...JSON.parse(fs.readFileSync(opt('--file'), 'ut
 const rejected = entries.filter((e) => e && e.game && e.promptId && e.input && !e.matched);
 console.error(`${entries.length} logged answers, ${rejected.length} not on the list`);
 
-// ---- the validator ----------------------------------------------------------
-const Verdicts = z.object({
-  verdicts: z.array(z.object({
-    input: z.string().describe('the player answer exactly as given'),
-    valid: z.boolean().describe('true if it is a correct answer to the prompt'),
-    confidence: z.number().describe('0 to 1: how sure you are of `valid`'),
-    canonical_name: z.string().describe('the standard name to list it under; empty if not valid'),
-    reason: z.string().describe('one short sentence'),
-  })),
+const Verdict = z.object({
+  game: z.string().optional(),
+  prompt_id: z.string().optional(),
+  input: z.string().describe('the player answer exactly as given'),
+  valid: z.boolean().describe('true if it is a correct answer to the prompt'),
+  confidence: z.number().describe('0 to 1: how sure you are of `valid`'),
+  canonical_name: z.string().describe('the standard name to list it under; empty if not valid'),
+  reason: z.string().describe('one short sentence'),
 });
+const Verdicts = z.object({ verdicts: z.array(Verdict) });
 
-const SYSTEM = `You check answers for a trivia game. Each prompt asks players to name anything that fits a category; any correct item scores. You are given one prompt, rules for it, some answers already accepted, and player answers that were not on the list.
-
-For each player answer decide whether it is a correct answer to the prompt.
-- Judge the item the player meant. Ignore spelling slips, capitalisation and missing accents; if you cannot tell which item was meant, it is not valid.
-- It must fit the prompt exactly as worded, including any rules given. Partial fits, close relatives and items that are only associated with the topic are not valid.
-- If the player's answer is just another name for an answer already listed, mark it not valid and say which listed answer it duplicates.
-- canonical_name is the usual full name, written the way the listed answers are written.
-- confidence is your honest probability that your "valid" judgement is right. Use 0.9 or more only when you are sure; anything you would want to look up should be lower.`;
-
-let client = null, noCreds = false;
-try { client = new Anthropic(); } catch { noCreds = true; }
-
-async function validate(game, prompt, inputs) {
-  if (noCreds) return null;
-  const sample = prompt.answers.slice(0, 60).map((a) => a.name).join('; ');
-  const rules = [
+function rulesFor(game, prompt) {
+  return [
     prompt.strict && 'Exact words only: the answer must be spelled correctly as a real English word.',
     game === 'europe' && 'Answers are countries. Turkey, Russia and Cyprus count as European; no other borderline countries (for example Kosovo, Georgia, Armenia, Azerbaijan, Kazakhstan) count.',
     game === 'smash' && 'Only Super Smash Bros. Ultimate counts.',
     game === 'starwars' && 'Both current canon and Legends count.',
     game === 'hawaii' && 'Everyday local Hawaii, the present-day state.',
-  ].filter(Boolean).join('\n');
-  const user = `Prompt: ${prompt.text}\n${rules ? `Rules:\n${rules}\n` : ''}Some answers already accepted (${prompt.answers.length} in all): ${sample}\n\nPlayer answers to check:\n${inputs.map((s) => `- ${s}`).join('\n')}`;
+  ].filter(Boolean);
+}
+
+// ---- group candidates ---------------------------------------------------------
+// [{ game, data, ledger, prompt, list: [{ input, key, count, dates }] }]
+const known = new Set(GAMES.map((g) => g.id));
+const total = { added: 0, rejected: 0, held: 0, skipped: 0 };
+const state = new Map(); // game -> { data, ledger }
+const groups = [];
+for (const game of [...new Set(rejected.map((e) => e.game))].filter((g) => known.has(g))) {
+  const data = loadData(game);
+  if (!data) continue;
+  const ledger = loadFlags(game, 'rejects');
+  state.set(game, { data, ledger });
+  const seen = new Map(ledger.map((f) => [`${f.promptId}|${f.key}`, f]));
+  const byPrompt = new Map();
+  for (const e of rejected.filter((x) => x.game === game)) {
+    const p = data.prompts.find((x) => x.id === e.promptId);
+    const key = normalize(e.input);
+    if (!p || !key) continue;
+    if (matchAnswer(e.input, p.answers, { strict: true })) { total.skipped++; continue; } // added since it was logged
+    const f = seen.get(`${p.id}|${key}`);
+    if (f) { if (f.status === 'held') { f.count++; if (e.date && !f.dates.includes(e.date)) f.dates.push(e.date); } continue; }
+    if (!byPrompt.has(p.id)) byPrompt.set(p.id, new Map());
+    const m = byPrompt.get(p.id);
+    if (!m.has(key)) m.set(key, { input: e.input, key, count: 0, dates: [] });
+    const c = m.get(key); c.count++; if (e.date && !c.dates.includes(e.date)) c.dates.push(e.date);
+  }
+  for (const [promptId, m] of byPrompt) groups.push({ game, prompt: data.prompts.find((x) => x.id === promptId), list: [...m.values()] });
+}
+const candidateCount = groups.reduce((s, g) => s + g.list.length, 0);
+
+// ---- --prepare: write candidates for Claude Code and stop ------------------------------
+if (prepareFile) {
+  const out = groups.map(({ game, prompt, list }) => ({
+    game, prompt_id: prompt.id, prompt: prompt.text, rules: rulesFor(game, prompt),
+    answers_already_accepted: { total: prompt.answers.length, sample: prompt.answers.slice(0, 60).map((a) => a.name) },
+    player_answers: list.map((c) => c.input),
+  }));
+  fs.mkdirSync(prepareFile.replace(/[^/]*$/, '') || '.', { recursive: true });
+  fs.writeFileSync(prepareFile, JSON.stringify({ instructions: INSTRUCTIONS, prompts: out }, null, 1) + '\n');
+  console.error(`${candidateCount} answers to check, in ${out.length} prompts`);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `count=${candidateCount}\n`);
+  process.exit(0);
+}
+
+// ---- get verdicts -------------------------------------------------------------------
+const vkey = (game, promptId, input) => `${game}|${promptId}|${normalize(input)}`;
+let given = null; // Map from vkey to verdict, when verdicts were supplied from outside
+if (verdictsFile || verdictsEnv) {
+  given = new Map();
+  const raw = verdictsFile ? (fs.existsSync(verdictsFile) ? fs.readFileSync(verdictsFile, 'utf8') : '') : process.env[verdictsEnv] || '';
+  try {
+    const parsed = Verdicts.safeParse(JSON.parse(raw));
+    if (parsed.success) for (const v of parsed.data.verdicts) given.set(vkey(v.game, v.prompt_id, v.input), v);
+    else console.error('verdicts did not match the expected shape; holding everything for review');
+  } catch { console.error('no usable verdicts; holding everything for review'); }
+}
+
+// The Claude API path (by hand, with an API key).
+let client = null, noCreds = false;
+async function apiValidate(game, prompt, inputs) {
+  if (noCreds) return null;
+  if (!client) {
+    try {
+      const { default: Anthropic } = await import('@anthropic-ai/sdk');
+      client = new Anthropic();
+    } catch { noCreds = true; return null; }
+  }
+  const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
+  const rules = rulesFor(game, prompt);
+  const user = `Prompt: ${prompt.text}\n${rules.length ? `Rules:\n${rules.join('\n')}\n` : ''}Some answers already accepted (${prompt.answers.length} in all): ${prompt.answers.slice(0, 60).map((a) => a.name).join('; ')}\n\nPlayer answers to check:\n${inputs.map((s) => `- ${s}`).join('\n')}`;
   try {
     // Server-side fallbacks let another model finish the turn if the first declines it.
     const res = await client.beta.messages.parse({
@@ -85,14 +150,14 @@ async function validate(game, prompt, inputs) {
       thinking: { type: 'adaptive' },
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default',
-      system: SYSTEM,
+      system: INSTRUCTIONS,
       messages: [{ role: 'user', content: user }],
       output_config: { format: zodOutputFormat(Verdicts) },
     });
     if (res.stop_reason === 'refusal' || !res.parsed_output) return null; // hold for review
     return res.parsed_output.verdicts;
   } catch (err) {
-    if (err instanceof Anthropic.AuthenticationError || /api key|credential|auth/i.test(String(err?.message))) {
+    if (err?.name === 'AuthenticationError' || err?.name === 'CredentialsError' || /api key|credential|auth/i.test(String(err?.message))) {
       noCreds = true;
       console.error('no Claude credentials (run `ant auth login` or set ANTHROPIC_API_KEY); holding everything for review');
       return null;
@@ -102,57 +167,35 @@ async function validate(game, prompt, inputs) {
   }
 }
 
-// ---- process ----------------------------------------------------------------
-const known = new Set(GAMES.map((g) => g.id));
-const games = [...new Set(rejected.map((e) => e.game))].filter((g) => known.has(g));
-const total = { added: 0, rejected: 0, held: 0, skipped: 0 };
-
-for (const game of games) {
-  const data = loadData(game);
-  if (!data) continue;
-  const ledger = loadFlags(game, 'rejects');
-  const seen = new Map(ledger.map((f) => [`${f.promptId}|${f.key}`, f]));
-
-  // group by prompt and normalised input
-  const byPrompt = new Map();
-  for (const e of rejected.filter((x) => x.game === game)) {
-    const p = data.prompts.find((x) => x.id === e.promptId);
-    const key = normalize(e.input);
-    if (!p || !key) continue;
-    if (matchAnswer(e.input, p.answers, { strict: true })) { total.skipped++; continue; } // added since it was logged
-    const id = `${p.id}|${key}`;
-    const f = seen.get(id);
-    if (f) { if (f.status === 'held' && e.date && !f.dates.includes(e.date)) { f.count++; f.dates.push(e.date); } continue; }
-    if (!byPrompt.has(p.id)) byPrompt.set(p.id, new Map());
-    const m = byPrompt.get(p.id);
-    if (!m.has(key)) m.set(key, { input: e.input, count: 0, dates: [] });
-    const c = m.get(key); c.count++; if (e.date && !c.dates.includes(e.date)) c.dates.push(e.date);
+// ---- apply ----------------------------------------------------------------------------
+for (const { game, prompt, list } of groups) {
+  const { data, ledger } = state.get(game);
+  let vOf;
+  if (given) vOf = (c) => given.get(vkey(game, prompt.id, c.input));
+  else {
+    const vs = await apiValidate(game, prompt, list.map((c) => c.input)) || [];
+    const m = new Map(vs.map((v) => [normalize(v.input), v]));
+    vOf = (c) => m.get(normalize(c.input));
   }
-
-  for (const [promptId, cands] of byPrompt) {
-    const prompt = data.prompts.find((x) => x.id === promptId);
-    const list = [...cands.values()];
-    const verdicts = await validate(game, prompt, list.map((c) => c.input)) || [];
-    const vOf = new Map(verdicts.map((v) => [normalize(v.input), v]));
-    for (const c of list) {
-      const v = vOf.get(normalize(c.input));
-      const rec = { promptId, key: normalize(c.input), input: c.input, count: c.count, dates: c.dates.sort(),
-        verdict: v ? { valid: v.valid, confidence: v.confidence, canonical: v.canonical_name, reason: v.reason } : null };
-      const canonical = v?.canonical_name?.trim();
-      // a "new" name that matches an existing answer is a duplicate: record it as an alias instead
-      const dup = canonical && matchAnswer(canonical, prompt.answers, { strict: true });
-      if (v && v.valid && v.confidence >= AUTO_ADD && canonical && !dup) {
-        addAnswer(data, promptId, { name: canonical, aliases: [c.input] });
-        rec.status = 'added'; total.added++;
-      } else if (v && !v.valid && v.confidence >= AUTO_REJECT) {
-        rec.status = 'rejected'; total.rejected++;
-      } else {
-        rec.status = 'held'; total.held++;
-      }
-      ledger.push(rec);
+  for (const c of list) {
+    const v = vOf(c);
+    const conf = v ? Math.max(0, Math.min(1, v.confidence)) : 0;
+    const rec = { promptId: prompt.id, key: c.key, input: c.input, count: c.count, dates: c.dates.sort(),
+      verdict: v ? { valid: v.valid, confidence: conf, canonical: v.canonical_name, reason: v.reason } : null };
+    const canonical = v?.canonical_name?.trim();
+    // a "new" name that matches an existing answer is a duplicate: hold it for review
+    const dup = canonical && matchAnswer(canonical, prompt.answers, { strict: true });
+    if (v && v.valid && conf >= AUTO_ADD && canonical && !dup) {
+      addAnswer(data, prompt.id, { name: canonical, aliases: [c.input] });
+      rec.status = 'added'; total.added++;
+    } else if (v && !v.valid && conf >= AUTO_REJECT) {
+      rec.status = 'rejected'; total.rejected++;
+    } else {
+      rec.status = 'held'; total.held++;
     }
+    ledger.push(rec);
   }
-  if (!dryRun) { saveData(game, data); saveFlags(game, 'rejects', ledger); }
 }
+if (!dryRun) for (const [game, { data, ledger }] of state) { saveData(game, data); saveFlags(game, 'rejects', ledger); }
 
 console.error(`added ${total.added}, recorded as wrong ${total.rejected}, held for review ${total.held}, already on the list ${total.skipped}${dryRun ? ' (dry run: nothing written)' : ''}`);

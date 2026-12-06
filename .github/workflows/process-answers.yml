@@ -1,0 +1,103 @@
+# Daily: take players' answers from Supabase, have Claude judge the ones that were not on the
+# lists (using your Claude subscription, not the API), add confident ones from the next day,
+# hold the rest for review, commit, and republish the site.
+#
+# Secrets (Settings -> Secrets and variables -> Actions):
+#   SUPABASE_SECRET_KEY      the project's sb_secret_ key
+#   CLAUDE_CODE_OAUTH_TOKEN  from running `claude setup-token` on your own computer
+name: Process player answers
+
+on:
+  schedule:
+    # 10:17 UTC = 00:17 in Hawaii, just after the daily games roll over.
+    # Only answers from days that have ended are processed.
+    - cron: "17 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: process-answers
+  cancel-in-progress: false
+
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - run: npm ci
+
+      - name: Fetch new answers from Supabase
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: node tools/answers-db.mjs fetch --out work/answers.jsonl
+
+      - name: Collect answers that were not on the lists
+        id: prep
+        run: node tools/process-rejects.mjs --log work/answers.jsonl --prepare work/candidates.json
+
+      - name: Ask Claude to judge them
+        id: claude
+        if: steps.prep.outputs.count != '0'
+        continue-on-error: true   # if this fails, everything is simply held for review
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Read work/candidates.json. Its "instructions" field explains the task: for each prompt,
+            decide for every entry in "player_answers" whether it is a correct answer, following
+            the instructions and the prompt's rules. Do not change any files.
+            Return one verdict per player answer, copying its game, prompt_id and input exactly.
+          claude_args: |
+            --permission-mode default
+            --allowedTools Read
+            --max-turns 30
+            --json-schema '{"type":"object","properties":{"verdicts":{"type":"array","items":{"type":"object","properties":{"game":{"type":"string"},"prompt_id":{"type":"string"},"input":{"type":"string"},"valid":{"type":"boolean"},"confidence":{"type":"number"},"canonical_name":{"type":"string"},"reason":{"type":"string"}},"required":["game","prompt_id","input","valid","confidence","canonical_name","reason"],"additionalProperties":false}}},"required":["verdicts"],"additionalProperties":false}'
+
+      - name: Apply the verdicts
+        if: steps.prep.outputs.count != '0'
+        env:
+          VERDICTS: ${{ steps.claude.outputs.structured_output }}
+        run: node tools/process-rejects.mjs --log work/answers.jsonl --verdicts-env VERDICTS
+
+      - run: node tools/test.mjs
+
+      - name: Commit changes
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data tools/flags
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Add answers checked from players' rejected answers"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Mark answers processed in Supabase
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: node tools/answers-db.mjs mark --in work/answers.jsonl
+
+  deploy:
+    needs: process
+    if: needs.process.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+    with:
+      ref: main

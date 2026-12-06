@@ -1,0 +1,44 @@
+# Publishes the site to GitHub Pages. Runs on every push to main, by hand, and after the daily
+# answer job commits changes (a push made by a workflow does not start other workflows itself).
+# Requires Settings -> Pages -> Source: "GitHub Actions".
+name: Deploy site to Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      ref:
+        description: Commit or branch to publish
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+      # publish only the site itself, not tools/, logs or node_modules
+      - name: Collect site files
+        run: mkdir _site && cp -r index.html .nojekyll js css data assets _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5

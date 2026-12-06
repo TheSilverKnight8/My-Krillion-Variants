@@ -16,10 +16,13 @@ export const SECONDS_PER_PROMPT = 25;
 // The daily game rolls over at midnight in this time zone.
 export const TIME_ZONE = 'Pacific/Honolulu';
 
-// Where played answers are sent. server/collect.mjs answers at 'collect' (relative, so it also
-// works under a sub-path). On a host without that endpoint the post just fails quietly and the
-// answers stay in the browser (home page: "Download answer log"). Empty = never send.
-export const COLLECT_URL = 'collect';
+// Where played answers are stored: a Supabase table (see README, "Answer collection").
+// The publishable key is meant to be public; the table's rules only let it add rows.
+export const SUPABASE_URL = 'https://adwugsbkmsvgyammscqk.supabase.co';
+export const SUPABASE_KEY = 'sb_publishable_BHj1AFtcIA-qCC2yM7VOGA_d7YU3Ww0';
+
+// Alternative for self-hosting with server/collect.mjs: set this to 'collect'. Empty = not used.
+export const COLLECT_URL = '';
 
 export const GAMES = [
   { id: 'hawaii',    name: 'Hawaii',              tagline: 'Local kine trivia',          prompts: 7 },

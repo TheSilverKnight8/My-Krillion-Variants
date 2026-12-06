@@ -12,19 +12,27 @@ rarer answers score more.
 The site is static: plain HTML, CSS and ES modules, with no build step.
 
 ```
-npm install          # only needed for the Claude-backed tools
-npm run serve        # http://localhost:8080 : serves the site and collects answers
+npm install          # only needed for the data tools
+npm run serve        # http://localhost:8080 : serves the site locally
 npm test             # matching rules + data checks
 ```
 
-Any static host also works (GitHub Pages, Netlify, …). There, answers are only kept in the
-player's browser; the home page has a "Download answer log" link to export them.
+**Publishing on GitHub Pages.** `.github/workflows/pages.yml` publishes the site on every push to
+`main`. In the repository's Settings → Pages, set **Source** to **GitHub Actions**. (Not "Deploy
+from a branch": the daily answer job's commits are pushed by a workflow, and those do not start
+a branch deploy, so it republishes through this workflow instead.)
+
+**Answer collection.** Every submitted answer is sent to the `answers` table in Supabase (project
+URL and publishable key in `js/config.js`). The table's rules let the site add rows but not read,
+change or delete them. Answers are also kept in the player's browser; the home page has a
+"Download answer log" link to export them. `server/collect.mjs` is an alternative for
+self-hosting: set `COLLECT_URL` to `'collect'`.
 
 ## Layout
 
 ```
 index.html, css/, assets/fonts/   page, pixel UI, fonts (Press Start 2P, VT323; OFL)
-js/config.js     tiers, timer, time zone, game list, answer-collection URL
+js/config.js     tiers, timer, time zone, game list, Supabase URL and publishable key
 js/match.js      spelling-forgiving matching, aliases, decoy rule
 js/daily.js      day key (Hawaii time), today's prompts, answers valid on a given day
 js/game.js       intro → prompts → feedback → results, stats, share grid
@@ -32,7 +40,8 @@ js/themes.js     per-game colours and animated pixel backgrounds
 js/sprites.js    original pixel sprites
 data/<game>/prompts.json    answer lists (built; do not hand-edit except Kalani via its seed)
 data/<game>/schedule.json   which prompts are played on which day
-server/collect.mjs          static server + POST /collect → logs/answers.jsonl
+server/collect.mjs          local static server (+ optional POST /collect → logs/answers.jsonl)
+.github/workflows/          Pages deploy; daily answer processing
 tools/                      data pipeline (below)
 ```
 
@@ -100,7 +109,31 @@ re-picks every future day (today is kept) so the new ones enter the rotation now
 
 ## Rejected answers
 
-Every submitted answer is logged (game, date, prompt, what was typed, what it matched).
+Every submitted answer is stored (game, day, prompt, what was typed, what it matched).
+
+**Daily job** (`.github/workflows/process-answers.yml`, 00:17 Hawaii time, or run it by hand
+from the Actions tab):
+1. `tools/answers-db.mjs fetch` reads unprocessed answers from days that have ended. Today's game
+   is never touched.
+2. `tools/process-rejects.mjs --prepare` groups the answers that were not on the lists.
+3. Claude Code (`anthropics/claude-code-action`) judges them, signed in with your Claude
+   subscription. It may only read files, and returns its verdicts as structured output. Runs count
+   against your plan's usage limits; there is no API billing.
+4. `tools/process-rejects.mjs --verdicts-env` applies them (rules below), the tests run, and changes
+   to `data/` and `tools/flags/` are committed to `main` and republished.
+5. `tools/answers-db.mjs mark` marks those answers processed.
+
+It needs two repository secrets (Settings → Secrets and variables → Actions):
+`SUPABASE_SECRET_KEY` (the project's `sb_secret_` key) and `CLAUDE_CODE_OAUTH_TOKEN` (run
+`claude setup-token` on your own computer). If the Claude step fails, everything is held for review.
+The Actions run log shows the answers and prompts it judged, all from days that have ended.
+
+Rules for each answer that was not on the list:
+- valid with confidence ≥ 0.9 → added to `data/<game>/prompts.json` from tomorrow, at tier 4 (Deep Pull)
+- not valid with confidence ≥ 0.9 → recorded as wrong and not asked about again
+- anything else, a refusal, or an error → held in `tools/flags/<game>.rejects.json`
+
+**By hand, with the Claude API instead** (optional; this is billed to a Claude Console account):
 
 ```
 npm run rejects                              # reads logs/answers.jsonl
@@ -108,18 +141,10 @@ node tools/process-rejects.mjs --file answer-log-2026-12-05.json   # a browser e
 node tools/process-rejects.mjs --dry-run
 ```
 
-For each answer that was not on the list, Claude (`claude-opus-5-5`, structured output) judges
-whether it is correct for the prompt:
-- valid with confidence ≥ 0.9 → added to `data/<game>/prompts.json` from tomorrow, at tier 4 (Deep Pull)
-- not valid with confidence ≥ 0.9 → recorded as wrong and not asked about again
-- anything else, a refusal, or an error → held in `tools/flags/<game>.rejects.json`
-
-The request uses server-side fallbacks (`fallbacks: "default"`), so if the model declines a request
-another model can complete it. If the whole chain declines, the item is held for review.
-
-Credentials: run `ant auth login` (a Claude Console account), or set `ANTHROPIC_API_KEY`. Without
-either, everything is held for review. If Claude Code warns that its own `/login` is expiring, run
-`/login` first, so Claude Code doesn't switch to the Console sign-in and bill that account.
+This calls `claude-opus-5-5` with structured output and server-side fallbacks (`fallbacks:
+"default"`), so if the model declines a request another model can complete it. Credentials:
+`ant auth login` or `ANTHROPIC_API_KEY`; without either, everything is held for review. The
+instructions Claude follows are in `tools/validator-instructions.md`, shared by both routes.
 
 Added answers survive rebuilds. If a later seed lists the same answer, the seed's version wins.
 
@@ -161,7 +186,10 @@ These are choices made while building that you may want to change:
   The doc expects hand-tuning; review flags and the rejected-answer log are where that starts.
 - **Added answers start at tier 4.** An answer that only turned up after players typed it was not
   predicted by the list, so it is assumed rare.
-- **Collecting answers needs a host** that runs `server/collect.mjs`, or another endpoint set in `COLLECT_URL`.
+- **Supabase free projects pause** after a week of low activity (data is kept; unpause from the
+  dashboard). The daily job's requests count as activity, which usually prevents a pause.
+- **Anyone with the page can add junk rows** to the answers table, since the publishable key is
+  public. Column length limits keep rows small; there is no rate limiting.
 - **Small pools repeat soon.** Smash (22 prompts) and Hawaii (28) cycle in about 3 to 4 days at
   7 per day; more prompts in the seeds fix this.
 - **Star Wars rarity is by article length.** Legends characters with long write-ups (often from
