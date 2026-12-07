@@ -2,7 +2,7 @@ import { TIERS, SECONDS_PER_PROMPT } from './config.js';
 import { THEMES } from './themes.js';
 import { spriteURL } from './sprites.js';
 import { todayKey, promptsForDay, answersForDay } from './daily.js';
-import { buildUniverse, judge } from './match.js';
+import { buildUniverse, judge, prepareJudge } from './match.js';
 import { logAnswer } from './log.js';
 import { esc } from './app.js';
 
@@ -42,9 +42,12 @@ export async function playGame(game, root) {
   }
   const prompts = promptsForDay(game.id, pool, schedule, key, game.prompts);
   universe = buildUniverse(data);
+  // each prompt's answers as of today, one array per prompt, prepared for matching in the background
+  const lists = new Map(prompts.map((p) => [p.id, answersForDay(p, key)]));
+  prompts.forEach((p, n) => setTimeout(() => { if (my === session) prepareJudge(lists.get(p.id), universe); }, 50 + n * 30));
   const storeKey = `variants:${game.id}:${key}`;
   const saved = localStorage.getItem(storeKey);
-  if (saved) return results(game, root, prompts, JSON.parse(saved), key);
+  if (saved) return results(game, root, prompts, JSON.parse(saved), key, lists);
 
   root.innerHTML = header(game) + `<div class="box center">
       <h2>${esc(key)}</h2>
@@ -52,10 +55,10 @@ export async function playGame(game, root) {
       <p>Any correct answer scores. Rarer answers score more.</p>
       <p class="muted">Spelling is forgiving.</p>
       <button class="btn" id="go">Start</button></div>`;
-  root.querySelector('#go').onclick = () => run(game, root, prompts, key, storeKey, my);
+  root.querySelector('#go').onclick = () => run(game, root, prompts, key, storeKey, my, lists);
 }
 
-function run(game, root, prompts, key, storeKey, my) {
+function run(game, root, prompts, key, storeKey, my, lists) {
   const picks = [];
   let i = 0;
   const next = () => {
@@ -65,24 +68,24 @@ function run(game, root, prompts, key, storeKey, my) {
       const record = { total, picks };
       localStorage.setItem(storeKey, JSON.stringify(record));
       updateStats(game.id, key, total);
-      return results(game, root, prompts, record, key);
+      return results(game, root, prompts, record, key, lists);
     }
-    ask(game, root, prompts, i, key, my, (pick) => { picks.push(pick); i++; feedback(root, game, pick, next, my); });
+    ask(game, root, prompts, i, key, my, lists, (pick) => { picks.push(pick); i++; feedback(root, game, pick, next, my); });
   };
   next();
 }
 
-function ask(game, root, prompts, i, key, my, done) {
+function ask(game, root, prompts, i, key, my, lists, done) {
   const p = prompts[i];
   const bars = prompts.map((_, j) => `<span class="${j < i ? 'on' : j === i ? 'now' : ''}"></span>`).join('');
   root.innerHTML = header(game) + `<div class="box">
     <div class="progress">${bars}</div>
     <div class="row" style="justify-content:space-between"><span class="pixel" style="font-size:10px">PROMPT ${i + 1}/${prompts.length}</span><span class="secs" id="secs">${SECONDS_PER_PROMPT}</span></div>
     <p class="prompt">${esc(p.text)}</p>
-    <div class="timer" id="timer"><div></div></div>
+    <div class="timer" id="timer"><div style="animation-duration:${SECONDS_PER_PROMPT}s"></div></div>
     <form id="f" autocomplete="off"><input class="answer" id="a" maxlength="80" autocapitalize="off" spellcheck="false" placeholder="Type your answer">
     <div class="row" style="margin-top:12px"><button class="btn" type="submit">Submit</button></div></form></div>`;
-  const input = root.querySelector('#a'), bar = root.querySelector('#timer div'), secs = root.querySelector('#secs'), timer = root.querySelector('#timer');
+  const input = root.querySelector('#a'), secs = root.querySelector('#secs'), timer = root.querySelector('#timer');
   input.focus();
   const t0 = performance.now();
   let finished = false;
@@ -91,19 +94,19 @@ function ask(game, root, prompts, i, key, my, done) {
     clearInterval(iv);
     const text = input.value.trim();
     const ms = Math.round(performance.now() - t0);
-    const hit = text ? judge(text, answersForDay(p, key), universe, !!p.strict) : null;
+    const hit = text ? judge(text, lists.get(p.id), universe, !!p.strict) : null;
     const pick = { id: p.id, input: text, answer: hit ? hit.name : null, tier: hit ? hit.tier : null, points: hit ? TIERS[hit.tier].points : 0 };
     if (text) logAnswer({ game: game.id, date: key, promptId: p.id, input: text, matched: pick.answer, tier: pick.tier, ms });
     done(pick);
   };
+  // the bar drains smoothly by CSS animation; this only updates the seconds and ends the prompt
   const iv = setInterval(() => {
     if (my !== session) { clearInterval(iv); return; }
     const left = Math.max(0, SECONDS_PER_PROMPT - (performance.now() - t0) / 1000);
-    bar.style.width = (left / SECONDS_PER_PROMPT * 100) + '%';
     secs.textContent = Math.ceil(left);
     timer.classList.toggle('low', left < 6);
     if (left <= 0) finish();
-  }, 100);
+  }, 200);
   root.querySelector('#f').onsubmit = (e) => { e.preventDefault(); if (input.value.trim()) finish(); };
 }
 
@@ -133,22 +136,33 @@ function updateStats(id, key, total) {
   localStorage.setItem(k, JSON.stringify(s));
 }
 
-function results(game, root, prompts, record, key) {
+// Every accepted answer, grouped by tier. Built only when a prompt's list is opened,
+// since some lists have thousands of answers.
+const SHOW = 80; // answers shown per tier before a "show all" button
+function answerList(list, mine) {
+  const byTier = TIERS.map(() => []);
+  for (const a of list) byTier[a.tier]?.push(a.name);
+  return byTier.map((names, t) => {
+    if (!names.length) return `<div class="tierrow"><span class="tier t${t}">${esc(TIERS[t].name)}</span> <span class="muted">none</span></div>`;
+    names.sort((x, y) => x.localeCompare(y));
+    const chip = (n) => `<span${n === mine ? ' class="you"' : ''}>${esc(n)}</span>`;
+    const more = names.length > SHOW ? `<button class="more" data-tier="${t}">Show all ${names.length}</button>` : '';
+    return `<div class="tierrow"><span class="tier t${t}">${esc(TIERS[t].name)}</span> <span class="muted">${names.length}</span>
+      <div class="chips" data-tier="${t}">${names.slice(0, SHOW).map(chip).join('')}</div>${more}</div>`;
+  }).join('');
+}
+
+function results(game, root, prompts, record, key, lists) {
   const byId = new Map(prompts.map((p) => [p.id, p]));
   const max = prompts.length * TIERS[TIERS.length - 1].points;
   const stats = JSON.parse(localStorage.getItem(`variants:${game.id}:stats`) || 'null');
+  const listOf = (p) => lists?.get(p.id) || answersForDay(p, key);
   const rows = record.picks.map((pick, n) => {
     const p = byId.get(pick.id);
     if (!p) return '';
-    const list = answersForDay(p, key);
-    const common = list.filter((a) => a.tier === 0).map((a) => a.name);
-    const rare = list.filter((a) => a.tier >= 4).map((a) => a.name);
     return `<div class="res"><div class="q">${n + 1}. ${esc(p.text)}</div>
       <div class="mine"><span>${pick.input ? esc(pick.answer || pick.input) : '—'}</span>${badge(pick)}<span class="pixel" style="font-size:11px">+${pick.points}</span></div>
-      <details><summary>${list.length} accepted answers</summary>
-        <div class="muted">Most common</div><div class="chips">${common.map((a) => `<span>${esc(a)}</span>`).join('')}</div>
-        <div class="muted" style="margin-top:6px">Rarest</div><div class="chips">${rare.slice(0, 15).map((a) => `<span>${esc(a)}</span>`).join('')}</div>
-      </details></div>`;
+      <details data-n="${n}"><summary>${listOf(p).length} accepted answers, by tier</summary><div class="tiers"></div></details></div>`;
   }).join('');
   const grid = record.picks.map((p) => p.answer ? ['⬜', '🟩', '🟦', '🟪', '🟧', '🟨'][p.tier] : '⬛').join('');
   const share = `${game.name} ${key}\n${grid} ${record.total}/${max}`;
@@ -159,6 +173,20 @@ function results(game, root, prompts, record, key) {
       <div class="row" style="justify-content:center"><button class="btn" id="share">Share</button><a class="btn secondary" href="#/">Other games</a></div>
     </div><div class="box">${rows}</div>
     <p class="center">Next game at midnight, Hawaii time.</p>`;
+  root.querySelectorAll('details[data-n]').forEach((d) => d.addEventListener('toggle', () => {
+    const box = d.querySelector('.tiers');
+    if (!d.open || box.childElementCount) return;
+    const pick = record.picks[d.dataset.n], list = listOf(byId.get(pick.id));
+    box.innerHTML = answerList(list, pick.answer);
+    box.addEventListener('click', (e) => {
+      const btn = e.target.closest('button.more');
+      if (!btn) return;
+      const t = Number(btn.dataset.tier);
+      const names = list.filter((a) => a.tier === t).map((a) => a.name).sort((x, y) => x.localeCompare(y));
+      box.querySelector(`.chips[data-tier="${t}"]`).innerHTML = names.map((n) => `<span${n === pick.answer ? ' class="you"' : ''}>${esc(n)}</span>`).join('');
+      btn.remove();
+    });
+  }));
   root.querySelector('#share').onclick = async () => {
     try { if (navigator.share) await navigator.share({ text: share }); else { await navigator.clipboard.writeText(share); toast('Copied'); } }
     catch { toast('Could not share'); }

@@ -45,12 +45,18 @@ const pct = (arr) => { // value -> percentile in [0,1], 1 = highest
   return (v) => s.length < 2 ? 0.5 : s.lastIndexOf(v) / (s.length - 1);
 };
 
-// Decisions made in tools/review.mjs: { promptId: { normalizedName: { tier } | { remove: true } } }
+// Decisions made in tools/review.mjs and learned names from tools/process-rejects.mjs:
+// { promptId: { normalizedName: { tier?, remove?, aliases? } } }
 const ovFile = `${root}tools/overrides/${game}.json`;
 const overrides = fs.existsSync(ovFile) ? JSON.parse(fs.readFileSync(ovFile, 'utf8')) : {};
 const ovOf = (p, a) => overrides[p.id]?.[normalize(a.name)];
 
-const prompts = seed.prompts.map((p) => ({ ...p, answers: merge(p.answers.map(asAnswer)).filter((a) => !ovOf(p, a)?.remove) }));
+// other names learned from players (tools/process-rejects.mjs) are added as aliases
+const withLearned = (p, a) => {
+  const extra = (ovOf(p, a)?.aliases || []).filter((x) => x !== a.name && !a.aliases.includes(x));
+  return extra.length ? { ...a, aliases: [...a.aliases, ...extra] } : a;
+};
+const prompts = seed.prompts.map((p) => ({ ...p, answers: merge(p.answers.map(asAnswer)).filter((a) => !ovOf(p, a)?.remove).map((a) => withLearned(p, a)) }));
 
 // popularity proxy
 const titleOf = (p, a) => a.wiki === false ? null : a.wiki || (p.wikiAuto ? (p.wikiFormat || '%s').replace('%s', a.name) : null);
