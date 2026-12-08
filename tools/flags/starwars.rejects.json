@@ -46,5 +46,181 @@
    "reason": "Zakuulan empire in SWTOR (Legends), a faction."
   },
   "status": "added"
+ },
+ {
+  "promptId": "sw-character-ot",
+  "key": "captain drogan",
+  "input": "captain drogan",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.7,
+   "canonical": "",
+   "reason": "Not a recognized original-trilogy character."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "swg-capital-ship",
+  "key": "interdictor",
+  "input": "interdictor",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.8,
+   "canonical": "Interdictor-class Star Destroyer",
+   "reason": "Short name for the Interdictor class."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "swg-capital-ship",
+  "key": "death star",
+  "input": "death star",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.85,
+   "canonical": "",
+   "reason": "A battle station, not a capital ship class."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "swg-capital-ship",
+  "key": "luke skywalker",
+  "input": "Luke Skywalker",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.99,
+   "canonical": "",
+   "reason": "A character, not a ship class."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-core",
+  "key": "tatoonie",
+  "input": "tatoonie",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.9,
+   "canonical": "",
+   "reason": "Tatooine is in the Outer Rim, not the Core."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-core",
+  "key": "something long typed slowly",
+  "input": "something long typed slowly",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.99,
+   "canonical": "",
+   "reason": "Not an answer."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-core",
+  "key": "luke skywalker",
+  "input": "Luke Skywalker",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.99,
+   "canonical": "",
+   "reason": "A character, not a planet."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-who-chiss",
+  "key": "corpi",
+  "input": "corpi",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.65,
+   "canonical": "",
+   "reason": "Not a recognizable Chiss character."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "swg-who-chiss",
+  "key": "luke skywalker",
+  "input": "Luke Skywalker",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.99,
+   "canonical": "",
+   "reason": "Human, not Chiss."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-who-wookiee",
+  "key": "kenobi",
+  "input": "Kenobi",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.98,
+   "canonical": "",
+   "reason": "Obi-Wan Kenobi is human."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-pirate",
+  "key": "luke skywalker",
+  "input": "Luke Skywalker",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.85,
+   "canonical": "",
+   "reason": "Not a pirate."
+  },
+  "status": "held"
  }
 ]

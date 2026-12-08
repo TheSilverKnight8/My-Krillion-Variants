@@ -1,0 +1,114 @@
+[
+ {
+  "promptId": "en-no-vowels",
+  "key": "psysm",
+  "input": "psysm",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Not a real word."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "en-no-vowels",
+  "key": "qi",
+  "input": "qi",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.98,
+   "canonical": "",
+   "reason": "Contains the vowel I."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "en-portmanteau",
+  "key": "linner",
+  "input": "linner",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.8,
+   "canonical": "Linner",
+   "reason": "Blend of lunch and dinner."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "en-q-no-u",
+  "key": "qe",
+  "input": "qe",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.95,
+   "canonical": "",
+   "reason": "Not a real word."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "en-q-no-u",
+  "key": "qatar",
+  "input": "qatar",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.6,
+   "canonical": "",
+   "reason": "Proper noun, not a regular English word."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "en-dystopian",
+  "key": "terraforming mars",
+  "input": "terraforming mars",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.95,
+   "canonical": "",
+   "reason": "A board game, not a novel."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "en-ps",
+  "key": "something long typed slowly",
+  "input": "something long typed slowly",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.99,
+   "canonical": "",
+   "reason": "Not a word."
+  },
+  "status": "rejected"
+ }
+]

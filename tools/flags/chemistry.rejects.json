@@ -1,0 +1,66 @@
+[
+ {
+  "promptId": "chem-noium",
+  "key": "cesium",
+  "input": "cesium",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Ends in -ium."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "chem-liquid",
+  "key": "chlorine",
+  "input": "chlorine",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Chlorine is a gas at room temperature."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "chem-polymer",
+  "key": "carbon",
+  "input": "carbon",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.9,
+   "canonical": "",
+   "reason": "An element, not a polymer."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "chem-common-name",
+  "key": "potassium chloride",
+  "input": "potassium chloride",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.65,
+   "canonical": "Potassium chloride",
+   "reason": "A compound found at home as salt substitute, similar to accepted sodium chloride."
+  },
+  "status": "held"
+ }
+]

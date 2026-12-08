@@ -46,5 +46,117 @@
    "reason": "Nanding's Bakery is a well-known local Filipino bakery in Waipahu, Oahu."
   },
   "status": "held"
+ },
+ {
+  "promptId": "haw-word",
+  "key": "bumba",
+  "input": "bumba",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.8,
+   "canonical": "",
+   "reason": "Not a recognizable Hawaiian word."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-word",
+  "key": "da kine",
+  "input": "da kine",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.8,
+   "canonical": "",
+   "reason": "Pidgin phrase, not a Hawaiian-language word."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-oahu-landmark",
+  "key": "waimea falls",
+  "input": "waimea falls",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.8,
+   "canonical": "Waimea Valley",
+   "reason": "Waimea Falls is the waterfall attraction in Waimea Valley on Oahu."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-oahu-landmark",
+  "key": "iolani chapel",
+  "input": "iolani chapel",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.75,
+   "canonical": "",
+   "reason": "No such Oahu landmark; Iolani Palace is the real one."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-shave-ice-flavor",
+  "key": "marshmellows",
+  "input": "marshmellows",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.6,
+   "canonical": "",
+   "reason": "Marshmallow is not a typical Hawaii shave ice flavor or topping."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-local-food",
+  "key": "coconut juice",
+  "input": "coconut juice",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.65,
+   "canonical": "",
+   "reason": "A drink, not a distinctively local Hawaii food."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-mountain",
+  "key": "something long typed slowly",
+  "input": "something long typed slowly",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.99,
+   "canonical": "",
+   "reason": "Not an answer."
+  },
+  "status": "rejected"
  }
 ]

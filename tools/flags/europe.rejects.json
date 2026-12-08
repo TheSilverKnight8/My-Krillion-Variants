@@ -1,0 +1,66 @@
+[
+ {
+  "promptId": "eu-cap-M",
+  "key": "malta",
+  "input": "malta",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Capital is Valletta."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "eu-romance",
+  "key": "greece",
+  "input": "greece",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Greek is not a Romance language."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "eu-cap-S",
+  "key": "denmark",
+  "input": "denmark",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Capital is Copenhagen."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "eu-borders-latvia",
+  "key": "something long typed slowly",
+  "input": "something long typed slowly",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.99,
+   "canonical": "",
+   "reason": "Not an answer."
+  },
+  "status": "rejected"
+ }
+]

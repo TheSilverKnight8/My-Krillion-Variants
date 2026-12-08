@@ -1,0 +1,67 @@
+[
+ {
+  "promptId": "ssb-legal-stage",
+  "key": "town",
+  "input": "town",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.9,
+   "canonical": "Town and City",
+   "reason": "Common short name for Town and City."
+  },
+  "status": "alias",
+  "of": "Town and City"
+ },
+ {
+  "promptId": "ssb-tournament",
+  "key": "lets make moves miami",
+  "input": "lets make moves miami",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.6,
+   "canonical": "Let's Make Big Moves",
+   "reason": "Let's Make Moves is a Smash tournament series, related to Let's Make Big Moves."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "ssb-tournament",
+  "key": "cashbox",
+  "input": "cashbox",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.8,
+   "canonical": "",
+   "reason": "Not a known Smash Ultimate tournament."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "ssb-poke",
+  "key": "something long typed slowly",
+  "input": "something long typed slowly",
+  "count": 1,
+  "dates": [
+   "2026-12-07"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.99,
+   "canonical": "",
+   "reason": "Not an answer."
+  },
+  "status": "rejected"
+ }
+]
