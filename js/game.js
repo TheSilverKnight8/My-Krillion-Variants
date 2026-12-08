@@ -2,7 +2,7 @@ import { TIERS, SECONDS_PER_PROMPT } from './config.js';
 import { THEMES } from './themes.js';
 import { spriteURL } from './sprites.js';
 import { todayKey, promptsForDay, answersForDay } from './daily.js';
-import { buildUniverse, judge, prepareJudge } from './match.js';
+import { buildUniverse, judge, prepareJudge, normalize } from './match.js';
 import { logAnswer } from './log.js';
 import { esc } from './app.js';
 
@@ -84,20 +84,31 @@ function ask(game, root, prompts, i, key, my, lists, done) {
     <p class="prompt">${esc(p.text)}</p>
     <div class="timer" id="timer"><div style="animation-duration:${SECONDS_PER_PROMPT}s"></div></div>
     <form id="f" autocomplete="off"><input class="answer" id="a" maxlength="80" autocapitalize="off" spellcheck="false" placeholder="Type your answer">
-    <div class="row" style="margin-top:12px"><button class="btn" type="submit">Submit</button></div></form></div>`;
+    <div class="row" style="margin-top:12px"><button class="btn" type="submit">Submit</button></div></form>
+    <div class="chips tried" id="tried" aria-label="Guesses not on the list"></div></div>`;
   const input = root.querySelector('#a'), secs = root.querySelector('#secs'), timer = root.querySelector('#timer');
+  const form = root.querySelector('#f'), triedBox = root.querySelector('#tried');
   input.focus();
   const t0 = performance.now();
-  let finished = false;
-  const finish = () => {
-    if (finished) return; finished = true;
-    clearInterval(iv);
-    const text = input.value.trim();
+  const tried = new Map(); // normalized wrong guess -> as typed
+  let finished = false, last = '';
+  const end = (pick) => { if (finished) return; finished = true; clearInterval(iv); done(pick); };
+  const miss = () => ({ id: p.id, input: last, answer: null, tier: null, points: 0 });
+  // Like Krillion: a guess that is not accepted only costs time; the first accepted answer ends the prompt.
+  const guess = (text) => {
     const ms = Math.round(performance.now() - t0);
-    const hit = text ? judge(text, lists.get(p.id), universe, !!p.strict) : null;
-    const pick = { id: p.id, input: text, answer: hit ? hit.name : null, tier: hit ? hit.tier : null, points: hit ? TIERS[hit.tier].points : 0 };
-    if (text) logAnswer({ game: game.id, date: key, promptId: p.id, input: text, matched: pick.answer, tier: pick.tier, ms });
-    done(pick);
+    const hit = judge(text, lists.get(p.id), universe, !!p.strict);
+    const k = normalize(text);
+    if (hit || !tried.has(k)) logAnswer({ game: game.id, date: key, promptId: p.id, input: text, matched: hit ? hit.name : null, tier: hit ? hit.tier : null, ms });
+    if (hit) return end({ id: p.id, input: text, answer: hit.name, tier: hit.tier, points: TIERS[hit.tier].points });
+    last = text;
+    if (!tried.has(k)) {
+      tried.set(k, text);
+      const chip = document.createElement('span'); chip.textContent = text;
+      triedBox.prepend(chip);
+    }
+    input.value = '';
+    form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake');
   };
   // the bar drains smoothly by CSS animation; this only updates the seconds and ends the prompt
   const iv = setInterval(() => {
@@ -105,9 +116,13 @@ function ask(game, root, prompts, i, key, my, lists, done) {
     const left = Math.max(0, SECONDS_PER_PROMPT - (performance.now() - t0) / 1000);
     secs.textContent = Math.ceil(left);
     timer.classList.toggle('low', left < 6);
-    if (left <= 0) finish();
+    if (left <= 0) {
+      const text = input.value.trim(); // whatever is still typed gets one last check
+      if (text) guess(text);
+      end(miss());
+    }
   }, 200);
-  root.querySelector('#f').onsubmit = (e) => { e.preventDefault(); if (input.value.trim()) finish(); };
+  form.onsubmit = (e) => { e.preventDefault(); const text = input.value.trim(); if (text && !finished) guess(text); };
 }
 
 function badge(pick) {

@@ -47,6 +47,10 @@ img.sprite { image-rendering: pixelated; }
 @keyframes drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
 .timer.low div { background: #ff2b2b; }
 input.answer { width: 100%; font-family: 'VT323', monospace; font-size: 30px; padding: 8px 10px; border: 4px solid var(--border); background: #fff; color: #111; outline: none; }
+form.shake { animation: shake .25s steps(4); }
+@keyframes shake { 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-3px); } }
+.chips.tried { margin-top: 10px; }
+.chips.tried span { text-decoration: line-through; opacity: .75; }
 input.answer:focus { box-shadow: inset 0 0 0 2px var(--accent); }
 .secs { font-family: 'Press Start 2P'; font-size: 12px; }
 
