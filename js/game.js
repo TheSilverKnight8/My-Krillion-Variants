@@ -129,17 +129,33 @@ function badge(pick) {
   return pick.answer ? `<span class="tier t${pick.tier}">${esc(TIERS[pick.tier].name)}</span>` : `<span class="tier miss">${pick.input ? 'Not on the list' : 'No answer'}</span>`;
 }
 
+// The answer sinks deeper the rarer it is, stops, then the points and tier appear.
+const DIVE_DEPTH = 220; // px to the bottom of the dive, reached by the top tier
 function feedback(root, game, pick, next, my) {
   root.innerHTML = header(game) + `<div class="box feedback">
-    <div>${pick.input ? esc(pick.input) : '&nbsp;'}</div>
-    ${pick.answer && pick.answer.toLowerCase() !== pick.input.toLowerCase() ? `<div class="muted">counted as ${esc(pick.answer)}</div>` : ''}
-    <div class="pts">+${pick.points}</div>${badge(pick)}
+    <div class="dive"><div class="diver">${pick.input ? esc(pick.input) : '&nbsp;'}</div></div>
+    <div class="info">
+      ${pick.answer && pick.answer.toLowerCase() !== pick.input.toLowerCase() ? `<div class="muted">counted as ${esc(pick.answer)}</div>` : ''}
+      <div class="pts">+${pick.points}</div>${badge(pick)}
+    </div>
     <div style="margin-top:18px"><button class="btn" id="n">Next</button></div></div>`;
   let moved = false;
   const go = () => { if (!moved && my === session) { moved = true; next(); } };
   root.querySelector('#n').onclick = go;
   root.querySelector('#n').focus();
-  setTimeout(go, 2200);
+  const diver = root.querySelector('.diver'), info = root.querySelector('.info');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const steps = pick.answer ? pick.tier + 1 : 0; // a miss stays at the surface
+  const ms = still ? 0 : steps * 320;
+  let shown = false;
+  const show = () => { if (shown) return; shown = true; info.classList.add('on'); setTimeout(go, 2200); };
+  if (!ms) return show();
+  diver.style.transitionDuration = ms + 'ms';
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    diver.style.transform = `translate(-50%, ${Math.round(steps / TIERS.length * DIVE_DEPTH)}px)`;
+  }));
+  diver.addEventListener('transitionend', () => setTimeout(show, 250), { once: true });
+  setTimeout(show, ms + 600); // in case the transition never reports its end
 }
 
 function updateStats(id, key, total) {

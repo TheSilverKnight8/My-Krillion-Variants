@@ -60,6 +60,11 @@ input.answer:focus { box-shadow: inset 0 0 0 2px var(--accent); }
 .tier.t3 { background: #c49bff; } .tier.t4 { background: #ffb347; } .tier.t5 { background: #ffe14d; box-shadow: 0 0 0 3px #fff, 0 0 0 6px #000; }
 .tier.miss { background: #555; color: #eee; }
 .feedback { text-align: center; padding: 26px 10px; }
+.feedback .dive { position: relative; height: 262px; overflow: hidden; }
+.feedback .diver { position: absolute; left: 50%; top: 0; transform: translate(-50%, 0); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis;
+  font-size: 30px; transition-property: transform; transition-timing-function: cubic-bezier(.35, 0, .25, 1); }
+.feedback .info { opacity: 0; transition: opacity .25s; }
+.feedback .info.on { opacity: 1; }
 .feedback .pts { font-family: 'Press Start 2P'; font-size: 28px; margin: 14px 0 6px; }
 
 /* results */
