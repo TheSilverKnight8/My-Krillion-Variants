@@ -43,7 +43,8 @@ img.sprite { image-rendering: pixelated; }
 .progress span.now { background: var(--accent); }
 .prompt { font-family: 'Press Start 2P'; font-size: 15px; line-height: 1.7; min-height: 3.4em; }
 .timer { height: 14px; border: 3px solid var(--border); background: rgba(0,0,0,.15); margin: 12px 0; }
-.timer div { height: 100%; background: var(--accent); width: 100%; }
+.timer div { height: 100%; background: var(--accent); width: 100%; transform-origin: left; animation: drain linear forwards; will-change: transform; }
+@keyframes drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
 .timer.low div { background: #ff2b2b; }
 input.answer { width: 100%; font-family: 'VT323', monospace; font-size: 30px; padding: 8px 10px; border: 4px solid var(--border); background: #fff; color: #111; outline: none; }
 input.answer:focus { box-shadow: inset 0 0 0 2px var(--accent); }
@@ -67,5 +68,9 @@ input.answer:focus { box-shadow: inset 0 0 0 2px var(--accent); }
 .res summary { cursor: pointer; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
 .chips span { border: 2px solid rgba(0,0,0,.3); padding: 0 5px; }
+.chips span.you { border-color: var(--accent); background: var(--accent); color: #fff; }
+.tierrow { margin: 8px 0; }
+.tierrow .tier { font-size: 8px; padding: 4px 6px; }
+button.more { font-family: 'VT323', monospace; font-size: 18px; margin-top: 4px; background: none; border: 2px solid rgba(0,0,0,.3); color: inherit; cursor: pointer; }
 .toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: #000; color: #fff; padding: 10px 14px; font-family: 'Press Start 2P'; font-size: 10px; z-index: 5; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px; }

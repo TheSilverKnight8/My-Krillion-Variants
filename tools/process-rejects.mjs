@@ -2,7 +2,9 @@
 //
 // Reads the answer log, finds answers that were not on the list, and gets a verdict on whether
 // each one is a correct answer to its prompt. Confident yeses are added to data/<game>/prompts.json
-// starting tomorrow; confident noes are recorded so they are not asked about again; everything
+// starting tomorrow; confident yeses that are another name for an answer already on the list
+// become aliases of it (tools/overrides/<game>.json, applied to every prompt not in today's game);
+// confident noes are recorded so they are not asked about again; everything
 // else is held in tools/flags/<game>.rejects.json for review (tools/review.mjs).
 //
 // Verdicts come from one of two places:
@@ -24,7 +26,8 @@
 import fs from 'node:fs';
 import { z } from 'zod';
 import { normalize, matchAnswer } from '../js/match.js';
-import { root, loadData, saveData, loadFlags, saveFlags, addAnswer } from './lib/store.mjs';
+import { root, loadData, saveData, loadFlags, saveFlags, addAnswer, loadOverrides, saveOverrides, loadSchedule, learnAlias, applyAliases } from './lib/store.mjs';
+import { todayKey } from '../js/daily.js';
 import { GAMES } from '../js/config.js';
 
 const MODEL = 'claude-opus-5-5';
@@ -58,7 +61,7 @@ const Verdict = z.object({
   input: z.string().describe('the player answer exactly as given'),
   valid: z.boolean().describe('true if it is a correct answer to the prompt'),
   confidence: z.number().describe('0 to 1: how sure you are of `valid`'),
-  canonical_name: z.string().describe('the standard name to list it under; empty if not valid'),
+  canonical_name: z.string().describe('the standard name to list it under, or the accepted answer it is another name for; empty if not valid'),
   reason: z.string().describe('one short sentence'),
 });
 const Verdicts = z.object({ verdicts: z.array(Verdict) });
@@ -76,7 +79,7 @@ function rulesFor(game, prompt) {
 // ---- group candidates ---------------------------------------------------------
 // [{ game, data, ledger, prompt, list: [{ input, key, count, dates }] }]
 const known = new Set(GAMES.map((g) => g.id));
-const total = { added: 0, rejected: 0, held: 0, skipped: 0 };
+const total = { added: 0, aliased: 0, rejected: 0, held: 0, skipped: 0 };
 const state = new Map(); // game -> { data, ledger }
 const groups = [];
 for (const game of [...new Set(rejected.map((e) => e.game))].filter((g) => known.has(g))) {
@@ -125,8 +128,8 @@ if (verdictsFile || verdictsEnv) {
   try {
     const parsed = Verdicts.safeParse(JSON.parse(raw));
     if (parsed.success) for (const v of parsed.data.verdicts) given.set(vkey(v.game, v.prompt_id, v.input), v);
-    else console.error('verdicts did not match the expected shape; holding everything for review');
-  } catch { console.error('no usable verdicts; holding everything for review'); }
+    else if (candidateCount) console.error('verdicts did not match the expected shape; holding everything for review');
+  } catch { if (candidateCount) console.error('no usable verdicts; holding everything for review'); }
 }
 
 // The Claude API path (by hand, with an API key).
@@ -167,6 +170,12 @@ async function apiValidate(game, prompt, inputs) {
   }
 }
 
+const overrides = new Map(); // game -> { value, changed }
+function overridesOf(game) {
+  if (!overrides.has(game)) overrides.set(game, { value: loadOverrides(game), changed: false });
+  return overrides.get(game);
+}
+
 // ---- apply ----------------------------------------------------------------------------
 for (const { game, prompt, list } of groups) {
   const { data, ledger } = state.get(game);
@@ -183,9 +192,13 @@ for (const { game, prompt, list } of groups) {
     const rec = { promptId: prompt.id, key: c.key, input: c.input, count: c.count, dates: c.dates.sort(),
       verdict: v ? { valid: v.valid, confidence: conf, canonical: v.canonical_name, reason: v.reason } : null };
     const canonical = v?.canonical_name?.trim();
-    // a "new" name that matches an existing answer is a duplicate: hold it for review
+    // a "new" name that matches an existing answer means the player used another name for it
     const dup = canonical && matchAnswer(canonical, prompt.answers, { strict: true });
-    if (v && v.valid && conf >= AUTO_ADD && canonical && !dup) {
+    if (v && v.valid && conf >= AUTO_ADD && canonical && dup) {
+      const ov = overridesOf(game);
+      if (learnAlias(ov.value, prompt.id, normalize(dup.name), c.input)) ov.changed = true;
+      rec.status = 'alias'; rec.of = dup.name; total.aliased++;
+    } else if (v && v.valid && conf >= AUTO_ADD && canonical) {
       addAnswer(data, prompt.id, { name: canonical, aliases: [c.input] });
       rec.status = 'added'; total.added++;
     } else if (v && !v.valid && conf >= AUTO_REJECT) {
@@ -196,6 +209,19 @@ for (const { game, prompt, list } of groups) {
     ledger.push(rec);
   }
 }
-if (!dryRun) for (const [game, { data, ledger }] of state) { saveData(game, data); saveFlags(game, 'rejects', ledger); }
+// learned aliases: copy any not yet in the data, for every game, skipping today's prompts.
+// This also picks up aliases learned while their prompt was in that day's game.
+const today = todayKey();
+for (const g of GAMES) {
+  const ov = overridesOf(g.id).value;
+  if (!Object.keys(ov).length) continue;
+  if (!state.has(g.id)) { const data = loadData(g.id); if (!data) continue; state.set(g.id, { data, ledger: null }); }
+  const skip = new Set(loadSchedule(g.id).days?.[today] || []);
+  total.applied = (total.applied || 0) + applyAliases(state.get(g.id).data, ov, skip, normalize);
+}
+if (!dryRun) {
+  for (const [game, { data, ledger }] of state) { saveData(game, data); if (ledger) saveFlags(game, 'rejects', ledger); }
+  for (const [game, ov] of overrides) if (ov.changed) saveOverrides(game, ov.value);
+}
 
-console.error(`added ${total.added}, recorded as wrong ${total.rejected}, held for review ${total.held}, already on the list ${total.skipped}${dryRun ? ' (dry run: nothing written)' : ''}`);
+console.error(`added ${total.added}, learned ${total.aliased} other names (${total.applied || 0} put in the lists), recorded as wrong ${total.rejected}, held for review ${total.held}, already on the list ${total.skipped}${dryRun ? ' (dry run: nothing written)' : ''}`);

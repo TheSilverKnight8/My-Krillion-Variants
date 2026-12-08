@@ -26,6 +26,33 @@ export function playedBefore(schedule, promptId, extraDate) {
   return Object.entries(schedule.days || {}).some(([day, ids]) => day < today && ids.includes(promptId));
 }
 
+// Another name for an answer already on a list, learned from players. Kept in
+// tools/overrides/<game>.json as { promptId: { normalizedName: { aliases: [...] } } } so builds keep it.
+export function learnAlias(overrides, promptId, key, alias) {
+  const o = ((overrides[promptId] ||= {})[key] ||= {});
+  o.aliases ||= [];
+  if (o.aliases.includes(alias)) return false;
+  o.aliases.push(alias);
+  return true;
+}
+
+// Copy learned aliases into the built data, except for prompts in `skipIds` (today's game,
+// which never changes while it is being played). Returns how many were added.
+export function applyAliases(data, overrides, skipIds, normalize) {
+  let n = 0;
+  for (const p of data.prompts) {
+    const ov = overrides[p.id];
+    if (!ov || skipIds.has(p.id)) continue;
+    for (const a of p.answers) {
+      const want = ov[normalize(a.name)]?.aliases;
+      if (!want) continue;
+      const have = new Set([a.name, ...(a.aliases || [])].map(normalize));
+      for (const al of want) if (!have.has(normalize(al))) { (a.aliases ||= []).push(al); have.add(normalize(al)); n++; }
+    }
+  }
+  return n;
+}
+
 // Add a validated answer. It takes effect from tomorrow so today's game does not change.
 // Answers that only turn up after players type them are, by definition, ones the list
 // did not predict, so they go in at tier 4 unless a tier is given.

@@ -64,8 +64,8 @@ jobs:
             --max-turns 30
             --json-schema '{"type":"object","properties":{"verdicts":{"type":"array","items":{"type":"object","properties":{"game":{"type":"string"},"prompt_id":{"type":"string"},"input":{"type":"string"},"valid":{"type":"boolean"},"confidence":{"type":"number"},"canonical_name":{"type":"string"},"reason":{"type":"string"}},"required":["game","prompt_id","input","valid","confidence","canonical_name","reason"],"additionalProperties":false}}},"required":["verdicts"],"additionalProperties":false}'
 
+      # runs even with nothing new, to put in other names learned while their prompt was in that day's game
       - name: Apply the verdicts
-        if: steps.prep.outputs.count != '0'
         env:
           VERDICTS: ${{ steps.claude.outputs.structured_output }}
         run: node tools/process-rejects.mjs --log work/answers.jsonl --verdicts-env VERDICTS
@@ -77,7 +77,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data tools/flags
+          git add data tools/flags tools/overrides
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else

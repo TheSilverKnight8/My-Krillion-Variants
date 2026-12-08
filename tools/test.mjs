@@ -34,6 +34,26 @@ t('answers added later apply only from their date', () => {
   assert.equal(answersForDay(p, '2030-01-02').length, 2);
 });
 
+t('word order and filler words', () => {
+  assert.equal(matchAnswer('Skywalker Luke', A('Luke Skywalker', 'Anakin Skywalker'))?.name, 'Luke Skywalker');
+  assert.equal(matchAnswer('Bosnia Herzegovina', A('Bosnia and Herzegovina'))?.name, 'Bosnia and Herzegovina');
+});
+t('part of a name when only one answer has it', () => {
+  assert.equal(matchAnswer('Kenobi', A('Obi-Wan Kenobi', 'Yoda'))?.name, 'Obi-Wan Kenobi');
+  assert.equal(matchAnswer('Kenoby', A('Obi-Wan Kenobi', 'Yoda'))?.name, 'Obi-Wan Kenobi');
+  assert.equal(matchAnswer('Hanauma', A('Hanauma Bay', 'Waikiki Beach'))?.name, 'Hanauma Bay');
+});
+t('part of a name shared by two answers is not guessed', () => assert.equal(matchAnswer('Skywalker', A('Luke Skywalker', 'Anakin Skywalker')), null));
+t('generic words alone do not match', () => {
+  assert.equal(matchAnswer('beach', A('Waikiki Beach')), null);
+  assert.equal(matchAnswer('Darth', A('Darth Bane')), null);
+});
+t('part of a name that belongs to a decoy is rejected', () => {
+  const data = { prompts: [{ answers: A('Serbia') }], vocab: ['Papua New Guinea'] };
+  assert.equal(judge('Guinea', A('Serbia'), buildUniverse(data), false), null);
+});
+t('strict ignores the new rules', () => assert.equal(matchAnswer('Kenobi', A('Obi-Wan Kenobi'), { strict: true }), null));
+
 // ---- data -------------------------------------------------------------------
 for (const g of GAMES) {
   const file = `${root}data/${g.id}/prompts.json`;

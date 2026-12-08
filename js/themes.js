@@ -176,7 +176,7 @@ export function startScene(name, canvas) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const frame = (now) => {
     state.raf = requestAnimationFrame(frame);
-    if (now - state.last < 120) return; // ~8 fps is plenty for pixel art
+    if (now - state.last < 80) return; // ~12 fps suits pixel art and costs little
     state.last = now;
     const w = Math.ceil(innerWidth / PX), h = Math.ceil(innerHeight / PX);
     if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
