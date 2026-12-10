@@ -62,5 +62,53 @@
    "reason": "Not an answer."
   },
   "status": "rejected"
+ },
+ {
+  "promptId": "eu-eu-nonNATO",
+  "key": "leichtenstien",
+  "input": "Leichtenstien",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.95,
+   "canonical": "",
+   "reason": "Liechtenstein is not an EU member."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "eu-borders-hungary",
+  "key": "moldova",
+  "input": "Moldova",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Moldova does not border Hungary."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "eu-borders-croatia",
+  "key": "albania",
+  "input": "Albania",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Albania does not border Croatia."
+  },
+  "status": "rejected"
  }
 ]

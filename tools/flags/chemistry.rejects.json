@@ -62,5 +62,21 @@
    "reason": "A compound found at home as salt substitute, similar to accepted sodium chloride."
   },
   "status": "held"
+ },
+ {
+  "promptId": "chem-alcohol",
+  "key": "formaldehyde",
+  "input": "Formaldehyde",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Formaldehyde is an aldehyde, not an alcohol."
+  },
+  "status": "rejected"
  }
 ]

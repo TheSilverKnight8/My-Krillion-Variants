@@ -222,5 +222,133 @@
    "reason": "Not a pirate."
   },
   "status": "held"
+ },
+ {
+  "promptId": "swg-planet-expansion",
+  "key": "naboo",
+  "input": "Naboo",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.8,
+   "canonical": "",
+   "reason": "Naboo is in the Mid Rim, not the Expansion Region."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "swg-planet-jedi",
+  "key": "zzzqx",
+  "input": "Zzzqx",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Not a known planet."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-jedi",
+  "key": "blorpton",
+  "input": "Blorpton",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Not a known planet."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-jedi",
+  "key": "luke skywalker",
+  "input": "Luke Skywalker",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.98,
+   "canonical": "",
+   "reason": "A character, not a planet."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-jedi",
+  "key": "han solo",
+  "input": "Han Solo",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.98,
+   "canonical": "",
+   "reason": "A character, not a planet."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-jedi",
+  "key": "kenobi",
+  "input": "Kenobi",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.95,
+   "canonical": "",
+   "reason": "A character name, not a planet."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-jedi",
+  "key": "leia",
+  "input": "Leia",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "A character, not a planet."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-jedi",
+  "key": "yoda",
+  "input": "Yoda",
+  "count": 1,
+  "dates": [
+   "2026-12-08"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "A character, not a planet."
+  },
+  "status": "rejected"
  }
 ]
