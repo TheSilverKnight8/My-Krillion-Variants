@@ -63,5 +63,53 @@
    "reason": "Not an answer."
   },
   "status": "rejected"
+ },
+ {
+  "promptId": "ssb-item",
+  "key": "master ball",
+  "input": "master ball",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.93,
+   "canonical": "Master Ball",
+   "reason": "The Master Ball is an item in Smash Ultimate."
+  },
+  "status": "added"
+ },
+ {
+  "promptId": "ssb-player",
+  "key": "rarrikusu",
+  "input": "rarrikusu",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.6,
+   "canonical": "",
+   "reason": "I can't identify a top Ultimate player by this tag."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "ssb-mode",
+  "key": "music",
+  "input": "music",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.6,
+   "canonical": "Music",
+   "reason": "Music is a menu option in Smash Ultimate's Vault."
+  },
+  "status": "held"
  }
 ]

@@ -78,5 +78,101 @@
    "reason": "Formaldehyde is an aldehyde, not an alcohol."
   },
   "status": "rejected"
+ },
+ {
+  "promptId": "chem-first20",
+  "key": "barium",
+  "input": "barium",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Barium is element 56."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "chem-first20",
+  "key": "boro",
+  "input": "Boro",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.7,
+   "canonical": "Boron",
+   "reason": "Likely a slip for boron (element 5)."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "chem-starts-N",
+  "key": "nadium",
+  "input": "nadium",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.9,
+   "canonical": "",
+   "reason": "Not an element starting with N; likely vanadium, which starts with V."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "chem-radioactive",
+  "key": "xenon",
+  "input": "xenon",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Xenon has stable isotopes."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "chem-myth",
+  "key": "lithium",
+  "input": "lithium",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Lithium is named from the Greek for stone, not a mythological figure."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "chem-acid",
+  "key": "kcl",
+  "input": "kcl",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.95,
+   "canonical": "",
+   "reason": "KCl is potassium chloride, a salt, not an acid."
+  },
+  "status": "rejected"
  }
 ]

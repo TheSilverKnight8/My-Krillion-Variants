@@ -2440,6 +2440,15 @@
     {
      "name": "Pitfall",
      "tier": 5
+    },
+    {
+     "name": "Master Ball",
+     "tier": 4,
+     "since": "2026-12-13",
+     "added": true,
+     "aliases": [
+      "master ball"
+     ]
     }
    ],
    "cat": "items"

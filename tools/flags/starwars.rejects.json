@@ -350,5 +350,37 @@
    "reason": "A character, not a planet."
   },
   "status": "rejected"
+ },
+ {
+  "promptId": "swg-planet-new-republic",
+  "key": "hosnian",
+  "input": "hosnian",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.85,
+   "canonical": "Hosnian Prime",
+   "reason": "Short form of Hosnian Prime, the New Republic capital."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "swg-jedi-master",
+  "key": "master vandar",
+  "input": "Master Vandar",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.8,
+   "canonical": "Vandar Tokare",
+   "reason": "Vandar Tokare is a Jedi Master, often called Master Vandar."
+  },
+  "status": "held"
  }
 ]

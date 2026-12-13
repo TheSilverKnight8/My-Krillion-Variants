@@ -115,9 +115,10 @@
   "promptId": "haw-shave-ice-flavor",
   "key": "marshmellows",
   "input": "marshmellows",
-  "count": 1,
+  "count": 2,
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-11"
   ],
   "verdict": {
    "valid": false,
@@ -158,5 +159,37 @@
    "reason": "Not an answer."
   },
   "status": "rejected"
+ },
+ {
+  "promptId": "haw-fruit",
+  "key": "grapefruit",
+  "input": "grapefruit",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.7,
+   "canonical": "Grapefruit",
+   "reason": "Grapefruit is grown in Hawaii, like the other citrus on the list."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-mall",
+  "key": "windward",
+  "input": "windward",
+  "count": 1,
+  "dates": [
+   "2026-12-11"
+  ],
+  "verdict": {
+   "valid": true,
+   "confidence": 0.8,
+   "canonical": "Windward Mall",
+   "reason": "Shortened name of Windward Mall."
+  },
+  "status": "held"
  }
 ]
