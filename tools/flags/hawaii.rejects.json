@@ -191,5 +191,117 @@
    "reason": "Shortened name of Windward Mall."
   },
   "status": "held"
+ },
+ {
+  "promptId": "haw-island-nickname",
+  "key": "bombing isle",
+  "input": "bombing isle",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.7,
+   "canonical": "",
+   "reason": "Kahoolawe's known nickname is The Target Isle; 'Bombing Isle' is not an established nickname."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-high-school",
+  "key": "kcc",
+  "input": "kcc",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.93,
+   "canonical": "",
+   "reason": "KCC is Kapiolani Community College, not a high school."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "haw-high-school",
+  "key": "kaimuki christian school",
+  "input": "kaimuki christian school",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.7,
+   "canonical": "",
+   "reason": "Kaimuki Christian School is an elementary/middle school, not a high school."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-high-school",
+  "key": "aneunue",
+  "input": "aneunue",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.85,
+   "canonical": "",
+   "reason": "Unrecognizable; no Hawaii high school by this name."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-event",
+  "key": "columbus day",
+  "input": "columbus day",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.8,
+   "canonical": "",
+   "reason": "Hawaii does not observe Columbus Day as a holiday locals look forward to."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-airport",
+  "key": "schofield",
+  "input": "schofield",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.85,
+   "canonical": "",
+   "reason": "Schofield Barracks is an army post, not an airport; its airfield is Wheeler."
+  },
+  "status": "held"
+ },
+ {
+  "promptId": "haw-airport",
+  "key": "nuuanu",
+  "input": "nuuanu",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.95,
+   "canonical": "",
+   "reason": "Nuuanu is a valley/neighborhood, not an airport."
+  },
+  "status": "rejected"
  }
 ]

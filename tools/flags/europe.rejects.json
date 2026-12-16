@@ -110,5 +110,53 @@
    "reason": "Albania does not border Croatia."
   },
   "status": "rejected"
+ },
+ {
+  "promptId": "eu-northsea",
+  "key": "estonia",
+  "input": "estonia",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Estonia borders the Baltic Sea, not the North Sea."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "eu-northsea",
+  "key": "finland",
+  "input": "finland",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.97,
+   "canonical": "",
+   "reason": "Finland borders the Baltic, not the North Sea."
+  },
+  "status": "rejected"
+ },
+ {
+  "promptId": "eu-nato",
+  "key": "leichtenstein",
+  "input": "leichtenstein",
+  "count": 1,
+  "dates": [
+   "2026-12-14"
+  ],
+  "verdict": {
+   "valid": false,
+   "confidence": 0.96,
+   "canonical": "",
+   "reason": "Liechtenstein is not a NATO member."
+  },
+  "status": "rejected"
  }
 ]
